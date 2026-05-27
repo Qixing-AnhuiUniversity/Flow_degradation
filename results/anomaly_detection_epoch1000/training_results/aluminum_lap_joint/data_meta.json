@@ -1,0 +1,80 @@
+{
+  "dataset": "aluminum_lap_joint",
+  "path": "/home/user/\u4e0b\u8f7d/PHM_PCoE_new_downloads_2026-05-11/18. Fatigue Crack Growth in Aluminum Lap Joint/18. Fatigue Crack Growth in Aluminum Lap Joint.zip",
+  "protocol": "PHMDC2019 lap-joint raw signal_1/signal_2 waveform windows. By default every numeric column from both signal files is retained; labels are early-vs-late fatigue cycles per specimen.",
+  "signal_names": [
+    "signal_numeric_ch_1",
+    "signal_numeric_ch_2",
+    "signal_numeric_ch_3",
+    "signal_numeric_ch_4",
+    "signal_numeric_ch_5",
+    "signal_numeric_ch_6",
+    "signal_numeric_ch_7",
+    "signal_numeric_ch_8",
+    "signal_numeric_ch_9",
+    "signal_numeric_ch_10",
+    "signal_numeric_ch_11",
+    "signal_numeric_ch_12"
+  ],
+  "max_channels": 12,
+  "condition_names": [
+    "specimen_id",
+    "relative_cycle"
+  ],
+  "x_channels": 12,
+  "y_channels": 2,
+  "window": 1024,
+  "train_windows": 7,
+  "val_windows": 2,
+  "eval_windows": 47,
+  "eval_normal_windows": 9,
+  "eval_anomaly_windows": 24,
+  "x_mean": [
+    9.957766451407224e-05,
+    -0.027570465579628944,
+    -0.0018320780945941806,
+    9.947148646460846e-05,
+    -0.02776074968278408,
+    -0.0023674520198255777,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "x_std": [
+    5.819173020427115e-05,
+    0.14438119530677795,
+    0.03241352364420891,
+    5.830435111420229e-05,
+    0.14498652517795563,
+    0.032457783818244934,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "y_mean": [
+    5.0,
+    0.03208595886826515
+  ],
+  "y_std": [
+    2.0,
+    0.07859423011541367
+  ],
+  "n_flow": 3,
+  "n_block": 4,
+  "score_mode": "block_mean",
+  "final_score_mode": "multiscale_mean",
+  "hybrid_feature_weight": 1.0,
+  "wavelet_feature_weight": 1.0,
+  "scale_supervision_weight": 0.0,
+  "scale_supervision_temperature": 0.35,
+  "threshold_method": "median_iqr",
+  "threshold_quantile": 0.95,
+  "threshold_iqr_k": 1.5,
+  "seed": 42
+}

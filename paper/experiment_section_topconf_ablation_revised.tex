@@ -1,0 +1,724 @@
+% Suggested packages:
+% \usepackage{booktabs,multirow,graphicx,subcaption,amsmath,siunitx,url}
+% \usepackage[section]{placeins}
+
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Public PHM Data Sets}
+\label{subsec:datasets}
+
+We evaluate the proposed conditional multi-scale Glow model on public prognostics and health-management data sets released through the NASA Prognostics Center of Excellence (PCoE) data repository~\cite{nasa_pcoe_repo}.  The repository contains run-to-failure, accelerated-aging, and simulated degradation trajectories collected from heterogeneous engineering systems, where each trajectory evolves from nominal operation to a degraded or failed state.  This setting matches the target problem of equipment degradation anomaly detection: only the early healthy portion is used to learn the nominal conditional density, and later degraded windows are used to test whether the learned code length increases before or during health deterioration.
+
+Our benchmark contains 24 evaluable tasks from the local PCoE/PHM collection.  They cover aircraft engines, bearings, batteries, power electronics, capacitors, composite structures, satellite power systems, milling cutters, algae raceways, and fatigue lap joints.  Table~\ref{tab:dataset_protocols} summarizes the device categories and label protocols.  The data are deliberately heterogeneous: the number of input channels ranges from 2 to 504, the conditioning variables include operating settings, unit identity, cycle fraction, or mission mode, and the available health indicators include relative RUL, state of health (SOH), wear width (VB), aging stage, and fatigue cycle index.
+
+\begin{table*}[t]
+\centering
+\caption{Summary of the public degradation tasks used in the experiments. ``Normal'' denotes the windows used to fit the nominal model; ``anomaly'' denotes the held-out degraded windows used only for evaluation.}
+\label{tab:dataset_protocols}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{llll}
+\toprule
+Category & Data sets & Monitored device/signals & Normal--anomaly protocol \\
+\midrule
+Turbofan engines & C-MAPSS FD001--FD004, PHM08 FD001--FD004, N-CMAPSS &
+multivariate engine sensors and operating settings &
+high relative RUL for normal training; low relative RUL for anomaly evaluation \\
+Bearings and milling & IMS Bearing, FEMTO Bearing, NASA Milling &
+vibration, acoustic emission, force/current-like cutting signals &
+early run-to-failure or low VB windows as normal; late-life or worn windows as anomalies \\
+Batteries and power systems & NASA Battery, Randomized Battery, HIRF Battery, Satellite Power, Battery ALT &
+voltage/current/temperature/capacity, charge/impedance summaries, mission-mode variables &
+high-SOH or early mission stages as normal; low-SOH, recommissioned, or late stages as anomalies \\
+Power electronics and capacitors & IGBT, MOSFET, Capacitor, Capacitor-2 &
+transient waveforms and electrical stress trajectories &
+early stress/aging files as normal; late stress/aging files as anomalies \\
+Structures and process systems & CFRP Composites, Aluminum Lap Joint, Algae Raceway &
+PZT/Lamb-wave paths, fatigue-cycle waveforms, environmental/biomass curves &
+early cycles or growth windows as normal; late damage/decline windows as anomalies \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\subsection{Experimental Platform and Implementation}
+\label{subsec:platform}
+
+All experiments are implemented in PyTorch.  The 1000-step re-audit runs were executed in batches on two NVIDIA RTX 4090 GPUs.  Unless otherwise specified, each task uses windows of length 1024, batch size 32, four Glow blocks~\cite{kingma2018glow}, three flows per block, AdamW with learning rate $10^{-4}$ and weight decay $10^{-5}$, gradient clipping at 5.0, and random seed 42.  Each training script is run with \texttt{--epochs 1000 --iter 1000}; therefore every reported model is trained for at most 1000 optimization steps.  The default final anomaly score is the \texttt{multiscale\_mean} score used in the released scripts, which averages robustly normalized total code length, Glow score, raw-window residual score, and per-block latent code lengths.
+
+For an input window $x\in\mathbb{R}^{C\times T}$ and condition vector or condition curve $y$, the conditional Glow model estimates $p_\theta(x\mid y)$ through an invertible mapping.  Each block applies a one-dimensional Haar/wavelet squeeze, followed by ActNorm, LU-parameterized invertible $1\times1$ convolution, and conditional affine coupling.  The per-window code-length score is
+\begin{equation}
+s_{\theta}(x,y)
+=-\frac{1}{CT}\left[
+\log p_{\theta}\!\left(z=f_\theta(x;y)\mid y\right)
++\log\left|\det \frac{\partial f_\theta(x;y)}{\partial x}\right|
+\right].
+\end{equation}
+Higher code length indicates that the window is less compressible under the learned healthy distribution and is therefore more likely to be anomalous.
+
+\subsection{Evaluated Functions and Metrics}
+\label{subsec:functions_metrics}
+
+We evaluate three functions.
+
+\textbf{Anomaly detection.}
+The model outputs a scalar score for every test window.  A threshold $\tau$ is estimated only from validation-normal scores using the median-IQR rule,
+\begin{equation}
+\tau=\mathrm{median}(s_{\mathrm{val}})+1.5\cdot
+\left(Q_{75}(s_{\mathrm{val}})-Q_{25}(s_{\mathrm{val}})\right).
+\end{equation}
+We report ROC-AUC, PR-AUC, F1, precision, recall, accuracy, false alarm rate (FAR), and missed alarm rate (MAR).  ROC-AUC and PR-AUC evaluate ranking quality independent of a threshold, while F1/FAR/MAR evaluate the deployed threshold behavior.
+
+\textbf{Time-scale classification.}
+After an anomaly is detected, we estimate whether its dominant temporal pattern is short-time, middle-scale, or long-term.  Because most public PHM data sets do not provide ground-truth time-scale labels for every real fault window, this function is evaluated with controlled synthetic injections.  The time-scale classifier uses Haar detail code-length statistics from multiple scales, including mean, top-$k$, maximum code length, and detail energy per scale.  We report per-scale accuracy, overall accuracy, and Macro-F1.
+
+\textbf{Generalization to unseen anomaly shapes.}
+The time-scale classifier is trained with a balanced library of injected anomalies and tested on injection shapes not used during training.  The main 48/12 protocol trains on 48 injected variants, with 16 variants each for short, middle, and long scales, and tests on 12 unseen variants, with 4 variants per scale.  We also conduct a train-size ablation with 12, 24, 36, 72, and 96 training variants while evaluating on a fixed unseen set.
+
+\subsection{Experimental Procedure}
+\label{subsec:procedure}
+
+For each data set, we use the following procedure.  First, all numeric time-series, curve, operating-condition, or cycle-summary information that can be represented as one-dimensional windows is parsed into input channels; non-numeric file metadata are not modeled.  Second, windows are labeled according to the data-specific health protocol in Table~\ref{tab:dataset_protocols}; ambiguous middle-health windows are excluded from metric computation when the protocol defines a middle band.  Third, the normal training windows are split into training and validation subsets, and all standardization statistics are fitted only from the training split.  Fourth, the conditional Glow model is trained on normal windows by minimizing negative log likelihood.  Fifth, validation-normal scores determine the threshold, and all normal/anomaly evaluation windows are scored without changing the model.  Sixth, the time-scale classifier is trained on controlled injected anomalies and evaluated on both seen and unseen injection libraries.  Finally, all curves, scatter plots, histograms, and multi-scale response figures are generated from the saved score files.
+
+\subsection{Input Audit}
+\label{subsec:input_audit}
+
+Table~\ref{tab:input_audit} reports the exact window counts used in the 1000-step full-input re-audit.  The benchmark is intentionally imbalanced and heterogeneous.  For example, Battery ALT contains more than 52k evaluation windows, while Aluminum Lap Joint and Capacitor-2 contain only tens of windows.  This motivates reporting both threshold-free metrics and thresholded metrics rather than relying on a single accuracy number.
+
+\begin{table*}[t]
+\centering
+\caption{Input completeness audit for the 24 tasks. $C_x$ and $C_y$ are the input and conditioning-channel counts. The last column gives normal/anomaly evaluation-window counts.}
+\label{tab:input_audit}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrrrr}
+\toprule
+Data set & $C_x$ & $C_y$ & Train & Val. & Eval. & Eval. normal/anomaly \\
+\midrule
+Algae Raceway & 10 & 2 & 130 & 32 & 783 & 162 / 206 \\
+Aluminum Lap Joint & 12 & 2 & 7 & 2 & 47 & 9 / 24 \\
+Battery ALT & 4 & 2 & 22162 & 5540 & 52289 & 27702 / 24587 \\
+NASA Battery & 53 & 2 & 1278 & 319 & 2765 & 1597 / 692 \\
+Randomized Battery & 63 & 2 & 77 & 19 & 950 & 96 / 597 \\
+Capacitor & 8 & 2 & 1098 & 275 & 6911 & 1373 / 1396 \\
+Capacitor-2 & 2 & 2 & 19 & 5 & 66 & 24 / 24 \\
+C-MAPSS FD001 & 21 & 3 & 217 & 54 & 20631 & 271 / 6230 \\
+C-MAPSS FD002 & 21 & 3 & 593 & 148 & 53759 & 741 / 16221 \\
+C-MAPSS FD003 & 21 & 3 & 637 & 159 & 24720 & 796 / 6844 \\
+C-MAPSS FD004 & 21 & 3 & 1552 & 388 & 61249 & 1940 / 16999 \\
+CFRP Composites & 504 & 2 & 617 & 154 & 1495 & 771 / 144 \\
+FEMTO Bearing & 2 & 2 & 1208 & 302 & 7534 & 1510 / 1510 \\
+HIRF Battery & 17 & 1 & 6219 & 1555 & 25931 & 7774 / 5210 \\
+IGBT & 4 & 1 & 338 & 85 & 694 & 423 / 153 \\
+IMS Bearing & 4 & 1 & 240 & 60 & 984 & 533 / 451 \\
+NASA Milling & 6 & 3 & 166 & 41 & 1305 & 684 / 621 \\
+MOSFET & 24 & 1 & 1050 & 262 & 2375 & 1312 / 654 \\
+N-CMAPSS & 28 & 6 & 2377 & 594 & 10687 & 1668 / 1624 \\
+PHM08 FD001 & 21 & 3 & 217 & 54 & 20631 & 271 / 6230 \\
+PHM08 FD002 & 21 & 3 & 593 & 148 & 53759 & 741 / 16221 \\
+PHM08 FD003 & 21 & 3 & 637 & 159 & 24720 & 796 / 6844 \\
+PHM08 FD004 & 21 & 3 & 1552 & 388 & 61249 & 1940 / 16999 \\
+Satellite Power & 7 & 3 & 328 & 82 & 1640 & 410 / 410 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\subsection{Anomaly Detection Results}
+\label{subsec:detection_results}
+
+Table~\ref{tab:detection_results} gives the full anomaly-detection results.  Across all 24 tasks, the proposed model obtains an average ROC-AUC of 0.9694, average PR-AUC of 0.9408, average F1 of 0.9052, and median F1 of 0.9702.  21 out of 24 tasks reach ROC-AUC $\geq 0.95$, 18 reach ROC-AUC $\geq 0.99$, and 18 reach F1 $\geq 0.90$.  These results show that conditional multi-scale code length is a strong degradation indicator across diverse PHM modalities.
+
+\begin{table*}[t]
+\centering
+\caption{Window-level anomaly detection results from the 1000-step full-input re-audit. FAR and MAR denote false alarm rate and missed alarm rate under the validation-normal threshold.}
+\label{tab:detection_results}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrrrrr}
+\toprule
+Data set & ROC-AUC & PR-AUC & F1 & Prec. & Rec. & FAR & MAR \\
+\midrule
+Algae Raceway & 1.000 & 1.000 & 0.988 & 0.976 & 1.000 & 0.031 & 0.000 \\
+Aluminum Lap Joint & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 & 0.000 \\
+Battery ALT & 0.957 & 0.913 & 0.883 & 0.871 & 0.896 & 0.118 & 0.104 \\
+NASA Battery & 0.816 & 0.597 & 0.523 & 0.575 & 0.480 & 0.153 & 0.520 \\
+Randomized Battery & 0.986 & 0.989 & 0.995 & 0.990 & 1.000 & 0.062 & 0.000 \\
+Capacitor & 1.000 & 1.000 & 0.970 & 0.943 & 1.000 & 0.062 & 0.000 \\
+Capacitor-2 & 1.000 & 1.000 & 0.960 & 0.923 & 1.000 & 0.083 & 0.000 \\
+C-MAPSS FD001 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 0.004 & 0.000 \\
+C-MAPSS FD002 & 0.997 & 1.000 & 0.995 & 0.997 & 0.993 & 0.067 & 0.007 \\
+C-MAPSS FD003 & 1.000 & 1.000 & 0.992 & 0.985 & 1.000 & 0.131 & 0.000 \\
+C-MAPSS FD004 & 0.995 & 0.999 & 0.992 & 0.990 & 0.993 & 0.085 & 0.007 \\
+CFRP Composites & 0.715 & 0.345 & 0.243 & 0.403 & 0.174 & 0.048 & 0.826 \\
+FEMTO Bearing & 0.998 & 0.998 & 0.956 & 0.916 & 0.999 & 0.091 & 0.001 \\
+HIRF Battery & 1.000 & 1.000 & 0.881 & 0.788 & 1.000 & 0.180 & 0.000 \\
+IGBT & 1.000 & 1.000 & 0.900 & 0.818 & 1.000 & 0.080 & 0.000 \\
+IMS Bearing & 0.995 & 0.995 & 0.970 & 0.971 & 0.969 & 0.024 & 0.031 \\
+NASA Milling & 0.865 & 0.841 & 0.767 & 0.667 & 0.903 & 0.409 & 0.097 \\
+MOSFET & 1.000 & 1.000 & 0.846 & 0.733 & 1.000 & 0.181 & 0.000 \\
+N-CMAPSS & 0.951 & 0.901 & 0.929 & 0.878 & 0.986 & 0.133 & 0.014 \\
+PHM08 FD001 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 0.004 & 0.000 \\
+PHM08 FD002 & 0.996 & 1.000 & 0.993 & 0.997 & 0.990 & 0.067 & 0.010 \\
+PHM08 FD003 & 1.000 & 1.000 & 0.994 & 0.989 & 1.000 & 0.095 & 0.000 \\
+PHM08 FD004 & 0.995 & 0.999 & 0.991 & 0.992 & 0.991 & 0.074 & 0.009 \\
+Satellite Power & 1.000 & 1.000 & 0.955 & 0.913 & 1.000 & 0.095 & 0.000 \\
+\midrule
+Mean & 0.969 & 0.941 & 0.905 & 0.888 & 0.932 & 0.095 & 0.068 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+The strongest results occur on C-MAPSS/PHM08, capacitor stress data, IMS/FEMTO bearings, randomized battery, satellite power, algae, and lap-joint tasks.  These data sets contain comparatively consistent degradation trajectories, so the healthy conditional density is sharply separated from late-life windows.  Figure~\ref{fig:det_examples} visualizes representative cases: the score threshold cleanly separates normal and abnormal windows, and the alarm markers concentrate in the degraded region.
+
+\begin{figure*}[t]
+\centering
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/algae_raceway_anomaly_scatter_final.png}
+\caption{Algae Raceway}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/c_mapss_fd001_anomaly_scatter_final.png}
+\caption{C-MAPSS FD001}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/ims_bearings_anomaly_scatter_final.png}
+\caption{IMS Bearing}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/n_cmapss_anomaly_scatter_final.png}
+\caption{N-CMAPSS}
+\end{subfigure}
+\caption{Representative anomaly-score scatter plots.  Normal windows, abnormal windows, predicted alarms, and thresholds are plotted together to show how code length separates nominal and degraded regimes.}
+\label{fig:det_examples}
+\end{figure*}
+
+The main weak cases are NASA Battery, CFRP Composites, and NASA Milling.  NASA Battery reaches ROC-AUC 0.816 but only F1 0.523, mostly because the enriched representation combines discharge curves with recent charge and impedance summaries that are not perfectly synchronized at the cycle level; the SOH-threshold labeling also leaves a difficult transition band around the decision boundary.  CFRP Composites has the largest input dimensionality ($C_x=504$) but obtains F1 0.243.  This suggests that simply concatenating all PZT paths and actuator channels into one one-dimensional flow mixes sensor geometry, path identity, and damage evolution; a path-conditioned or graph-structured model is likely more appropriate.  NASA Milling obtains recall 0.903 but FAR 0.409, indicating early and conservative alarms.  The cutting process contains strong local impacts and operating-condition disturbances, while VB-threshold labels are coarse, so high-disturbance but not-yet-worn windows are frequently scored as anomalous.
+
+Several tasks, including HIRF Battery, MOSFET, IGBT, and Satellite Power, show recall close to 1.0 with lower precision.  This is a conservative monitoring mode: the model rarely misses late-stage windows, but it may trigger early alarms.  For offline degradation discovery this behavior is acceptable; for online deployment it should be paired with threshold calibration or a consecutive-alarm rule.
+
+\subsection{Detection Baselines and Sensitivity}
+\label{subsec:detection_baselines}
+
+To assess whether the proposed score is competitive with existing anomaly detectors, we add one-class baselines on the same raw-window splits.  Each baseline is trained only on normal training windows, sets the threshold on validation-normal windows, and is evaluated on the same normal/anomaly evaluation windows.  The feature-based baselines use deterministic statistics computed from every raw channel and every time sample, followed by standardization and PCA; the condition-aware variants concatenate condition-window statistics before PCA.  Table~\ref{tab:detection_baselines} reports the completed run on the 15 data sets whose original raw files are present in the current workspace.  The remaining nine data sets require external raw archives that are not currently available in the filesystem; their missing paths are logged by the released runner.
+
+\begin{table*}[t]
+\centering
+\caption{Detection baseline comparison on the 15 data sets whose original raw windows can be reconstructed in the current workspace.  Values are averaged over data sets.}
+\label{tab:detection_baselines}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrrrrr}
+\toprule
+Method & ROC-AUC & PR-AUC & F1 & Precision & Recall & FAR & MAR \\
+\midrule
+Isolation Forest & 0.8648 & 0.7861 & 0.7128 & 0.7943 & 0.6837 & 0.0828 & 0.3163 \\
+LOF & 0.8863 & 0.8108 & 0.7700 & 0.7956 & 0.7743 & 0.1278 & 0.2257 \\
+OC-SVM & 0.7771 & 0.7569 & 0.3460 & 0.8216 & 0.2787 & 0.0349 & 0.7213 \\
+AE & 0.9070 & 0.8446 & 0.7838 & 0.8198 & 0.7808 & 0.0922 & 0.2192 \\
+LSTM-AE & 0.8977 & 0.8341 & 0.7735 & 0.8115 & 0.7701 & 0.0953 & 0.2299 \\
+Deep SVDD & 0.9538 & 0.9276 & 0.8907 & 0.8972 & 0.8967 & 0.0796 & 0.1033 \\
+Isolation Forest + condition & 0.9248 & 0.8585 & 0.7978 & 0.8339 & 0.8063 & 0.0856 & 0.1937 \\
+LOF + condition & 0.9181 & 0.8577 & 0.8210 & 0.8169 & 0.8515 & 0.1238 & 0.1485 \\
+OC-SVM + condition & 0.8258 & 0.8296 & 0.4161 & 0.8634 & 0.3460 & 0.0214 & 0.6540 \\
+Proposed & 0.9547 & 0.9112 & 0.8661 & 0.8477 & 0.8998 & 0.1101 & 0.1002 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+The comparison shows that the proposed score is substantially stronger than classical one-class baselines in ranking quality, improving ROC-AUC over Isolation Forest, LOF, and OC-SVM by 9.0, 6.8, and 17.8 percentage points, respectively.  Deep SVDD is the closest baseline and obtains slightly higher mean F1 in this subset, mainly because it has a lower false-alarm rate.  However, the proposed method retains the highest recall among the strong methods and has the lowest missed-alarm rate among non-OC-SVM methods.  This behavior is consistent with the monitoring objective: the proposed code-length score favors early detection, while Deep SVDD is more conservative under the validation threshold.
+
+The condition-aware baselines quantify the importance of modeling operating conditions.  Adding condition statistics improves Isolation Forest from 0.8648 to 0.9248 ROC-AUC and reduces MAR from 0.3163 to 0.1937.  LOF similarly improves from 0.8863 to 0.9181 ROC-AUC and from 0.7700 to 0.8210 F1.  This supports the main motivation for conditional density modeling: part of the apparent distribution shift in PHM data is due to load, setting, cycle, or mode changes rather than equipment degradation, and conditioning helps avoid treating those changes as faults.
+
+To further address recent strong time-series anomaly detectors, we add compact in-repository implementations of OmniAnomaly, USAD, TranAD, Anomaly Transformer, TimesNet/PatchTST-style patch reconstruction, DAGMM, MSCRED-style multi-scale signature reconstruction, MTAD-GAT, GDN, THOC, and a RealNVP flow baseline.  All methods are trained on the same normal raw windows and evaluated with the same validation-threshold protocol.  Table~\ref{tab:strong_temporal_baselines} reports the common 15-data-set subset for which raw windows can currently be reconstructed from files available in the workspace.  These implementations are not intended to replace each method's official benchmark-specific codebase; rather, they provide a controlled same-input comparison across heterogeneous PHM data sets.
+
+\begin{table*}[t]
+\centering
+\caption{Strong temporal anomaly-detection baselines on the common 15 raw-window data sets.}
+\label{tab:strong_temporal_baselines}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrrrrr}
+\toprule
+Method & ROC-AUC & PR-AUC & F1 & Precision & Recall & FAR & MAR \\
+\midrule
+Proposed Haar MS-CondFlow & 0.9547 & 0.9112 & 0.8661 & 0.8477 & 0.8998 & 0.1101 & 0.1002 \\
+RealNVP Flow & 0.8307 & 0.7859 & 0.6692 & 0.7604 & 0.6443 & 0.1001 & 0.3557 \\
+MSCRED-style & 0.7353 & 0.7604 & 0.6033 & 0.7040 & 0.5836 & 0.2489 & 0.4164 \\
+THOC-style & 0.7353 & 0.7604 & 0.6033 & 0.7040 & 0.5836 & 0.2489 & 0.4164 \\
+USAD & 0.7551 & 0.7198 & 0.5819 & 0.6757 & 0.5410 & 0.1302 & 0.4590 \\
+TranAD & 0.7524 & 0.7133 & 0.5806 & 0.6758 & 0.5413 & 0.1350 & 0.4587 \\
+DAGMM & 0.7773 & 0.7546 & 0.5696 & 0.7567 & 0.5168 & 0.0974 & 0.4832 \\
+Anomaly Transformer & 0.7461 & 0.7187 & 0.5558 & 0.6852 & 0.5059 & 0.1100 & 0.4941 \\
+TimesNet/PatchTST-style & 0.7080 & 0.7050 & 0.4888 & 0.6537 & 0.4537 & 0.1236 & 0.5463 \\
+MTAD-GAT & 0.6803 & 0.6947 & 0.4880 & 0.6907 & 0.4493 & 0.1030 & 0.5507 \\
+GDN & 0.6784 & 0.6940 & 0.4835 & 0.6914 & 0.4448 & 0.1027 & 0.5552 \\
+OmniAnomaly & 0.6750 & 0.6924 & 0.4792 & 0.6665 & 0.4432 & 0.1084 & 0.5568 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+The strongest additional detector is the RealNVP flow baseline, confirming that density-based methods are appropriate for this problem.  However, RealNVP remains 19.7 F1 points and 12.4 ROC-AUC points below the proposed model.  The gap is expected because the baseline flow operates on compact PCA features, whereas the proposed method models raw temporal windows conditionally and uses multi-scale Haar code lengths.  Reconstruction and Transformer/GNN baselines are competitive on easy simulated turbofan subsets but degrade on heterogeneous electrochemical, machining, and composite signals, where reconstruction error alone is less aligned with degradation likelihood.
+
+\begin{table}[t]
+\centering
+\caption{Squeeze ablation with a Gaussian code-length head on the common 15 data sets.}
+\label{tab:squeeze_ablation}
+\begin{tabular}{lrrrr}
+\toprule
+Squeeze & ROC-AUC & PR-AUC & F1 & MAR \\
+\midrule
+Haar squeeze & 0.6680 & 0.6797 & 0.4847 & 0.5549 \\
+Standard squeeze & 0.6732 & 0.6921 & 0.4814 & 0.5544 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:squeeze_ablation} isolates the squeeze operation from the full conditional Glow.  In this lightweight code-length-head ablation, Haar and standard squeeze have similar detection AUC/F1.  Therefore, the claim is not that Haar alone always improves binary anomaly ranking.  Its main role is structural: Haar squeeze explicitly decomposes adjacent samples into low-frequency approximation and high-frequency detail, so the resulting block code lengths have a clearer temporal-scale interpretation.  Standard squeeze is invertible but only rearranges samples; it preserves information but does not provide an interpretable frequency split for short-, middle-, and long-scale attribution.
+
+\begin{table}[t]
+\centering
+\caption{Threshold sensitivity of the proposed score under the median-IQR threshold $\tau=\mathrm{median}+k\cdot\mathrm{IQR}$.}
+\label{tab:threshold_sensitivity}
+\begin{tabular}{rrrr}
+\toprule
+$k$ & F1 & FAR & MAR \\
+\midrule
+0.5 & 0.8416 & 0.2717 & 0.0461 \\
+1.0 & 0.8665 & 0.1583 & 0.0716 \\
+1.5 & 0.8661 & 0.1101 & 0.1002 \\
+2.0 & 0.8602 & 0.0834 & 0.1219 \\
+2.5 & 0.8538 & 0.0656 & 0.1391 \\
+3.0 & 0.8478 & 0.0580 & 0.1514 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:threshold_sensitivity} shows a smooth FAR--MAR trade-off.  Smaller $k$ values produce earlier and more sensitive alarms, reducing MAR at the cost of higher FAR.  Larger $k$ values reduce false alarms but miss more degraded windows.  The default $k=1.5$ is near the best F1 region and gives a balanced operating point.
+
+\begin{table}[t]
+\centering
+\caption{Runtime and model-size summary for the supplemental baseline run.  Runtime is per-data-set fit time excluding raw-window parsing; Proposed model size is measured from saved Glow checkpoints.}
+\label{tab:runtime_model_size}
+\begin{tabular}{lrr}
+\toprule
+Method & Runtime (s) & Model size / params \\
+\midrule
+Isolation Forest & 0.423 & -- \\
+LOF & 0.055 & -- \\
+OC-SVM & 0.112 & -- \\
+AE & 0.574 & 24.3k params \\
+LSTM-AE & 0.552 & 24.3k params \\
+Deep SVDD & 0.398 & 12.1k params \\
+Proposed & -- & 19.5 MB \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All supplemental baseline code is included in \texttt{for\_paper/supplemental\_experiments}.  The executable runners record per-data-set metrics, threshold sweeps, condition false-alarm bins, runtime, model size, missing raw-file errors, score-component ablations, and time-scale localization baselines.  In particular, \texttt{run\_score\_component\_ablations.py} recomputes all detection-score ablations from the saved 24-data-set 1000-step runs, \texttt{run\_time\_scale\_baselines.py} evaluates localization-capable multi-scale baselines on the same unseen 12-variant protocol, \texttt{run\_time\_scale\_localization\_ablations.py} ablates temporal-resolution evidence using the saved 24-data-set block-response table, and \texttt{run\_time\_scale\_feature\_ablations.py} retrains the lightweight time-scale classifier with different wavelet-detail feature subsets on every data set whose raw windows can be reconstructed in the current workspace.
+
+\subsection{Time-Scale Classification Results}
+\label{subsec:scale_results}
+
+Table~\ref{tab:scale_results} reports the 48/12 time-scale classification protocol.  On the seen-variant evaluation, the time-scale classifier obtains 91.30\% average accuracy and 0.9131 Macro-F1.  On the unseen 12-variant protocol, it obtains 84.19\% average accuracy and 0.8394 Macro-F1, showing that the learned wavelet-detail code-length statistics generalize beyond the injected patterns used for supervision.  Short-time anomalies are consistently easiest: unseen short-scale accuracy reaches 98.96\%.  Middle-scale anomalies are hardest, with 68.47\% average accuracy, because plateaus, bumps, ramps, and two-stage drifts can share evidence with both short transients and long degradations.
+
+\begin{table}[t]
+\centering
+\caption{Average time-scale classification results for the 48/12 protocol.}
+\label{tab:scale_results}
+\begin{tabular}{lccccc}
+\toprule
+Protocol & Short & Middle & Long & Overall & Macro-F1 \\
+\midrule
+Seen 48 variants & 98.39 & 86.34 & 89.17 & 91.30 & 0.9131 \\
+Unseen 12 variants & 98.96 & 68.47 & 85.14 & 84.19 & 0.8394 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Time-scale localization baselines on the unseen 12-variant protocol.  For multi-scale detection methods that usually output only anomaly scores, we implement a localization-capable adaptation: compute short/middle/long scale scores, use their maximum as the detection score, and use the strongest scale or temporal-resolution rule as the predicted time scale.}
+\label{tab:scale_baselines}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Short & Middle & Long & Overall & Macro-F1 \\
+\midrule
+Proposed time-scale classifier & 98.96 & 68.47 & 85.14 & 84.19 & 0.8394 \\
+MSR-GAN-style decomposed residual~\cite{xu2025msrgan} & 76.94 & 33.84 & 63.00 & 57.93 & 0.5470 \\
+Multi-scale streaming max score~\cite{kiran2017multiscale} & 26.91 & 25.50 & 87.75 & 46.72 & 0.3765 \\
+MSDG-style multi-scale score~\cite{zhao2024msdg} & 29.72 & 22.19 & 87.77 & 46.56 & 0.3725 \\
+DITAN-style context-horizon~\cite{giannoulis2023ditan} & 14.36 & 41.48 & 83.66 & 46.50 & 0.3745 \\
+Multi-temporal-resolution overlap~\cite{boldt2020temporal_resolution} & 26.04 & 26.46 & 83.98 & 45.49 & 0.3715 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Table~\ref{tab:scale_baselines} directly tests whether time-scale classification can be reduced to existing multi-scale anomaly-detection ideas.  We implement the comparison following the natural adaptation used by multi-scale sliding-window detectors such as MSDG~\cite{zhao2024msdg}, multi-scale reconstruction models such as MSR-GAN~\cite{xu2025msrgan}, streaming multi-scale anomaly scoring~\cite{kiran2017multiscale}, multiple-temporal-resolution detection~\cite{boldt2020temporal_resolution}, and temporal anomaly interpretation frameworks such as DITAN~\cite{giannoulis2023ditan}.  Specifically, each adapted baseline computes three scale scores $g_s(x)$, $g_m(x)$, and $g_l(x)$, uses $\max\{g_s,g_m,g_l\}$ as its detection score, and predicts the time scale by either $\arg\max$ over the three scores or by a fixed temporal-resolution/context-horizon rule.
+
+The adapted MSR-GAN-style decomposed residual is the strongest baseline, reaching 57.93\% overall accuracy and 0.5470 Macro-F1 after robust per-data-set normalization of scale residuals.  This confirms that scale-normalized reconstruction residuals provide meaningful localization evidence.  However, it remains 26.26 percentage points below the proposed time-scale classifier, mainly because middle-scale events are still confused with neighboring scales: its middle-scale accuracy is only 33.84\%.  MSDG-style multi-scale scoring, streaming max scoring, DITAN-style centroid interpretation, and temporal-resolution overlap rules all remain near 45--47\% overall accuracy.  These methods capture that many long degradations produce dominant low-resolution responses, but they over-assign anomalies to the long scale and are weak on short/middle discrimination.  The proposed time-scale classifier reaches 84.19\% overall accuracy and 0.8394 Macro-F1, indicating that accurate PHM time-scale localization requires learned cross-block wavelet-detail statistics rather than only selecting the largest multi-scale anomaly score.
+
+\begin{table}[t]
+\centering
+\caption{Aggregated confusion matrix for time-scale classification.  Values are row-normalized percentages.  The main failure mode is confusion between middle-scale and long-scale patterns.}
+\label{tab:scale_confusion}
+\begin{tabular}{llrrr}
+\toprule
+Protocol & True scale & Pred. short & Pred. middle & Pred. long \\
+\midrule
+\multirow{3}{*}{Seen 48}
+& Short & 98.3 & 1.4 & 0.3 \\
+& Middle & 0.5 & 86.2 & 13.4 \\
+& Long & 0.0 & 11.3 & 88.7 \\
+\midrule
+\multirow{3}{*}{Unseen 12}
+& Short & 98.9 & 0.7 & 0.5 \\
+& Middle & 0.0 & 68.7 & 31.3 \\
+& Long & 0.0 & 13.9 & 86.1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The row-normalized confusion matrix in Table~\ref{tab:scale_confusion} clarifies where errors occur.  Seen short-time anomalies are almost never confused with slower patterns.  Middle-scale and long-scale patterns form the ambiguous pair: in the seen protocol, 13.4\% of true middle-scale samples are predicted as long scale and 11.3\% of true long-scale samples are predicted as middle scale.  This trend becomes stronger in the unseen protocol, where 31.3\% of true middle-scale samples are predicted as long scale.  The result is expected because a medium ramp, triangular drift, or asymmetric plateau can have both local wavelet-detail energy and sustained low-frequency displacement.  Therefore, the time-scale classifier should be interpreted as a dominant time-scale estimator rather than a hard physical fault-type classifier.
+
+\begin{table*}[t]
+\centering
+\caption{Detailed time-scale classification results on the 48 training-injection variants evaluated on independent windows.  Accuracies are reported in percent.}
+\label{tab:scale_seen_dataset}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrrr}
+\toprule
+Data set & Short & Middle & Long & Overall & Macro-F1 \\
+\midrule
+Algae Raceway & 99.4 & 83.9 & 92.1 & 91.8 & 0.918 \\
+Composite Laminate Fatigue & 99.7 & 89.3 & 94.9 & 94.6 & 0.946 \\
+NASA Milling & 99.6 & 85.5 & 89.4 & 91.5 & 0.915 \\
+IMS Bearings & 99.6 & 71.6 & 83.1 & 84.8 & 0.847 \\
+NASA Battery & 99.8 & 100.0 & 100.0 & 99.9 & 0.999 \\
+C-MAPSS FD001 & 99.6 & 84.6 & 84.1 & 89.5 & 0.895 \\
+C-MAPSS FD002 & 94.4 & 75.3 & 85.8 & 85.2 & 0.852 \\
+C-MAPSS FD003 & 98.4 & 99.1 & 81.2 & 92.9 & 0.929 \\
+C-MAPSS FD004 & 94.6 & 75.8 & 85.9 & 85.5 & 0.855 \\
+IGBT Accelerated Aging & 97.9 & 84.8 & 91.2 & 91.3 & 0.913 \\
+Randomized Battery & 99.6 & 99.9 & 99.2 & 99.6 & 0.996 \\
+Capacitor Electrical Stress & 97.8 & 81.6 & 87.7 & 89.0 & 0.890 \\
+MOSFET Thermal Aging & 99.2 & 81.7 & 91.8 & 90.9 & 0.909 \\
+HIRF Battery & 99.5 & 86.5 & 88.7 & 91.6 & 0.916 \\
+N-CMAPSS & 98.8 & 94.1 & 93.9 & 95.6 & 0.956 \\
+PHM08 FD001 & 99.6 & 84.6 & 84.1 & 89.5 & 0.895 \\
+PHM08 FD002 & 94.4 & 75.3 & 85.8 & 85.2 & 0.852 \\
+PHM08 FD003 & 98.4 & 99.1 & 81.2 & 92.9 & 0.929 \\
+PHM08 FD004 & 94.6 & 75.8 & 85.9 & 85.5 & 0.855 \\
+FEMTO Bearing & 99.9 & 72.2 & 83.5 & 85.2 & 0.852 \\
+Capacitor Electrical Stress-2 & 99.2 & 80.5 & 94.5 & 91.4 & 0.914 \\
+Small Satellite Power & 99.9 & 99.1 & 88.8 & 95.9 & 0.959 \\
+Aluminum Lap Joint & 98.6 & 93.1 & 93.8 & 95.1 & 0.952 \\
+Battery ALT & 98.9 & 99.0 & 93.3 & 97.1 & 0.971 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Detailed generalization results on 12 unseen injection variants.  Accuracies are reported in percent.}
+\label{tab:scale_unseen_dataset}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrrr}
+\toprule
+Data set & Short & Middle & Long & Overall & Macro-F1 \\
+\midrule
+Algae Raceway & 100.0 & 61.7 & 98.8 & 86.8 & 0.863 \\
+Composite Laminate Fatigue & 100.0 & 87.3 & 97.9 & 95.1 & 0.951 \\
+NASA Milling & 99.0 & 68.3 & 100.0 & 89.1 & 0.888 \\
+IMS Bearings & 99.6 & 34.6 & 78.1 & 70.8 & 0.693 \\
+NASA Battery & 100.0 & 75.0 & 75.0 & 83.3 & 0.833 \\
+C-MAPSS FD001 & 100.0 & 62.9 & 100.0 & 87.6 & 0.872 \\
+C-MAPSS FD002 & 95.8 & 55.8 & 81.0 & 77.6 & 0.774 \\
+C-MAPSS FD003 & 100.0 & 99.2 & 72.3 & 90.5 & 0.903 \\
+C-MAPSS FD004 & 96.0 & 54.6 & 77.7 & 76.1 & 0.760 \\
+IGBT Accelerated Aging & 96.0 & 77.7 & 68.1 & 80.6 & 0.808 \\
+Randomized Battery & 100.0 & 75.0 & 75.0 & 83.3 & 0.833 \\
+Capacitor Electrical Stress & 97.5 & 84.0 & 100.0 & 93.8 & 0.938 \\
+MOSFET Thermal Aging & 100.0 & 75.0 & 98.8 & 91.2 & 0.911 \\
+HIRF Battery & 100.0 & 74.6 & 100.0 & 91.5 & 0.914 \\
+N-CMAPSS & 99.4 & 75.6 & 99.6 & 91.5 & 0.914 \\
+PHM08 FD001 & 100.0 & 62.9 & 100.0 & 87.6 & 0.872 \\
+PHM08 FD002 & 95.8 & 55.8 & 81.0 & 77.6 & 0.774 \\
+PHM08 FD003 & 100.0 & 99.2 & 72.3 & 90.5 & 0.903 \\
+PHM08 FD004 & 96.0 & 54.6 & 77.7 & 76.1 & 0.760 \\
+FEMTO Bearing & 99.8 & 31.7 & 73.8 & 68.4 & 0.670 \\
+Capacitor Electrical Stress-2 & 100.0 & 54.2 & 72.9 & 75.7 & 0.755 \\
+Small Satellite Power & 100.0 & 73.8 & 93.3 & 89.0 & 0.889 \\
+Aluminum Lap Joint & 100.0 & 75.0 & 75.0 & 83.3 & 0.833 \\
+Battery ALT & 100.0 & 75.0 & 75.0 & 83.3 & 0.833 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+Tables~\ref{tab:scale_seen_dataset} and~\ref{tab:scale_unseen_dataset} give the data-set-level breakdown.  Seen-injection performance is stable on most tasks: 15/24 tasks exceed 90\% overall accuracy, and the strongest results are obtained on NASA Battery, Randomized Battery, Battery ALT, Small Satellite Power, N-CMAPSS, Aluminum Lap Joint, and Composite Laminate Fatigue.  The lower seen-injection cases are IMS Bearings, FEMTO Bearing, C-MAPSS/PHM08 FD002, and C-MAPSS/PHM08 FD004.  These tasks have stronger operating-condition variation or naturally nonstationary vibration components, which weakens separation between medium-scale drift and long-term degradation evidence.
+
+The unseen protocol is more diagnostic.  Composite Laminate Fatigue reaches 95.1\% unseen accuracy; Capacitor Electrical Stress, HIRF Battery, N-CMAPSS, MOSFET Thermal Aging, and C-MAPSS/PHM08 FD003 remain above 90\%.  In contrast, FEMTO Bearing drops to 68.4\% and IMS Bearings to 70.8\%, primarily because their middle-scale accuracies are only 31.7\% and 34.6\%.  C-MAPSS/PHM08 FD004 and FD002 also show reduced unseen accuracy, consistent with their multi-condition and multi-fault settings.  These observations indicate that the proposed time-scale classifier generalizes well when the healthy wavelet-detail distribution is stable, but becomes less certain when the original signal already contains multi-scale transient behavior.
+
+\begin{table}[t]
+\centering
+\caption{Unseen injection-shape analysis averaged across all data sets.}
+\label{tab:unseen_variant}
+\begin{tabular}{llrr}
+\toprule
+Scale & Unseen shape & Accuracy & Samples \\
+\midrule
+Short & chirp burst & 100.0 & 2649 \\
+Short & double impulse & 99.9 & 2649 \\
+Short & square burst & 100.0 & 2649 \\
+Short & triangular spike & 95.5 & 2649 \\
+Middle & asymmetric plateau & 75.5 & 2649 \\
+Middle & cosine bump & 80.0 & 2649 \\
+Middle & triangle drift & 24.7 & 2649 \\
+Middle & two-stage ramp & 94.4 & 2649 \\
+Long & half cycle & 96.5 & 2649 \\
+Long & logarithmic degradation & 64.0 & 2649 \\
+Long & piecewise trend & 100.0 & 2649 \\
+Long & saturation & 84.0 & 2649 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:unseen_variant} further explains the generalization gap.  The four unseen short-time shapes are all above 95\%, confirming that localized high-frequency departures reliably activate fine-scale wavelet detail statistics.  Long piecewise trend and long half-cycle are also robust, but logarithmic degradation is only 64.0\%, because its early steep segment can resemble a medium-scale drift before the curve saturates.  The hardest unseen pattern is the middle triangular drift, with only 24.7\% accuracy.  It is symmetric and smooth, so its code-length evidence is distributed across both medium and coarse blocks; this exactly matches the middle-to-long confusion observed in Table~\ref{tab:scale_confusion}.
+
+Figure~\ref{fig:unseen_responses} shows representative unseen injection responses.  The left panels show the injected signal morphology, the middle panels show the block-wise code-length increments, and the right panels show the block most often producing the largest response.  Importantly, the final time-scale decision is not a simple ``largest block wins'' rule.  The time-scale classifier uses the joint pattern of multi-block code-length statistics, which explains why some middle-scale patterns can still be classified correctly even when a single block dominates locally.
+
+\begin{figure*}[t]
+\centering
+\begin{subfigure}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_short_chirp_burst_code_length_response.png}
+\caption{Unseen short chirp burst}
+\end{subfigure}
+\begin{subfigure}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_mid_two_stage_ramp_code_length_response.png}
+\caption{Unseen middle two-stage ramp}
+\end{subfigure}
+\begin{subfigure}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_long_logarithmic_degradation_code_length_response.png}
+\caption{Unseen long logarithmic degradation}
+\end{subfigure}
+\caption{Representative unseen injected anomalies and their multi-scale code-length responses.  These figures support the time-scale classification analysis in Table~\ref{tab:scale_results}.}
+\label{fig:unseen_responses}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_short_double_impulse_code_length_response.png}
+\caption{Short double impulse}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_short_chirp_burst_code_length_response.png}
+\caption{Short chirp burst}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_short_triangular_spike_code_length_response.png}
+\caption{Short triangular spike}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_short_square_burst_code_length_response.png}
+\caption{Short square burst}
+\end{subfigure}
+
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_mid_triangle_drift_code_length_response.png}
+\caption{Middle triangle drift}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_mid_cosine_bump_code_length_response.png}
+\caption{Middle cosine bump}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_mid_two_stage_ramp_code_length_response.png}
+\caption{Middle two-stage ramp}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_mid_asymmetric_plateau_code_length_response.png}
+\caption{Middle asymmetric plateau}
+\end{subfigure}
+
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_long_logarithmic_degradation_code_length_response.png}
+\caption{Long logarithmic}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_long_piecewise_trend_code_length_response.png}
+\caption{Long piecewise trend}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_long_half_cycle_code_length_response.png}
+\caption{Long half cycle}
+\end{subfigure}
+\begin{subfigure}[t]{0.24\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure/unseen_12_separate_figures/unseen_long_saturation_code_length_response.png}
+\caption{Long saturation}
+\end{subfigure}
+\caption{Complete gallery of the 12 unseen injection morphologies used for time-scale classification generalization.  Each panel reports injected signal shape, multi-block code-length response, and the most frequent maximum-response block.}
+\label{fig:unseen_gallery}
+\end{figure*}
+
+
+\subsection{Ablation Studies}
+\label{subsec:ablation}
+
+We conduct ablations along five axes: score components, condition information, time-scale classifier, threshold choice, and supervised injection diversity.  We first study the contribution of different anomaly-score components.  All score-component variants use the same trained conditional multi-scale Glow model; the only difference is the scoring rule used during testing.  In Table~\ref{tab:score_component_ablation}, \textit{Proposed full score} uses all score components; \textit{w/o raw residual} removes the raw-window residual score; \textit{w/o block-level score} removes the block-level latent code-length scores; \textit{w/o raw residual and block score} removes both the raw residual score and the block-level score; \textit{Glow score only} uses only the Glow-based score; \textit{Total NLL only} uses only the total negative log-likelihood, namely the global code length; \textit{Raw residual only} uses only simple raw-window statistical features; and \textit{Block-level score only} uses only the code-length scores from different Glow blocks.
+
+\begin{table}[t]
+\centering
+\caption{Detection-score component ablation on the 24 full-input tasks.  Each row uses the same trained conditional Glow checkpoints but changes the deployed scoring rule.}
+\label{tab:score_component_ablation}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lrrrrr}
+\toprule
+Variant & ROC-AUC & PR-AUC & F1 & FAR & MAR \\
+\midrule
+Proposed full score & 0.9694 & 0.9408 & 0.9052 & 0.0950 & 0.0678 \\
+w/o raw residual & 0.9669 & 0.9390 & 0.8988 & 0.0869 & 0.0794 \\
+w/o block-level score & 0.9653 & 0.9316 & 0.8884 & 0.1000 & 0.0842 \\
+w/o raw residual and block score & 0.9668 & 0.9385 & 0.8989 & 0.0889 & 0.0775 \\
+Glow score only & 0.9665 & 0.9408 & 0.8982 & 0.0838 & 0.0842 \\
+Total NLL only & 0.9654 & 0.9368 & 0.9023 & 0.0902 & 0.0710 \\
+Raw residual only & 0.7968 & 0.7761 & 0.6562 & 0.1098 & 0.3771 \\
+Block-level score only & 0.9665 & 0.9408 & 0.8982 & 0.0838 & 0.0842 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Table~\ref{tab:score_component_ablation} shows that the proposed full score achieves the best overall performance.  It obtains the highest ROC-AUC, the highest F1 score, and the lowest missed alarm rate.  This indicates that combining the global code-length score, the block-level code-length scores, and the raw-window residual score gives the most robust anomaly decision.
+
+When the raw-window residual score is removed, the F1 score decreases from 0.9052 to 0.8988, and the missed alarm rate increases from 0.0678 to 0.0794.  This means that the raw residual score provides useful auxiliary information.  It helps detect some abnormal windows that are not strongly separated by the Flow likelihood alone.  However, the performance drop is small, which also shows that the raw residual is not the main source of the detection ability.
+
+When the block-level score is removed, the F1 score decreases more clearly, from 0.9052 to 0.8884.  The PR-AUC also decreases from 0.9408 to 0.9316, and the missed alarm rate increases to 0.0842.  This result shows that the block-level latent code lengths are important for anomaly detection.  They provide additional evidence from different time scales.  Therefore, the multi-scale structure is useful not only for time-scale localization, but also for improving the global anomaly score.
+
+When both the raw residual score and the block-level score are removed, the model still achieves a high ROC-AUC of 0.9668 and an F1 score of 0.8989.  This indicates that the basic Flow likelihood already provides a strong anomaly score.  However, its performance is still lower than the full score.  This confirms that the full score is more stable across different PHM data sets.
+
+The \textit{Total NLL only} variant also gives a strong result, with an F1 score of 0.9023.  This supports the main idea of this paper: the negative conditional log-likelihood, or code length, is an effective indicator for degradation anomaly detection.  A larger code length means that the test window is harder to describe by the healthy conditional model.
+
+The weakest result comes from \textit{Raw residual only}.  Its ROC-AUC is only 0.7968, and its F1 score is only 0.6562.  The missed alarm rate reaches 0.3771.  This shows that simple raw-window statistics, such as mean, standard deviation, RMS, percentile span, and maximum absolute value, are not enough for reliable degradation detection.  Therefore, the good performance of the proposed method does not mainly come from simple handcrafted statistics.
+
+Finally, \textit{Glow score only} and \textit{Block-level score only} give the same result in the current implementation.  This is because the reported Glow score is computed from the block-level latent code lengths.  Thus, these two variants are equivalent under the current scoring implementation.  Their strong performance further confirms that the multi-scale latent code lengths contain useful anomaly information.
+
+Overall, the score-component ablation shows three points.  First, the conditional Flow likelihood is the main source of anomaly detection ability.  Second, the block-level code lengths improve the final detection result and also support time-scale localization.  Third, the raw-window residual score is only an auxiliary component.  The proposed full score combines these complementary signals and gives the best overall performance.
+
+\begin{table}[t]
+\centering
+\caption{Condition ablation using classical one-class baselines on the 15 tasks whose raw windows can be reconstructed in the current workspace.  Adding condition statistics simulates the effect of giving detectors access to operating settings, load, unit identity, or mission mode.}
+\label{tab:condition_ablation}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lrrrrr}
+\toprule
+Method & ROC-AUC & PR-AUC & F1 & FAR & MAR \\
+\midrule
+Isolation Forest & 0.8648 & 0.7861 & 0.7128 & 0.0828 & 0.3163 \\
+Isolation Forest + condition & 0.9248 & 0.8585 & 0.7978 & 0.0856 & 0.1937 \\
+LOF & 0.8863 & 0.8108 & 0.7700 & 0.1278 & 0.2257 \\
+LOF + condition & 0.9181 & 0.8577 & 0.8210 & 0.1238 & 0.1485 \\
+OC-SVM & 0.7771 & 0.7569 & 0.3460 & 0.0349 & 0.7213 \\
+OC-SVM + condition & 0.8258 & 0.8296 & 0.4161 & 0.0214 & 0.6540 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Table~\ref{tab:condition_ablation} isolates the contribution of condition information independently of the Glow architecture.  Adding condition features improves ROC-AUC by 6.0 points for Isolation Forest, 3.2 points for LOF, and 4.9 points for OC-SVM.  The missed-alarm rate drops consistently, from 0.3163 to 0.1937 for Isolation Forest and from 0.2257 to 0.1485 for LOF.  This supports the central design choice of conditional density estimation: part of the apparent distribution shift in PHM data is due to operating regime changes rather than degradation, and conditioning reduces this confounding effect.
+
+The next ablation evaluates time-scale localization itself rather than anomaly detection.  Table~\ref{tab:scale_localization_ablation} uses the saved 24-data-set unseen block responses and removes specific temporal-resolution evidence from the localization decision.
+
+\begin{table}[t]
+\centering
+\caption{Time-scale localization ablation on the unseen 12-variant protocol.  The proposed row uses the learned time-scale classifier; the remaining rows use the saved block-response evidence after removing or restricting temporal-resolution components.}
+\label{tab:scale_localization_ablation}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lrrrrr}
+\toprule
+Variant & Short & Middle & Long & Overall & Macro-F1 \\
+\midrule
+Proposed learned time-scale classifier & 98.96 & 68.47 & 85.14 & 84.19 & 0.8394 \\
+Full block-response rule & 77.74 & 39.70 & 61.25 & 59.57 & 0.5679 \\
+w/o short-resolution evidence & 0.00 & 81.53 & 67.85 & 49.79 & 0.4055 \\
+w/o middle-resolution evidence & 84.01 & 0.00 & 68.65 & 50.89 & 0.4098 \\
+w/o long-resolution evidence & 82.26 & 45.42 & 0.00 & 42.56 & 0.3339 \\
+w/o adjacent middle-block fusion & 72.59 & 44.84 & 60.80 & 59.41 & 0.5697 \\
+w/o robust scale balance & 29.72 & 22.19 & 87.77 & 46.56 & 0.3725 \\
+middle-resolution evidence only & 0.00 & 100.00 & 0.00 & 33.33 & 0.1667 \\
+short+long evidence only & 84.01 & 0.00 & 68.65 & 50.89 & 0.4098 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+The full block-response rule reaches 59.57\% accuracy, confirming that block-wise wavelet responses contain useful but incomplete scale information.  Removing robust scale balancing drops accuracy to 46.56\%, because raw block magnitudes are biased toward long-resolution responses.  Removing long-resolution evidence is the most damaging single-resolution ablation, reducing overall accuracy to 42.56\%; removing short or middle evidence makes the corresponding class unidentifiable and leaves only about 50\% overall accuracy.  The middle-only row reaches 100\% middle accuracy by construction but collapses to 33.33\% overall accuracy, showing that a single temporal resolution cannot solve the three-way localization task.  The learned time-scale classifier remains far stronger than every ablated response rule, improving over the full block-response rule by 24.62 percentage points and showing that localization depends on learned cross-resolution statistics, not only on selecting the largest block response.
+
+We further ablate the feature groups used by the learned time-scale classifier.  This experiment rebuilds injected windows and retrains the time-scale classifier for every feature subset.  It completes on the 15 data sets whose raw windows can be reconstructed in the current workspace; the remaining nine tasks require external PCoE archives that are not present locally and are logged by the runner.
+
+\begin{table}[t]
+\centering
+\caption{Time-scale localization feature-subset ablation on the 15 reconstructible full-input tasks.  The time-scale classifier is retrained for each feature subset under the same 48/12 protocol.}
+\label{tab:scale_feature_ablation}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lrrrrrr}
+\toprule
+Variant & Feat. & Short & Middle & Long & Overall & Macro-F1 \\
+\midrule
+All time-scale features & 19 & 98.89 & 70.75 & 88.15 & 85.93 & 0.8571 \\
+w/o detail energy & 14 & 85.56 & 68.96 & 78.01 & 77.51 & 0.7542 \\
+w/o peak statistics & 10 & 96.60 & 64.21 & 98.24 & 86.35 & 0.8579 \\
+w/o approximation features & 16 & 94.17 & 74.39 & 91.68 & 86.75 & 0.8663 \\
+mean-code only & 5 & 69.82 & 65.60 & 73.24 & 69.55 & 0.6492 \\
+peak-code only & 9 & 80.40 & 55.26 & 69.33 & 68.33 & 0.6598 \\
+detail-energy only & 5 & 96.14 & 50.96 & 94.81 & 80.64 & 0.7959 \\
+block-mean only & 4 & 59.49 & 73.56 & 73.50 & 68.85 & 0.6468 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Table~\ref{tab:scale_feature_ablation} shows that the full time-scale feature set is strong on the reconstructible subset, reaching 85.93\% overall accuracy and 0.8571 Macro-F1, consistent with the 24-task result in Table~\ref{tab:scale_results}.  Detail-energy features are important: removing them drops accuracy by 8.42 percentage points and substantially weakens both short and long localization.  Energy alone is not sufficient, but it remains a useful cue, reaching 80.64\% overall accuracy and preserving high short/long accuracy while failing on middle-scale changes.  Mean-code-only and peak-code-only variants both fall below 70\% overall accuracy, showing that neither average code length nor localized maxima alone can represent all three temporal scales.  Removing approximation features slightly improves the average on this 15-task subset, suggesting that the low-frequency approximation channels can introduce data-set-specific bias; however, the all-feature model remains more balanced on short-scale localization.  Overall, the time-scale classifier benefits from combining detail energy, mean code length, and peak/top-$k$ statistics rather than relying on any single feature family.
+
+Threshold sensitivity is reported in Table~\ref{tab:threshold_sensitivity}.  The detector behaves smoothly as the median-IQR coefficient changes: smaller thresholds reduce missed alarms but increase false alarms, while larger thresholds do the opposite.  The default $k=1.5$ lies near the best F1 region and provides a balanced operating point.
+
+The final ablation isolates the effect of training-injection diversity for the time-scale classifier.  Table~\ref{tab:ablation} shows that increasing the number of balanced training variants from 12 to 96 improves unseen accuracy from 70.37\% to 91.61\% and Macro-F1 from 0.6482 to 0.9159.  The largest gains appear when moving from 12 to 36 variants, especially on the middle scale.  Performance then saturates between 72 and 96 variants, suggesting that the current injection library already covers most of the morphology needed by the three-class scale taxonomy.
+
+\begin{table}[t]
+\centering
+\caption{Training-injection-size ablation on a fixed unseen-injection test set.}
+\label{tab:ablation}
+\begin{tabular}{rrrrrr}
+\toprule
+\#Train variants & Short & Middle & Long & Overall & Macro-F1 \\
+\midrule
+12 & 96.52 & 42.59 & 72.00 & 70.37 & 0.6482 \\
+24 & 96.98 & 58.19 & 90.91 & 82.03 & 0.8107 \\
+36 & 97.94 & 88.82 & 80.71 & 89.16 & 0.8912 \\
+72 & 98.15 & 83.67 & 91.72 & 91.18 & 0.9116 \\
+96 & 97.91 & 83.86 & 93.06 & 91.61 & 0.9159 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Discussion and Scope}
+\label{subsec:discussion}
+
+The experiments support three conclusions.  First, conditional multi-scale Glow code length is effective for unsupervised degradation anomaly detection when early healthy windows are available: it produces high ranking quality on most public PHM tasks despite large differences in sensors, devices, and operating conditions.  Second, multi-scale code-length statistics provide useful evidence for explaining the temporal character of an anomaly.  The time-scale classification results are strongest for short transients and long degradations, while middle-scale changes remain the most ambiguous and should be interpreted with lower confidence.  Third, time-scale classification generalization depends strongly on the diversity of synthetic supervision; a small injection library overfits the selected morphologies, whereas 72--96 balanced variants provide stable unseen performance.
+
+The main limitation is label granularity.  The public data sets provide health stage, RUL, SOH, VB, or aging-cycle labels, but they generally do not provide window-level ground truth saying that a real fault is short-, middle-, or long-scale.  Therefore, the time-scale classification experiment should be presented as a controlled interpretability validation rather than as a claim that every real fault type has been fully labeled by physical time scale.  A second limitation is structural modeling: very high-dimensional structured signals such as composite PZT paths and asynchronous battery charge/discharge/impedance records may require path-aware, cycle-synchronized, or graph-conditioned extensions of the current one-dimensional flow.

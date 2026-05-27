@@ -1,0 +1,49 @@
+{
+  "dataset": "igbt",
+  "path": "/home/user/\u4e0b\u8f7d/PHM\uff08\u590d\u4ef6\uff09/8. IGBT Accelerated Aging/IGBTAgingData_04022009/Data/Thermal Overstress Aging with Square Signal at gate and SMU data/Aging Data",
+  "protocol": "Raw IGBT transient time-domain waveforms. Labels are early-vs-late aging files per device.",
+  "signal_names": [
+    "gateSignalVoltage",
+    "gateEmitterVoltage",
+    "collectorEmitterVoltage",
+    "collectorEmitterCurrentSignal"
+  ],
+  "x_channels": 4,
+  "y_channels": 1,
+  "window": 1024,
+  "train_windows": 338,
+  "val_windows": 85,
+  "eval_windows": 694,
+  "eval_normal_windows": 423,
+  "eval_anomaly_windows": 153,
+  "x_mean": [
+    5.0025177001953125,
+    5.147183418273926,
+    4.247292995452881,
+    2.1622273921966553
+  ],
+  "x_std": [
+    7.978720664978027,
+    6.7967305183410645,
+    1.21321439743042,
+    2.283520221710205
+  ],
+  "y_mean": [
+    0.0
+  ],
+  "y_std": [
+    1.0
+  ],
+  "n_flow": 3,
+  "n_block": 4,
+  "score_mode": "block_mean",
+  "final_score_mode": "multiscale_mean",
+  "hybrid_feature_weight": 1.0,
+  "wavelet_feature_weight": 1.0,
+  "scale_supervision_weight": 0.0,
+  "scale_supervision_temperature": 0.35,
+  "threshold_method": "median_iqr",
+  "threshold_quantile": 0.95,
+  "threshold_iqr_k": 1.5,
+  "seed": 42
+}

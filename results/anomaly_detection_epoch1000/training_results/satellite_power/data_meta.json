@@ -1,0 +1,67 @@
+{
+  "dataset": "satellite_power",
+  "path": "/home/user/\u4e0b\u8f7d/PHM_PCoE_new_downloads_2026-05-11/16. Small Satellite Power Simulation/16. Small Satellite Power Simulation Data Set.zip",
+  "protocol": "Small satellite power simulation step-level raw voltage/current/temperature/capacity/energy windows.",
+  "signal_names": [
+    "time",
+    "relativeTime",
+    "voltage",
+    "current",
+    "temperature",
+    "capacity",
+    "energy"
+  ],
+  "condition_names": [
+    "pack_id",
+    "mode_type",
+    "relative_step"
+  ],
+  "x_channels": 7,
+  "y_channels": 3,
+  "window": 1024,
+  "train_windows": 328,
+  "val_windows": 82,
+  "eval_windows": 1640,
+  "eval_normal_windows": 410,
+  "eval_anomaly_windows": 410,
+  "x_mean": [
+    11355.220703125,
+    29.99966049194336,
+    8.33105754852295,
+    0.0251146387308836,
+    -6.524122727569193e-05,
+    0.0011942769633606076,
+    0.009930483065545559
+  ],
+  "x_std": [
+    7257.32763671875,
+    17.33683967590332,
+    0.06598272919654846,
+    0.1602841019630432,
+    0.0002503432333469391,
+    0.0010086719412356615,
+    0.008347291499376297
+  ],
+  "y_mean": [
+    1.0640244483947754,
+    1.3902438879013062,
+    0.1257270872592926
+  ],
+  "y_std": [
+    0.24479635059833527,
+    0.49401533603668213,
+    0.07278809696435928
+  ],
+  "n_flow": 3,
+  "n_block": 4,
+  "score_mode": "block_mean",
+  "final_score_mode": "multiscale_mean",
+  "hybrid_feature_weight": 1.0,
+  "wavelet_feature_weight": 1.0,
+  "scale_supervision_weight": 0.0,
+  "scale_supervision_temperature": 0.35,
+  "threshold_method": "median_iqr",
+  "threshold_quantile": 0.95,
+  "threshold_iqr_k": 1.5,
+  "seed": 42
+}

@@ -1,0 +1,60 @@
+{
+  "dataset": "milling",
+  "path": "/home/user/\u684c\u9762/glow-test-condition-test4-canbe-backup-PHM/PHM/3. Milling/mill.mat",
+  "protocol": "NASA Milling raw windows. Clean normal training uses VB <= clean_vb; evaluation labels use normal VB <= worn_vb and anomaly VB > worn_vb.",
+  "clean_vb": 0.1,
+  "worn_vb": 0.3,
+  "signal_names": [
+    "smcAC",
+    "smcDC",
+    "vib_table",
+    "vib_spindle",
+    "AE_table",
+    "AE_spindle"
+  ],
+  "condition_names": [
+    "DOC",
+    "feed",
+    "material"
+  ],
+  "x_channels": 6,
+  "y_channels": 3,
+  "window": 1024,
+  "train_windows": 166,
+  "val_windows": 41,
+  "eval_windows": 1305,
+  "eval_normal_windows": 684,
+  "eval_anomaly_windows": 621,
+  "x_mean": [
+    -0.1718706488609314,
+    4.1985344886779785,
+    0.99104905128479,
+    0.3140294551849365,
+    0.14190274477005005,
+    0.18273837864398956
+  ],
+  "x_std": [
+    1.1445947885513306,
+    1.7018541097640991,
+    0.6029468178749084,
+    0.06624425947666168,
+    0.04307917505502701,
+    0.050452303141355515
+  ],
+  "y_mean": [
+    1.034638524055481,
+    0.33885541558265686,
+    1.283132553100586
+  ],
+  "y_std": [
+    0.36395028233528137,
+    0.11966023594141006,
+    0.45052027702331543
+  ],
+  "baseline_train_windows": 166,
+  "baseline_val_windows": 41,
+  "baseline_eval_windows": 1024,
+  "baseline_channels": 6,
+  "baseline_seq_len": 128,
+  "baseline_pca_components": 64
+}

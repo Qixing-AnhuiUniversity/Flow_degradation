@@ -1,0 +1,4 @@
+dataset,display_name,reason
+trebuchet,Trebuchet,NASA PCoE public page points to a broken/retired download target; no usable mirror was found without additional access.
+cnc_milling,CNC Milling Machine,The current public source redirects to Kaggle/managed mirrors that require credentials not available in this session.
+anemometer,Anemometer,The listed public archive target is unavailable; no direct anonymous mirror was found.

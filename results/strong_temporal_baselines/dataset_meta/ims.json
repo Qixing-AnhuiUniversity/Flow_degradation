@@ -1,0 +1,47 @@
+{
+  "dataset": "ims_bearing",
+  "path": "/home/user/\u684c\u9762/glow-test-condition-test4-canbe-backup-PHM/PHM/4. Bearings/2nd_test",
+  "protocol": "IMS run-to-failure raw vibration. Default uses Set 2 Bearing 1: first 300 files for healthy training; fault/anomaly onset at sample 533. When --ims_channel is -1, all vibration columns in each raw file are used.",
+  "ims_set": "2nd_test",
+  "ims_channel_zero_based": -1,
+  "signal_names": [
+    "vibration_ch_1",
+    "vibration_ch_2",
+    "vibration_ch_3",
+    "vibration_ch_4"
+  ],
+  "ims_train_files": 300,
+  "ims_fault_start": 533,
+  "x_channels": 4,
+  "y_channels": 1,
+  "window": 1024,
+  "train_windows": 240,
+  "val_windows": 60,
+  "eval_windows": 900,
+  "eval_normal_windows": 533,
+  "eval_anomaly_windows": 367,
+  "x_mean": [
+    -0.002292483579367399,
+    -0.001523410901427269,
+    -0.0016372643876820803,
+    -0.0029325976502150297
+  ],
+  "x_std": [
+    0.07023224234580994,
+    0.08472629636526108,
+    0.08740167319774628,
+    0.050717417150735855
+  ],
+  "y_mean": [
+    0.0
+  ],
+  "y_std": [
+    1.0
+  ],
+  "baseline_train_windows": 240,
+  "baseline_val_windows": 60,
+  "baseline_eval_windows": 900,
+  "baseline_channels": 4,
+  "baseline_seq_len": 128,
+  "baseline_pca_components": 64
+}

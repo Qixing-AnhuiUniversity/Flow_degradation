@@ -1,0 +1,433 @@
+dataset,display_name,protocol,true_scale,pred_scale,count
+algae,Algae Raceway,seen_48_eval_windows,short,short,2568
+algae,Algae Raceway,seen_48_eval_windows,short,middle,24
+algae,Algae Raceway,seen_48_eval_windows,short,long,0
+algae,Algae Raceway,seen_48_eval_windows,middle,short,2
+algae,Algae Raceway,seen_48_eval_windows,middle,middle,2305
+algae,Algae Raceway,seen_48_eval_windows,middle,long,285
+algae,Algae Raceway,seen_48_eval_windows,long,short,0
+algae,Algae Raceway,seen_48_eval_windows,long,middle,192
+algae,Algae Raceway,seen_48_eval_windows,long,long,2400
+algae,Algae Raceway,unseen_18_generalization,short,short,972
+algae,Algae Raceway,unseen_18_generalization,short,middle,0
+algae,Algae Raceway,unseen_18_generalization,short,long,0
+algae,Algae Raceway,unseen_18_generalization,middle,short,0
+algae,Algae Raceway,unseen_18_generalization,middle,middle,833
+algae,Algae Raceway,unseen_18_generalization,middle,long,139
+algae,Algae Raceway,unseen_18_generalization,long,short,0
+algae,Algae Raceway,unseen_18_generalization,long,middle,23
+algae,Algae Raceway,unseen_18_generalization,long,long,949
+composites,Composite Laminate Fatigue,seen_48_eval_windows,short,short,12261
+composites,Composite Laminate Fatigue,seen_48_eval_windows,short,middle,24
+composites,Composite Laminate Fatigue,seen_48_eval_windows,short,long,51
+composites,Composite Laminate Fatigue,seen_48_eval_windows,middle,short,1
+composites,Composite Laminate Fatigue,seen_48_eval_windows,middle,middle,11752
+composites,Composite Laminate Fatigue,seen_48_eval_windows,middle,long,583
+composites,Composite Laminate Fatigue,seen_48_eval_windows,long,short,0
+composites,Composite Laminate Fatigue,seen_48_eval_windows,long,middle,718
+composites,Composite Laminate Fatigue,seen_48_eval_windows,long,long,11618
+composites,Composite Laminate Fatigue,unseen_18_generalization,short,short,4528
+composites,Composite Laminate Fatigue,unseen_18_generalization,short,middle,42
+composites,Composite Laminate Fatigue,unseen_18_generalization,short,long,56
+composites,Composite Laminate Fatigue,unseen_18_generalization,middle,short,46
+composites,Composite Laminate Fatigue,unseen_18_generalization,middle,middle,4054
+composites,Composite Laminate Fatigue,unseen_18_generalization,middle,long,526
+composites,Composite Laminate Fatigue,unseen_18_generalization,long,short,0
+composites,Composite Laminate Fatigue,unseen_18_generalization,long,middle,1
+composites,Composite Laminate Fatigue,unseen_18_generalization,long,long,4625
+milling,NASA Milling,seen_48_eval_windows,short,short,9709
+milling,NASA Milling,seen_48_eval_windows,short,middle,19
+milling,NASA Milling,seen_48_eval_windows,short,long,0
+milling,NASA Milling,seen_48_eval_windows,middle,short,20
+milling,NASA Milling,seen_48_eval_windows,middle,middle,8984
+milling,NASA Milling,seen_48_eval_windows,middle,long,724
+milling,NASA Milling,seen_48_eval_windows,long,short,0
+milling,NASA Milling,seen_48_eval_windows,long,middle,584
+milling,NASA Milling,seen_48_eval_windows,long,long,9144
+milling,NASA Milling,unseen_18_generalization,short,short,3648
+milling,NASA Milling,unseen_18_generalization,short,middle,0
+milling,NASA Milling,unseen_18_generalization,short,long,0
+milling,NASA Milling,unseen_18_generalization,middle,short,10
+milling,NASA Milling,unseen_18_generalization,middle,middle,3064
+milling,NASA Milling,unseen_18_generalization,middle,long,574
+milling,NASA Milling,unseen_18_generalization,long,short,0
+milling,NASA Milling,unseen_18_generalization,long,middle,6
+milling,NASA Milling,unseen_18_generalization,long,long,3642
+ims,IMS Bearings,seen_48_eval_windows,short,short,8320
+ims,IMS Bearings,seen_48_eval_windows,short,middle,53
+ims,IMS Bearings,seen_48_eval_windows,short,long,155
+ims,IMS Bearings,seen_48_eval_windows,middle,short,12
+ims,IMS Bearings,seen_48_eval_windows,middle,middle,6163
+ims,IMS Bearings,seen_48_eval_windows,middle,long,2353
+ims,IMS Bearings,seen_48_eval_windows,long,short,112
+ims,IMS Bearings,seen_48_eval_windows,long,middle,1390
+ims,IMS Bearings,seen_48_eval_windows,long,long,7026
+ims,IMS Bearings,unseen_18_generalization,short,short,3092
+ims,IMS Bearings,unseen_18_generalization,short,middle,0
+ims,IMS Bearings,unseen_18_generalization,short,long,106
+ims,IMS Bearings,unseen_18_generalization,middle,short,42
+ims,IMS Bearings,unseen_18_generalization,middle,middle,1802
+ims,IMS Bearings,unseen_18_generalization,middle,long,1354
+ims,IMS Bearings,unseen_18_generalization,long,short,40
+ims,IMS Bearings,unseen_18_generalization,long,middle,747
+ims,IMS Bearings,unseen_18_generalization,long,long,2411
+battery_nasa,NASA Battery,seen_48_eval_windows,short,short,12696
+battery_nasa,NASA Battery,seen_48_eval_windows,short,middle,98
+battery_nasa,NASA Battery,seen_48_eval_windows,short,long,6
+battery_nasa,NASA Battery,seen_48_eval_windows,middle,short,8
+battery_nasa,NASA Battery,seen_48_eval_windows,middle,middle,11887
+battery_nasa,NASA Battery,seen_48_eval_windows,middle,long,905
+battery_nasa,NASA Battery,seen_48_eval_windows,long,short,0
+battery_nasa,NASA Battery,seen_48_eval_windows,long,middle,733
+battery_nasa,NASA Battery,seen_48_eval_windows,long,long,12067
+battery_nasa,NASA Battery,unseen_18_generalization,short,short,4793
+battery_nasa,NASA Battery,unseen_18_generalization,short,middle,5
+battery_nasa,NASA Battery,unseen_18_generalization,short,long,2
+battery_nasa,NASA Battery,unseen_18_generalization,middle,short,0
+battery_nasa,NASA Battery,unseen_18_generalization,middle,middle,4589
+battery_nasa,NASA Battery,unseen_18_generalization,middle,long,211
+battery_nasa,NASA Battery,unseen_18_generalization,long,short,0
+battery_nasa,NASA Battery,unseen_18_generalization,long,middle,14
+battery_nasa,NASA Battery,unseen_18_generalization,long,long,4786
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,short,short,891
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,short,middle,5
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,short,long,0
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,middle,short,0
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,middle,middle,789
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,middle,long,107
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,long,short,0
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,long,middle,98
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,long,long,798
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,short,short,336
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,short,middle,0
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,short,long,0
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,middle,short,3
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,middle,middle,269
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,middle,long,64
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,long,short,0
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,long,middle,1
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,long,long,335
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,short,short,2193
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,short,middle,134
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,short,long,25
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,middle,short,125
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,middle,middle,1697
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,middle,long,530
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,long,short,0
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,long,middle,261
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,long,long,2091
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,short,short,810
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,short,middle,39
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,short,long,33
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,middle,short,34
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,middle,middle,635
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,middle,long,213
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,long,short,2
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,long,middle,71
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,long,long,809
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,short,short,2009
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,short,middle,23
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,short,long,0
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,middle,short,3
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,middle,middle,1796
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,middle,long,233
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,long,short,0
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,long,middle,187
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,long,long,1845
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,short,short,762
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,short,middle,0
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,short,long,0
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,middle,short,13
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,middle,middle,632
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,middle,long,117
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,long,short,0
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,long,middle,1
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,long,long,761
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,short,short,4675
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,short,middle,299
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,short,long,50
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,middle,short,251
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,middle,middle,3684
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,middle,long,1089
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,long,short,1
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,long,middle,539
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,long,long,4484
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,short,short,1772
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,short,middle,83
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,short,long,29
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,middle,short,82
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,middle,middle,1413
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,middle,long,389
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,long,short,0
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,long,middle,143
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,long,long,1741
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,short,short,312
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,short,middle,8
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,short,long,0
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,middle,short,1
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,middle,middle,277
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,middle,long,42
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,long,short,0
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,long,middle,28
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,long,long,292
+igbt,IGBT Accelerated Aging,unseen_18_generalization,short,short,113
+igbt,IGBT Accelerated Aging,unseen_18_generalization,short,middle,7
+igbt,IGBT Accelerated Aging,unseen_18_generalization,short,long,0
+igbt,IGBT Accelerated Aging,unseen_18_generalization,middle,short,1
+igbt,IGBT Accelerated Aging,unseen_18_generalization,middle,middle,99
+igbt,IGBT Accelerated Aging,unseen_18_generalization,middle,long,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,long,short,0
+igbt,IGBT Accelerated Aging,unseen_18_generalization,long,middle,4
+igbt,IGBT Accelerated Aging,unseen_18_generalization,long,long,116
+battery_randomized,Randomized Battery,seen_48_eval_windows,short,short,1533
+battery_randomized,Randomized Battery,seen_48_eval_windows,short,middle,3
+battery_randomized,Randomized Battery,seen_48_eval_windows,short,long,0
+battery_randomized,Randomized Battery,seen_48_eval_windows,middle,short,1
+battery_randomized,Randomized Battery,seen_48_eval_windows,middle,middle,1439
+battery_randomized,Randomized Battery,seen_48_eval_windows,middle,long,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,long,short,0
+battery_randomized,Randomized Battery,seen_48_eval_windows,long,middle,59
+battery_randomized,Randomized Battery,seen_48_eval_windows,long,long,1477
+battery_randomized,Randomized Battery,unseen_18_generalization,short,short,575
+battery_randomized,Randomized Battery,unseen_18_generalization,short,middle,1
+battery_randomized,Randomized Battery,unseen_18_generalization,short,long,0
+battery_randomized,Randomized Battery,unseen_18_generalization,middle,short,0
+battery_randomized,Randomized Battery,unseen_18_generalization,middle,middle,531
+battery_randomized,Randomized Battery,unseen_18_generalization,middle,long,45
+battery_randomized,Randomized Battery,unseen_18_generalization,long,short,0
+battery_randomized,Randomized Battery,unseen_18_generalization,long,middle,9
+battery_randomized,Randomized Battery,unseen_18_generalization,long,long,567
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,short,short,2468
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,short,middle,94
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,short,long,14
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,middle,short,54
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,middle,middle,2363
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,middle,long,159
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,long,short,0
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,long,middle,114
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,long,long,2462
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,short,short,921
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,short,middle,39
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,short,long,6
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,middle,short,6
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,middle,middle,944
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,middle,long,16
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,long,short,7
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,long,middle,67
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,long,long,892
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,short,short,3060
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,short,middle,73
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,short,long,3
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,middle,short,19
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,middle,middle,2916
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,middle,long,201
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,long,short,0
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,long,middle,197
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,long,long,2939
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,short,short,1125
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,short,middle,51
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,short,long,0
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,middle,short,5
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,middle,middle,1157
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,middle,long,14
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,long,short,5
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,long,middle,27
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,long,long,1144
+hirf,HIRF Battery,seen_48_eval_windows,short,short,1783
+hirf,HIRF Battery,seen_48_eval_windows,short,middle,9
+hirf,HIRF Battery,seen_48_eval_windows,short,long,0
+hirf,HIRF Battery,seen_48_eval_windows,middle,short,0
+hirf,HIRF Battery,seen_48_eval_windows,middle,middle,1697
+hirf,HIRF Battery,seen_48_eval_windows,middle,long,95
+hirf,HIRF Battery,seen_48_eval_windows,long,short,1
+hirf,HIRF Battery,seen_48_eval_windows,long,middle,116
+hirf,HIRF Battery,seen_48_eval_windows,long,long,1675
+hirf,HIRF Battery,unseen_18_generalization,short,short,671
+hirf,HIRF Battery,unseen_18_generalization,short,middle,1
+hirf,HIRF Battery,unseen_18_generalization,short,long,0
+hirf,HIRF Battery,unseen_18_generalization,middle,short,0
+hirf,HIRF Battery,unseen_18_generalization,middle,middle,565
+hirf,HIRF Battery,unseen_18_generalization,middle,long,107
+hirf,HIRF Battery,unseen_18_generalization,long,short,0
+hirf,HIRF Battery,unseen_18_generalization,long,middle,0
+hirf,HIRF Battery,unseen_18_generalization,long,long,672
+ncmapss,N-CMAPSS,seen_48_eval_windows,short,short,1680
+ncmapss,N-CMAPSS,seen_48_eval_windows,short,middle,16
+ncmapss,N-CMAPSS,seen_48_eval_windows,short,long,0
+ncmapss,N-CMAPSS,seen_48_eval_windows,middle,short,1
+ncmapss,N-CMAPSS,seen_48_eval_windows,middle,middle,1608
+ncmapss,N-CMAPSS,seen_48_eval_windows,middle,long,87
+ncmapss,N-CMAPSS,seen_48_eval_windows,long,short,0
+ncmapss,N-CMAPSS,seen_48_eval_windows,long,middle,97
+ncmapss,N-CMAPSS,seen_48_eval_windows,long,long,1599
+ncmapss,N-CMAPSS,unseen_18_generalization,short,short,636
+ncmapss,N-CMAPSS,unseen_18_generalization,short,middle,0
+ncmapss,N-CMAPSS,unseen_18_generalization,short,long,0
+ncmapss,N-CMAPSS,unseen_18_generalization,middle,short,0
+ncmapss,N-CMAPSS,unseen_18_generalization,middle,middle,531
+ncmapss,N-CMAPSS,unseen_18_generalization,middle,long,105
+ncmapss,N-CMAPSS,unseen_18_generalization,long,short,0
+ncmapss,N-CMAPSS,unseen_18_generalization,long,middle,0
+ncmapss,N-CMAPSS,unseen_18_generalization,long,long,636
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,short,short,891
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,short,middle,5
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,short,long,0
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,middle,short,0
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,middle,middle,789
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,middle,long,107
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,long,short,0
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,long,middle,98
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,long,long,798
+phm08_fd001,PHM08 FD001,unseen_18_generalization,short,short,336
+phm08_fd001,PHM08 FD001,unseen_18_generalization,short,middle,0
+phm08_fd001,PHM08 FD001,unseen_18_generalization,short,long,0
+phm08_fd001,PHM08 FD001,unseen_18_generalization,middle,short,3
+phm08_fd001,PHM08 FD001,unseen_18_generalization,middle,middle,269
+phm08_fd001,PHM08 FD001,unseen_18_generalization,middle,long,64
+phm08_fd001,PHM08 FD001,unseen_18_generalization,long,short,0
+phm08_fd001,PHM08 FD001,unseen_18_generalization,long,middle,1
+phm08_fd001,PHM08 FD001,unseen_18_generalization,long,long,335
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,short,short,2193
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,short,middle,134
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,short,long,25
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,middle,short,125
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,middle,middle,1697
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,middle,long,530
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,long,short,0
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,long,middle,261
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,long,long,2091
+phm08_fd002,PHM08 FD002,unseen_18_generalization,short,short,810
+phm08_fd002,PHM08 FD002,unseen_18_generalization,short,middle,39
+phm08_fd002,PHM08 FD002,unseen_18_generalization,short,long,33
+phm08_fd002,PHM08 FD002,unseen_18_generalization,middle,short,34
+phm08_fd002,PHM08 FD002,unseen_18_generalization,middle,middle,635
+phm08_fd002,PHM08 FD002,unseen_18_generalization,middle,long,213
+phm08_fd002,PHM08 FD002,unseen_18_generalization,long,short,2
+phm08_fd002,PHM08 FD002,unseen_18_generalization,long,middle,71
+phm08_fd002,PHM08 FD002,unseen_18_generalization,long,long,809
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,short,short,2009
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,short,middle,23
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,short,long,0
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,middle,short,3
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,middle,middle,1796
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,middle,long,233
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,long,short,0
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,long,middle,187
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,long,long,1845
+phm08_fd003,PHM08 FD003,unseen_18_generalization,short,short,762
+phm08_fd003,PHM08 FD003,unseen_18_generalization,short,middle,0
+phm08_fd003,PHM08 FD003,unseen_18_generalization,short,long,0
+phm08_fd003,PHM08 FD003,unseen_18_generalization,middle,short,13
+phm08_fd003,PHM08 FD003,unseen_18_generalization,middle,middle,632
+phm08_fd003,PHM08 FD003,unseen_18_generalization,middle,long,117
+phm08_fd003,PHM08 FD003,unseen_18_generalization,long,short,0
+phm08_fd003,PHM08 FD003,unseen_18_generalization,long,middle,1
+phm08_fd003,PHM08 FD003,unseen_18_generalization,long,long,761
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,short,short,4675
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,short,middle,299
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,short,long,50
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,middle,short,251
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,middle,middle,3684
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,middle,long,1089
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,long,short,1
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,long,middle,539
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,long,long,4484
+phm08_fd004,PHM08 FD004,unseen_18_generalization,short,short,1772
+phm08_fd004,PHM08 FD004,unseen_18_generalization,short,middle,83
+phm08_fd004,PHM08 FD004,unseen_18_generalization,short,long,29
+phm08_fd004,PHM08 FD004,unseen_18_generalization,middle,short,82
+phm08_fd004,PHM08 FD004,unseen_18_generalization,middle,middle,1413
+phm08_fd004,PHM08 FD004,unseen_18_generalization,middle,long,389
+phm08_fd004,PHM08 FD004,unseen_18_generalization,long,short,0
+phm08_fd004,PHM08 FD004,unseen_18_generalization,long,middle,143
+phm08_fd004,PHM08 FD004,unseen_18_generalization,long,long,1741
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,short,short,3442
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,short,middle,9
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,short,long,5
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,middle,short,4
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,middle,middle,2727
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,middle,long,725
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,long,short,2
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,long,middle,444
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,long,long,3010
+femto_bearing,FEMTO Bearing,unseen_18_generalization,short,short,1295
+femto_bearing,FEMTO Bearing,unseen_18_generalization,short,middle,0
+femto_bearing,FEMTO Bearing,unseen_18_generalization,short,long,1
+femto_bearing,FEMTO Bearing,unseen_18_generalization,middle,short,9
+femto_bearing,FEMTO Bearing,unseen_18_generalization,middle,middle,880
+femto_bearing,FEMTO Bearing,unseen_18_generalization,middle,long,407
+femto_bearing,FEMTO Bearing,unseen_18_generalization,long,short,0
+femto_bearing,FEMTO Bearing,unseen_18_generalization,long,middle,134
+femto_bearing,FEMTO Bearing,unseen_18_generalization,long,long,1162
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,short,short,383
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,short,middle,1
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,short,long,0
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,middle,short,0
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,middle,middle,349
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,middle,long,35
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,long,short,0
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,long,middle,14
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,long,long,370
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,short,short,142
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,short,middle,2
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,short,long,0
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,middle,short,0
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,middle,middle,128
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,middle,long,16
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,long,short,0
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,long,middle,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,long,long,120
+satellite_power,Small Satellite Power,seen_48_eval_windows,short,short,1449
+satellite_power,Small Satellite Power,seen_48_eval_windows,short,middle,7
+satellite_power,Small Satellite Power,seen_48_eval_windows,short,long,0
+satellite_power,Small Satellite Power,seen_48_eval_windows,middle,short,0
+satellite_power,Small Satellite Power,seen_48_eval_windows,middle,middle,1353
+satellite_power,Small Satellite Power,seen_48_eval_windows,middle,long,103
+satellite_power,Small Satellite Power,seen_48_eval_windows,long,short,0
+satellite_power,Small Satellite Power,seen_48_eval_windows,long,middle,99
+satellite_power,Small Satellite Power,seen_48_eval_windows,long,long,1357
+satellite_power,Small Satellite Power,unseen_18_generalization,short,short,546
+satellite_power,Small Satellite Power,unseen_18_generalization,short,middle,0
+satellite_power,Small Satellite Power,unseen_18_generalization,short,long,0
+satellite_power,Small Satellite Power,unseen_18_generalization,middle,short,0
+satellite_power,Small Satellite Power,unseen_18_generalization,middle,middle,465
+satellite_power,Small Satellite Power,unseen_18_generalization,middle,long,81
+satellite_power,Small Satellite Power,unseen_18_generalization,long,short,0
+satellite_power,Small Satellite Power,unseen_18_generalization,long,middle,0
+satellite_power,Small Satellite Power,unseen_18_generalization,long,long,546
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,short,short,135
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,short,middle,7
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,short,long,2
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,middle,short,1
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,middle,middle,123
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,middle,long,20
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,long,short,0
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,long,middle,17
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,long,long,127
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,short,short,53
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,short,middle,1
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,short,long,0
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,middle,short,3
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,middle,middle,37
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,middle,long,14
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,long,short,0
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,long,middle,12
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,long,long,42
+battery_alt,Battery ALT,seen_48_eval_windows,short,short,510
+battery_alt,Battery ALT,seen_48_eval_windows,short,middle,2
+battery_alt,Battery ALT,seen_48_eval_windows,short,long,0
+battery_alt,Battery ALT,seen_48_eval_windows,middle,short,2
+battery_alt,Battery ALT,seen_48_eval_windows,middle,middle,468
+battery_alt,Battery ALT,seen_48_eval_windows,middle,long,42
+battery_alt,Battery ALT,seen_48_eval_windows,long,short,0
+battery_alt,Battery ALT,seen_48_eval_windows,long,middle,31
+battery_alt,Battery ALT,seen_48_eval_windows,long,long,481
+battery_alt,Battery ALT,unseen_18_generalization,short,short,192
+battery_alt,Battery ALT,unseen_18_generalization,short,middle,0
+battery_alt,Battery ALT,unseen_18_generalization,short,long,0
+battery_alt,Battery ALT,unseen_18_generalization,middle,short,1
+battery_alt,Battery ALT,unseen_18_generalization,middle,middle,157
+battery_alt,Battery ALT,unseen_18_generalization,middle,long,34
+battery_alt,Battery ALT,unseen_18_generalization,long,short,0
+battery_alt,Battery ALT,unseen_18_generalization,long,middle,0
+battery_alt,Battery ALT,unseen_18_generalization,long,long,192

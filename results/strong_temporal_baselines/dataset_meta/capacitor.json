@@ -1,0 +1,40 @@
+{
+  "dataset": "capacitor",
+  "path": "/home/user/\u684c\u9762/glow-test-condition-test4-canbe-backup-PHM/PHM/12. Capacitor Electrical Stress",
+  "protocol": "Raw capacitor transient VL/VO curves. In full-input mode every transient row contributes through contiguous grouped VL/VO mean/std/min/max curves; labels are early-vs-late stress trajectory stages.",
+  "signal_names": [
+    "VL",
+    "VO"
+  ],
+  "transient_group_size": null,
+  "x_channels": 2,
+  "y_channels": 2,
+  "window": 1024,
+  "train_windows": 2944,
+  "val_windows": 736,
+  "eval_windows": 17822,
+  "eval_normal_windows": 3680,
+  "eval_anomaly_windows": 3512,
+  "x_mean": [
+    0.5572659373283386,
+    3.2389016151428223
+  ],
+  "x_std": [
+    2.089646100997925,
+    4.788650035858154
+  ],
+  "y_mean": [
+    12.081521987915039,
+    0.10007729381322861
+  ],
+  "y_std": [
+    1.6097135543823242,
+    0.05763814598321915
+  ],
+  "baseline_train_windows": 512,
+  "baseline_val_windows": 256,
+  "baseline_eval_windows": 1024,
+  "baseline_channels": 2,
+  "baseline_seq_len": 128,
+  "baseline_pca_components": 36
+}

@@ -1,0 +1,1442 @@
+
+% !TeX spellcheck = en_US
+\documentclass[journal]{IEEEtranTIE}
+
+
+
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{picinpar}
+\usepackage{amsmath}
+\usepackage{url}
+\usepackage{flushend}
+\usepackage[latin1]{inputenc}
+\usepackage{colortbl}
+\usepackage{soul}
+\usepackage{multirow}
+\usepackage{pifont}
+\usepackage{color}
+\usepackage{alltt}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumerate}
+\usepackage{siunitx}
+\usepackage{breakurl}
+\usepackage{epstopdf}
+\usepackage{pbox}
+\usepackage{color}
+ \usepackage{booktabs}
+ \usepackage{graphicx}
+ \usepackage{makecell}
+\usepackage{booktabs,multirow,graphicx,amsmath,siunitx,url}
+ \usepackage[section]{placeins}
+ 
+ 
+ \renewcommand{\Re}{\operatorname{Re}}
+ \renewcommand{\Im}{\operatorname{Im}}
+
+% *** CITATION PACKAGES ***
+%
+\ifCLASSOPTIONcompsoc
+  % IEEE Computer Society needs nocompress option
+  % requires cite.sty v4.0 or later (November 2003)
+  \usepackage[nocompress]{cite}
+\else
+  % normal IEEE
+  \usepackage{cite}
+\fi
+
+
+%\usepackage{caption2}
+
+% *** GRAPHICS RELATED PACKAGES ***
+%
+\ifCLASSINFOpdf
+  %\usepackage[pdftex]{graphicx}
+
+\else
+
+\fi
+
+
+
+
+
+
+% *** MATH PACKAGES ***
+%
+\usepackage{amsmath}
+\usepackage{amssymb}
+%\usepackage[colorlinks,linkcolor=red,anchorcolor=bule,citecolor=red]{hyperref}
+
+\usepackage{amsfonts}
+\usepackage{ntheorem}
+%\theoremseparator{:}
+\theoremstyle{break}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem*{proof}{Proof}
+
+\usepackage[justification=centering]{caption}
+%\usepackage{caption2}
+\usepackage{algorithm}
+%\usepackage{algorithmic}
+\usepackage{algpseudocode}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{float}
+%\usepackage{subfigure}
+\renewcommand{\arraystretch}{1.5}
+\renewcommand{\TPTminimum}{1.03\linewidth}
+\renewcommand{\algorithmicrequire}{\textbf{Input:}}
+\renewcommand{\algorithmicensure}{\textbf{Output:}}
+
+
+
+
+
+
+
+% *** ALIGNMENT PACKAGES ***
+%
+\usepackage{array}
+\usepackage{tabularx}
+% Frank Mittelbach's and David Carlisle's array.sty patches and improves
+
+
+
+
+% *** SUBFIGURE PACKAGES ***
+\ifCLASSOPTIONcompsoc
+  \usepackage[caption=false,font=footnotesize,labelfont=sf,textfont=sf]{subfig}
+\else
+  \usepackage[caption=false,font=footnotesize]{subfig}
+\fi
+
+
+
+% *** FLOAT PACKAGES ***
+%
+\usepackage{fixltx2e}
+
+
+
+\usepackage{stfloats}
+
+
+
+\hyphenation{op-tical net-works semi-conduc-tor}
+
+\usepackage{epstopdf}
+\epstopdfsetup{suffix={}}
+\usepackage{tabu}
+%\usepackage{subfigure}
+\graphicspath{{figures/}}
+
+\begin{document}
+
+\title{Industrial Equipment Degradation Anomaly Detection Based on Multi-scale Conditional Normalizing Flow}
+\author{
+	Xing~Qi,~\IEEEmembership{Member,~IEEE,}
+%	Tingting~Qiu,
+%	Lassi~Aarniovuori,~\IEEEmembership{Senior Member,~IEEE,}
+%	Qian~Zhang,~~\IEEEmembership{Member,~IEEE,}
+	Jiazi~Xu~\IEEEmembership{Member,~IEEE,}
+	Wenping~Cao,~\IEEEmembership{Senior Member,~IEEE}
+	% <-this % stops a space
+	%Matias~Carrasco~Kind,	
+
+%	Qian~Zhang,~\IEEEmembership{Member,~IEEE,}
+%	Xiangping~Chen,
+
+	
+	%	\thanks{Rui Zhou is with the Department
+	%		of Electrical Engineering, Anhui University, China,
+	%		e-mail: 370442797@qq.com.}% <-this % stops a spac
+	%	% <-this % stops a space
+	
+%	\thanks{Xing Qi is with the Department
+%		of Electrical Engineering at Anhui University, China. (e-mail: 10031@ahu.edu.cn)}
+%	\thanks{Lassi Aarniovuori is with the Electrical Drives Laboratory at LUT University, Finland. (e-mail: lassi.aarniovuori@lut.ti)}
+%	\thanks{Qian Zhang is with the Department
+%		of Electrical Engineering at Anhui University, China. (e-mail: qianzh@ahu.edu.cn)}
+%	\thanks{ Xiangping Chen is with the School of Electrical Engineering, Guizhou University, China, (e-mail:  ee.xpchen@gzu.edu.cn)}% 
+%	\thanks{Wenping Cao is with the School of Engineering and Applied Science at Aston University, UK. (e-mail: caowenping@hotmail.com)}}
+
+%\author{Xing~Qi~\IEEEmembership{Member,~IEEE,}
+%	WenPing~Cao,~\IEEEmembership{Member,~IEEE,}% <-this % stops a space
+%%	\thanks{Rui Zhou is with the Department
+%%		of Electrical Engineering, Anhui University, China,
+%%		e-mail: 370442797@qq.com.}% <-this % stops a spac
+%%	% <-this % stops a space
+%	\thanks{Xing Qi is with the Department
+%		of Electrical Engineering, Anhui University, China,
+%		e-mail: 10031@ahu.edu.com.}% 
+%	\thanks{WenPing Cao is with the Department
+%		of Electrical Engineering, Anhui University, China,
+%		e-mail: zhengchb@ahu.edu.com.}
+}
+	
+%\author{\IEEEauthorblockN{Xing Qi}
+%	\IEEEauthorblockA{School of Electrical Engineering and\\Automation \\
+%		AnHui University\\
+%		Hefei, China \\
+%		Email: 10031@ahu.edu.cn}
+%	\and
+%	\IEEEauthorblockN{Matias Carrasco Kind}
+%	\IEEEauthorblockA{National Center for \\Supercompution Applications\\
+%		Urbana, USA\\
+%		Email: mcarras2@illinois.edu}
+%	\and
+%	\IEEEauthorblockN{Changbao Zheng}
+%	\IEEEauthorblockA{School of Electrical Engineering and\\Automation \\
+%		AnHui University\\
+%		Hefei, China \\
+%		Email: 10031@ahu.edu.cn}}
+
+
+
+
+
+% make the title area
+\maketitle
+
+% As a general rule, do not put math, special symbols or citations
+% in the abstract
+\begin{abstract}
+Industrial equipment may gradually degrade due to wear growth, material aging, fatigue growth, insulation aging, or electrochemical decay, making degradation state monitoring a critical task. However, measured signals usually contain not only pure degradation signals, but also short-time disturbances, medium-scale condition changes, and long-term degradation trends at the same time. If these time-scale components are not separated, a short shock or a local fluctuation may cause a false alarm. Meanwhile, a slow degradation trend may be hidden by local fluctuations or condition changes. To address this problem, this paper proposes a conditional normalizing flow method with Haar multi-scale decomposition for degradation anomaly detection and anomaly time-scale localization. First, the conditional normalizing flow learns to encode the healthy conditional distribution of industrial equipment, and obtains the code-length of healthy data. Then the trained model is used to encode new equipment data. If the encoded code-length is clearly larger than that of healthy data, it indicates that the data are harder to describe by the healthy model, and are more likely to contain degradation or anomaly information. Furthermore, a one-dimensional Haar squeeze is embedded into a multi-blocks conditional normalizing flow structure, so that the latent variables and code-length terms from different blocks correspond to different time scales. In this way, the total code-length can be used for degradation detection, while the block-level code-lengths are used to identify whether the abnormal evidence mainly comes from short-time changes, medium-scale changes, or long-term trends. Experiments on 24 public PHM tasks show that the proposed method achieves good degradation anomaly detection performance and provides effective anomaly time-scale localization results.
+
+\end{abstract}
+\begin{IEEEkeywords}
+    Industrial equipment, degradation anomaly detection, predictive maintenance, conditional normalizing flow, Haar decomposition, code-length.
+\end{IEEEkeywords}
+%\begin{IEEEkeywords}
+%	Isolation Forest, Under-fitting, Virtual Node, Anomaly detection
+%\end{IEEEkeywords}
+
+
+
+
+% For peer review papers, you can put extra information on the cover
+% page as needed:
+ \ifCLASSOPTIONpeerreview
+ \begin{center} \bfseries EDICS Category: 3-BBND \end{center}
+ \fi
+%
+% For peerreview papers, this IEEEtran command inserts a page break and
+% creates the second title. It will be ignored for other modes.
+\IEEEpeerreviewmaketitle
+
+\vspace{-0.3cm}
+
+\section{Introduction}
+
+Degradation anomaly detection of industrial equipment is a crucial task in predictive maintenance applications \cite{qiao2024multihead,zhou2024label}. Many industrial systems, such as aircraft engines \cite{ozcan2025interpretable}, rolling bearings \cite{wang2025rolling}, battery systems \cite{zhang2024data,lu2025remaining}, and power electronic devices \cite{ma2024online}, usually work for a long time under complex operating conditions. Their health states may gradually degrade due to wear growth, material aging, fatigue growth, insulation aging, or electrochemical decay. If early degradation is not detected in time, the equipment may suffer from lower performance, lower efficiency, higher maintenance cost, and even safety risks. Therefore, it is important to monitor the degradation state of industrial equipment before serious failures occur.
+
+Existing methods for industrial equipment  degradation anomaly detection can be divided into three groups: model-based methods, signal-processing-based methods, and machine-learning-based methods. Model-based methods usually rely on physical models\cite{zhang2024data,lu2025remaining}, state-space models or equivalent parameter models\cite{zhang2024data,lu2025remaining}. They estimate hidden states or model parameters to describe the health state of the equipment\cite{xie2024multidimensional,jin2024adaptive}. Signal-processing-based methods usually extract time-domain, frequency-domain, or time-frequency features from vibration, current, voltage, temperature, acoustic emission, and other signals. These features may include statistical values, spectral energy, wavelet coefficients, envelope spectra, and decomposition-based features. Machine-learning-based methods learn state features from data. For industrial sensor anomaly detection, self-supervised representation learning has been studied \cite{qiao2024multihead}. For multivariate time-series anomaly detection, graph models\cite{darban2024deep}., decomposition consistency, label-free learning, spatiotemporal variational models, and adaptive memory networks have been used \cite{he2024multivariate,li2025detecting,zhou2024label,zhang2024rethinking,zhang2023adaptive}. 
+
+Although these methods have made much progress, they still face a common challenge: \textbf{Anomaly Time-scale Localization}. In real degradation monitoring tasks, the measured signals are usually not pure degradation signals. They may contain short-time disturbances, medium-scale condition changes, and long-term degradation trends at the same time. Short-time changes may be caused by shocks, transient vibration, local temperature rise, current spikes, or sensor noise. Medium-scale changes may be caused by load switching, operating-mode changes, environmental changes, or state drift. In contrast, true degradation is usually related to long-term processes, such as wear growth, fatigue growth, capacity loss, insulation aging, or impedance increase \cite{he2024multivariate,zhang2024rethinking}. If these time-scale components are not separated, a short-time disturbance may be wrongly treated as long-term degradation, or a slow degradation trend may be hidden by local fluctuations or condition changes. Therefore, degradation anomaly detection should not only tell whether a sample is abnormal, but also identify which time scale mainly contains the abnormal evidence. 
+
+However, so far most existing methods have difficulty to address above challenges. For example, model-based methods may have difficulty describing short disturbances, medium-scale drifts, and long-term degradation with one fixed model; signal-processing-based methods can extract time-frequency features, but they often depend on manual feature design and empirical thresholds, which limits their automation and generalization; machine-learning and deep-learning methods improve automatic feature learning \cite{zhang2024rethinking,darban2024deep}, but many of them still output only one anomaly score and cannot clearly explain whether the anomaly mainly comes from short-time details, medium-scale changes, or long-term degradation trends \cite{zhou2024label,zhang2023adaptive}.
+
+To address this problem, this paper studies industrial degradation anomaly detection from the view of data compression. The core insight of our study is straightforward: under the same or similar working condition, healthy data usually has stable statistical rules. Thus, it can be described by a probability model with a short code-length. In other words, healthy data is easier to compress. When an anomaly or degradation appears, the observed data moves away from the healthy conditional distribution. Then the data becomes harder to compress under the healthy model. This gives a larger negative log-likelihood, or equivalently, a longer code-length. Therefore, degradation anomaly detection can be changed into a conditional code-length estimation problem.  Furthermore, if the total code-length can be decomposed into the sum of sub-code-lengths at multiple time scales, then the total code-length can be used for anomaly detection, while the sub-code-length at each time scale can be used for anomaly localization.
+
+Based on the above idea, this paper proposes a conditional normalizing flow method with Haar multi-scale decomposition for degradation anomaly detection and localization. The method has two main parts. First,  a conditional normalizing flow model is used to compress the data under the healthy state of the equipment. Noted that during data compression, the working condition is also introduced into the flow model as side information, so as to reduce false alarms caused by changes in operating conditions.  Second, the proposed method embeds a Haar multi-scale decomposition into a multi-layer conditional normalizing flow. Specifically, instead of using a classical single normalizing flow structure, this paper builds a multi-scale normalizing flow by cascading several normalizing flow models. Furthermore, in order to make each flow layer capture features at a different time scale, a Haar decomposition is used to replace the Squeeze operation in the standard normalizing flow structure. In this way, the  code-length in different layers can be associated with signal components at different time scales, and the time scale of an anomaly can be localized by analyzing the layer-wise code-length increase.
+
+The main contributions of this paper are as follows.
+
+\textbf{1. Invertible probabilistic modeling and information preservation.} This paper proposes an invertible probabilistic modeling method based on conditional normalizing flow. It changes industrial degradation anomaly detection into a code-length estimation problem under the healthy conditional distribution. Different from many discriminative methods, the proposed method does not directly learn a boundary between normal and abnormal data. It models the conditional probability distribution of healthy data. Because the flow model is invertible, it avoids explicit information loss caused by dimensionality reduction. Thus, short-time disturbances, middle-scale changes, and long-term degradation trends can be measured in one probabilistic framework.
+
+\textbf{2. Time-scale localization of anomaly signals.} This paper proposes a multi-time-scale conditional flow model based on Haar decomposition. It decomposes the total anomaly code-length into different time-scale parts. The model uses Haar decomposition to split the original time series into trend and detail components at different scales. It then computes the code-length contribution at each scale. Thus, the model can not only detect anomalies, but also answer which time scale mainly contains the anomaly. This improves the interpretability of degradation anomaly detection.
+
+\textbf{3. Validation on multiple industrial PHM data sets.} This paper tests the proposed method on several public industrial PHM datasets. These datasets cover aircraft engines, bearings, batteries, power electronic devices, composite structures, satellite power systems, and machine tools. The results show that the proposed method can detect degradation anomalies and give time-scale attribution of anomaly code-length. This gives clearer state information for predictive maintenance.
+
+
+
+
+\section{Fundamentals of Flow}
+Since the proposed method is built on a normalizing flow, the basic idea of Flow is briefly introduced here.
+\subsection{Structure of Flow}
+
+Similar to models of autoencoders, VAEs, or diffusion models, normalizing flows are generative models.  In Flow, the basic flow step usually consists of three reversible modules: \textbf{1,} activation normalization (ActNorm); \textbf{2,} invertible \(1\times1\) convolution, and \textbf{3,} affine coupling.
+\begin{figure}[htb]
+	\centering
+	\includegraphics[width=.9\columnwidth]{battery/Glow.png}
+	\caption{Flow.}
+	\label{fig:framework}
+\end{figure}
+
+\textbf{ActNorm:} ActNorm performs a channel-wise affine transformation:
+\begin{equation}
+	\mathbf{h}'=\mathbf{s}\odot \mathbf{h}+\mathbf{b},
+	\label{eq:actnorm}
+\end{equation}
+where \(\mathbf{s}\) and \(\mathbf{b}\) are learnable parameters. Its inverse can be obtained by subtracting the bias and dividing by the scale.
+
+\textbf{Invertible \(1\times1\) Convolution:} The invertible \(1\times1\) convolution mixes information across channels:
+\begin{equation}
+	\mathbf{h}'=\mathbf{W}\mathbf{h},
+	\label{eq:invconv}
+\end{equation}
+where \(\mathbf{W}\) is an invertible square matrix. This operation mixes channel information, and its inverse matrix can be used in the reverse pass.
+
+\textbf{Affine Coupling Layer:} The affine coupling layer provides nonlinear modeling while keeping the inverse transformation simple. It first splits the input \(\mathbf{h}\) into two parts:
+\begin{equation}
+	\mathbf{h}=(\mathbf{h}_{a},\mathbf{h}_{b}).
+	\label{eq:coupling_split}
+\end{equation}
+The first part \(\mathbf{h}_{a}\) is kept unchanged and passed forward. The second part \(\mathbf{h}_{b}\) is scaled and shifted by two networks whose input is \(\mathbf{h}_{a}\):
+\begin{equation}
+	\mathbf{h}_{b}'=
+	\mathbf{h}_{b}\odot \exp\!\big(s(\mathbf{h}_{a})\big)
+	+
+	t(\mathbf{h}_{a}).
+	\label{eq:affine_coupling}
+\end{equation}
+Since \(\mathbf{h}_{a}\) is preserved, the scale and shift terms can be recomputed in the reverse pass. Therefore, \(\mathbf{h}_{b}\) can be exactly recovered.
+
+
+\noindent\textbf{Remark: Invertibility of FLow.} The most unique difference between normalizing flows and models such as autoencoders, VAEs, or diffusion models is that the normalizing flow model is invertible, which means that the output of a normalizing flow does not lose information from the input data. This property comes from the bijective mapping between the observation \(\mathbf{x}\) and the latent variable \(\mathbf{z}\):
+\begin{equation}
+	\mathbf{z}=f_{\theta}(\mathbf{x}),
+	\qquad
+	\mathbf{x}=f_{\theta}^{-1}(\mathbf{z}).
+	\label{eq:flow_bijection}
+\end{equation}
+This is different from models that use irreversible pooling, truncation, or bottleneck layers. Because the mapping is bijective, the probability density of \(\mathbf{x}\) can be computed exactly by the change-of-variables formula.
+
+\subsection{Flow Loss and code-length}
+The goal of a flow model is to minimize the negative log-likelihood (NLL) of the training data. Since a flow model is invertible, minimizing the NLL is equivalent to minimizing the expected code-length required to losslessly encode the data. Therefore, from the perspective of data compression, a flow model can be interpreted as a lossless compression model.
+
+Given a bijective mapping \(f_{\theta}\), the observation \(\mathbf{x}\) is transformed into a latent variable \(\mathbf{z}\) by
+\begin{equation}
+	\mathbf{z}=f_{\theta}(\mathbf{x}).
+\end{equation}
+Because the mapping is invertible, the exact log-likelihood of \(\mathbf{x}\) can be computed by the change-of-variables formula:
+\begin{equation}
+	\log p_{\theta}(\mathbf{x})
+	=
+	\log p(\mathbf{z})
+	+
+	\log
+	\left|
+	\det
+	\frac{\partial f_{\theta}(\mathbf{x})}{\partial \mathbf{x}}
+	\right|,
+	\label{eq:change_of_variables}
+\end{equation}
+where \(\mathbf{z}=f_{\theta}(\mathbf{x})\). The first term \(\log p(\mathbf{z})\) measures how likely the latent variable is under the prior distribution. The second term is the log-determinant of the Jacobian, which measures the volume change caused by the invertible transformation.
+
+A flow model is usually constructed as a composition of multiple invertible mappings:
+\begin{equation}
+	f_{\theta}=f_{K}\circ f_{K-1}\circ \cdots \circ f_{1}.
+	\label{eq:flow_composition}
+\end{equation}
+This gives
+\begin{equation}
+	\mathbf{h}_{0}=\mathbf{x}, \qquad
+	\mathbf{h}_{k}=f_{k}(\mathbf{h}_{k-1}), \quad k=1,\ldots,K,
+	\qquad
+	\mathbf{h}_{K}=\mathbf{z}.
+	\label{eq:flow_steps}
+\end{equation}
+Accordingly, the log-likelihood can be written as
+\begin{equation}
+	\log p_{\theta}(\mathbf{x})
+	=
+	\log p(\mathbf{z})
+	+
+	\sum_{k=1}^{K}
+	\log
+	\left|
+	\det
+	\frac{\partial f_{k}(\mathbf{h}_{k-1})}
+	{\partial \mathbf{h}_{k-1}}
+	\right|.
+	\label{eq:flow_loglikelihood}
+\end{equation}
+
+
+In standard Flow, the latent variable \(\mathbf{z}\) is usually assumed to follow an isotropic standard Gaussian distribution:
+\begin{equation}
+	p(\mathbf{z})=\mathcal{N}(\mathbf{0},\mathbf{I}).
+\end{equation}
+By substituting the Gaussian density into the negative log-likelihood, the negative log-prior term can be written as
+\begin{equation}
+	-\log p(\mathbf{z})
+	=
+	\frac{1}{2}\|\mathbf{z}\|^{2}
+	+
+	\frac{D}{2}\log(2\pi),
+\end{equation}
+where \(D\) is the dimensionality of the input data \(\mathbf{x}\). Since the second term is a constant, it can be omitted during training. Thus, the training objective of the standard Flow model can be written as
+\begin{equation}
+	\mathcal{L}(\theta)
+	=
+	\frac{1}{2}\|\mathbf{z}\|^{2}
+	-
+	\sum_{k=1}^{K}
+	\log \left| \det \mathbf{J}_{k} \right|,
+	\label{eq:Flow_loss}
+\end{equation}
+where \(\mathbf{J}_{k}\) is the Jacobian matrix of the \(k\)-th invertible transformation. The first term encourages the latent variable to follow the standard Gaussian prior, while the second term accounts for the volume change introduced by the invertible transformations.
+
+\subsection{Conditional Flow}
+
+The standard Flow model learns the probability density of the observation \(\mathbf{x}\). However, in industrial degradation monitoring, the distribution of healthy data is strongly affected by operating conditions, such as load, temperature, speed, cycle index, or working mode. Therefore, directly modeling \(p(\mathbf{x})\) may confuse normal condition changes with real degradation anomalies. To address this problem, this paper uses a conditional Flow model to learn the healthy conditional distribution \(p(\mathbf{x}\mid \mathbf{c})\), where \(\mathbf{c}\) denotes the condition information.
+
+In conditional Flow, the invertible mapping is defined with respect to \(\mathbf{x}\), while the condition \(\mathbf{c}\) is used as side information:
+\begin{equation}
+	\mathbf{z}=f_{\theta}(\mathbf{x};\mathbf{c}),
+	\qquad
+	\mathbf{x}=f_{\theta}^{-1}(\mathbf{z};\mathbf{c}).
+	\label{eq:conditional_flow_mapping}
+\end{equation}
+Here, \(\mathbf{c}\) is not a variable to be transformed and recovered by the flow. Instead, it serves as side information to condition the invertible mapping between \(\mathbf{x}\) and \(\mathbf{z}\). In practice, the condition can be injected into the affine coupling layers. For example, the scale and shift networks can take both \(\mathbf{h}_{a}\) and \(\mathbf{c}\) as inputs:
+\begin{equation}
+	\mathbf{h}_{b}'=
+	\mathbf{h}_{b}\odot \exp\!\big(s(\mathbf{h}_{a},\mathbf{c})\big)
+	+
+	t(\mathbf{h}_{a},\mathbf{c}).
+	\label{eq:conditional_affine_coupling}
+\end{equation}
+Since \(\mathbf{h}_{a}\) and \(\mathbf{c}\) are available in the reverse pass, the scale and shift terms can still be recomputed. Therefore, the transformation remains invertible with respect to \(\mathbf{x}\).
+
+With the conditional mapping, the likelihood of \(\mathbf{x}\) under condition \(\mathbf{c}\) can be computed by
+\begin{equation}
+	\log p_{\theta}(\mathbf{x}\mid \mathbf{c})
+	=
+	\log p(\mathbf{z}\mid \mathbf{c})
+	+
+	\log
+	\left|
+	\det
+	\frac{\partial f_{\theta}(\mathbf{x};\mathbf{c})}{\partial \mathbf{x}}
+	\right|.
+	\label{eq:conditional_likelihood}
+\end{equation}
+The Jacobian is computed only with respect to \(\mathbf{x}\), because \(\mathbf{c}\) is used as a condition rather than a transformed variable.
+
+If the flow is composed of \(K\) invertible transformations, the conditional log-likelihood can be written as
+\begin{equation}
+	\log p_{\theta}(\mathbf{x}\mid \mathbf{c})
+	=
+	\log p(\mathbf{z}\mid \mathbf{c})
+	+
+	\sum_{k=1}^{K}
+	\log
+	\left|
+	\det
+	\frac{\partial f_{k}(\mathbf{h}_{k-1};\mathbf{c})}
+	{\partial \mathbf{h}_{k-1}}
+	\right|.
+	\label{eq:conditional_flow_loglikelihood}
+\end{equation}
+
+The negative conditional log-likelihood is then used as the conditional code-length:
+\begin{equation}
+	\mathcal{L}_{\mathrm{cond}}(\theta)
+	=
+	-\log p_{\theta}(\mathbf{x}\mid \mathbf{c}).
+	\label{eq:conditional_code_length}
+\end{equation}
+A small conditional code-length means that the sample can be well described by the healthy model under the current condition. A large conditional code-length means that the sample is hard to describe under the healthy conditional distribution. Therefore, it is more likely to contain degradation or anomaly information.
+
+The key advantage of conditional Flow is that the anomaly score is computed under the same operating context. In this way, normal changes caused by operating conditions can be separated from true degradation changes. This is important for industrial equipment, because the same healthy device may show different signal patterns under different loads, temperatures, speeds, or working modes.
+\section{Proposed Method}
+
+\subsection{Problem Formulation}
+
+
+
+This paper studies unsupervised degradation anomaly detection from raw PHM time-series windows. Given a time index \(t\), the observation window is denoted as
+\begin{equation}
+	\mathbf{x}_{t}\in\mathbb{R}^{C_x\times W},
+	\label{eq:xt}
+\end{equation}
+where \(C_x\) is the number of measured channels, and \(W\) is the fixed window length. The measured channels may include voltage, current, temperature, vibration, pressure, force, acoustic-emission features, or other numeric PHM signals. In the implementation, this observation window is stored as a tensor with size \(C_x\times 1\times W\).
+
+The condition information paired with the observation window is denoted as
+\begin{equation}
+	\mathbf{c}_{t}\in\mathbb{R}^{C_c\times W},
+	\label{eq:ct}
+\end{equation}
+where \(C_c\) is the number of condition channels. The condition information describes the operating context of the current window. It may include the unit index, operating mode, load level, cycle fraction, or other available operating variables. If a condition variable is static within the window, it is repeated along the time axis, so that it has the same time length as the observation window. If a condition variable changes over time, it is kept as a time-aligned condition sequence. Non-numeric metadata are not directly modeled in this paper.
+
+Only normal windows or early-health windows are used for model training and threshold fitting. The training set is written as
+\begin{equation}
+	\mathcal{D}_{H}
+	=
+	\left\{
+	\left(\mathbf{x}_{t},\mathbf{c}_{t}\right)
+	\right\}_{t=1}^{N}.
+	\label{eq:healthy_dataset}
+\end{equation}
+Anomaly labels are only used for evaluation, not for training. The goal of this paper is to learn the healthy conditional density
+\begin{equation}
+	p(\mathbf{x}\mid\mathbf{c}),
+	\label{eq:healthy_conditional_density}
+\end{equation}
+and to build an anomaly score based on how hard a new observation window is to encode under this healthy conditional model. Intuitively, if a window is hard to describe under the given operating condition, it is more likely to contain degradation or anomaly information.
+
+\subsection{Overview of the Proposed Framework}
+\begin{figure*}[htb]
+	\centering
+	\includegraphics[width=2\columnwidth]{battery/battery7.png}
+	\caption{Workflow of the proposed conditional multi-scale Flow framework. Raw sensor windows are paired with condition channels, processed by invertible multi-scale blocks, and scored by conditional code-length and block-level statistics.}
+	\label{fig:framework}
+\end{figure*}
+As shown in Fig.~\ref{fig:framework}, the proposed framework has three parts: \textbf{1.} data acquisition and preprocessing layer; \textbf{2.} conditional multi-scale Flow model; and \textbf{3.} output and evaluation layer. The detailed description of each part is given as follows.
+
+\noindent\textbf{1, Data and preprocessing layer.} In the data and preprocessing layer, raw industrial sensor signals are organized into fixed-length observation windows, and these windows are paired with their corresponding condition information. In this way, each sample is not only an isolated sensor window, but also a pair of observation data and condition information. By using condition information, the  model can judge whether the current window is normal under the same or similar operating conditions. This helps reduce false alarms caused by operation conditions changes such as changes of load , operating-mode  or environment.
+
+\noindent\textbf{2, Conditional multi-scale Flow model.} This paper builds a  conditional multi-scale Flow model to learn the healthy conditional distribution. The model applies invertible transformations only to the observation signal, while the condition information is used as side information in the affine coupling layers and the conditional prior distributions. Each multi-scale block contains three operations. First, a one-dimensional Haar squeeze is used to decompose adjacent time samples into low-pass and high-pass components. This allows the Flow model to extract information from the sample data at different time scales. A detailed description of the Haar squeeze is given in {\color{blue}Section~\ref{sec:multiscale_hierarchical_representation}}. Second, Unlike the standard single-block flow shown in Section II-A, this paper uses a cascade of multiple flow blocks. Each flow blocks consists of ActNorm, LU-parameterized invertible \(1\times1\) convolution, and a conditional affine coupling layer. Third, except for the last block, each block splits out one latent variable and passes the remaining channels to the next block. In the last block, all remaining channels are treated as the top latent variable. Through this cascaded structure, the model obtains a set of multi-scale latent variables, where shallow latent variables have higher temporal resolution and are more sensitive to short-time local changes, and deeper latent variables have lower temporal resolution and are more sensitive to slow trends and long-term degradation.Based on these multi-scale latent variables, the model can compute the conditional likelihood of an observation window under a given condition. A detailed computation of the conditional likelihood is given in {\color{blue}Section~\ref{sec:conditional_likelihood}}.
+
+\noindent\textbf{3, Output and evaluation layer.} The output layer computes the conditional code-length of each window under the healthy conditional distribution. This value is used for anomaly detection, health scoring, and time-scale attribution. A small code-length means that the window can be well described by the healthy conditional model. A large code-length means that the window is hard to compress by the healthy model, and is therefore more likely to contain degradation or anomaly information. At the global level, the total code-length is used for window-level anomaly detection and health scoring. At the multi-scale level, the sub-code-lengths from different blocks are used to identify the time scale of the anomaly. Therefore, the proposed method can not only detect whether the equipment is abnormal, but also explain which time scale mainly contains the anomaly. The construction of the health score and the time-scale localization score is given in {\color{blue}Section~\ref{sec:health_score}}. At last, the training and online deployment procedure of the whole framework is described in {\color{blue}Section~\ref{sec:training_deployment}}.
+
+
+
+\subsection{Haar Squeeze for Multi-scale Representation}
+\label{sec:multiscale_hierarchical_representation}
+
+The key difference between the proposed model and the standard conditional Flow is the Haar squeeze operation. In standard Flow, the squeeze operation mainly rearranges the data shape. It does not explicitly separate slow trends and local details. In this paper, the standard squeeze is replaced by a one-dimensional Haar squeeze. This gives the Flow hierarchy a clear time-scale meaning.
+
+Let \(\mathbf{h}_{l-1}\in\mathbb{R}^{C_l\times W_l}\) be the input of the \(l\)-th block. The Haar squeeze first splits \(\mathbf{h}_{l-1}\) into even and odd time samples. Then, each pair of adjacent samples is transformed into a low-pass component and a high-pass detail component:
+\begin{equation}
+	\mathbf{u}_{l}
+	=
+	\frac{
+		\mathbf{h}_{l-1}^{\mathrm{even}}
+		+
+		\mathbf{h}_{l-1}^{\mathrm{odd}}
+	}{\sqrt{2}},
+	\qquad
+	\mathbf{v}_{l}
+	=
+	\frac{
+		\mathbf{h}_{l-1}^{\mathrm{even}}
+		-
+		\mathbf{h}_{l-1}^{\mathrm{odd}}
+	}{\sqrt{2}}.
+	\label{eq:haar_squeeze}
+\end{equation}
+Here, \(\mathbf{u}_{l}\) keeps the slow change of the signal, while \(\mathbf{v}_{l}\) keeps the local detail change. The squeezed output is obtained by concatenating them along the channel dimension:
+\begin{equation}
+	\tilde{\mathbf{h}}_{l}
+	=
+	\mathrm{Concat}
+	\left(
+	\mathbf{u}_{l},
+	\mathbf{v}_{l}
+	\right).
+	\label{eq:haar_concat}
+\end{equation}
+Thus, the number of channels is doubled, and the temporal length is halved.
+
+The Haar squeeze is invertible. Given \(\mathbf{u}_{l}\) and \(\mathbf{v}_{l}\), the original even and odd samples can be exactly recovered by
+\begin{equation}
+	\mathbf{h}_{l-1}^{\mathrm{even}}
+	=
+	\frac{\mathbf{u}_{l}+\mathbf{v}_{l}}{\sqrt{2}},
+	\qquad
+	\mathbf{h}_{l-1}^{\mathrm{odd}}
+	=
+	\frac{\mathbf{u}_{l}-\mathbf{v}_{l}}{\sqrt{2}}.
+	\label{eq:haar_inverse}
+\end{equation}
+Therefore, the Haar squeeze does not discard information. It only rewrites the signal into a low-pass part and a high-pass part. Since this transform is orthogonal, its absolute Jacobian determinant is one:
+\begin{equation}
+	\left|
+	\det
+	\frac{\partial \tilde{\mathbf{h}}_{l}}
+	{\partial \mathbf{h}_{l-1}}
+	\right|
+	=
+	1.
+	\label{eq:haar_logdet}
+\end{equation}
+Thus, it does not introduce an extra log-determinant term in the likelihood.
+
+In the conditional model, the condition signal is processed in the same way. The same Haar squeeze is applied to the condition input, and the squeezed condition is denoted as \(\mathbf{c}_{l}\). This makes the condition information have the same temporal resolution as \(\tilde{\mathbf{h}}_{l}\). Therefore, \(\mathbf{c}_{l}\) can be used in the conditional affine coupling layers and the conditional prior distributions.
+
+After the Haar squeeze, the squeezed signal is passed through several conditional Flow steps. For the first \(L-1\) blocks, one part of the output is split out as a block-level latent variable \(\mathbf{z}_{l}\), and the remaining part is passed to the next block. In the last block, all remaining channels are treated as the top latent variable \(\mathbf{z}_{L}\). Therefore, the model produces a set of multi-scale latent variables:
+\begin{equation}
+	\mathbf{z}
+	=
+	\left\{
+	\mathbf{z}_{1},
+	\mathbf{z}_{2},
+	\ldots,
+	\mathbf{z}_{L}
+	\right\}.
+	\label{eq:multiscale_latent}
+\end{equation}
+
+Because the temporal length is halved after each Haar squeeze, deeper blocks work at coarser time resolutions. Therefore, shallow latent variables are more sensitive to short-time local changes, while deeper latent variables are more sensitive to slow changes and long-term degradation trends.
+
+\subsection{Conditional Likelihood of the Multi-scale Flow Model}
+\label{sec:conditional_likelihood}
+This subsection explains how the proposed conditional multi-scale Flow model computes the likelihood. The standard conditional Flow introduced in Section II usually gives one latent variable. In contrast, the proposed model gives several latent variables from different blocks. Let the conditional invertible mapping be
+\begin{equation}
+	\{\mathbf{z}_{1},\mathbf{z}_{2},\ldots,\mathbf{z}_{L}\}
+	=
+	f_{\theta}(\mathbf{x};\mathbf{c}),
+	\label{eq:conditional_multiscale_flow}
+\end{equation}
+where \(L\) is the number of multi-scale Flow blocks. Since the mapping is invertible with respect to \(\mathbf{x}\), the likelihood of \(\mathbf{x}\) under condition \(\mathbf{c}\) can be computed exactly.
+
+In the proposed multi-scale model, each split block includes two parts. One part is the latent variable \(\mathbf{z}_{l}\). The other part is the retained variable \(\mathbf{r}_{l}\), which is passed to the next block. Therefore, the conditional likelihood can be written as
+\begin{equation}
+	\begin{aligned}
+		\log p_{\theta,\phi}(\mathbf{x}\mid\mathbf{c})
+		&=
+		\sum_{l=1}^{L-1}
+		\log p_{\phi_l}(\mathbf{z}_{l}\mid\mathbf{r}_{l},\mathbf{c}_{l}) \\
+		&\quad+
+		\log p_{\phi_L}(\mathbf{z}_{L}\mid\mathbf{c}_{L}) \\
+		&\quad+
+		\log
+		\left|
+		\det
+		\frac{\partial f_{\theta}(\mathbf{x};\mathbf{c})}{\partial \mathbf{x}}
+		\right|.
+	\end{aligned}
+	\label{eq:conditional_multiscale_likelihood}
+\end{equation}
+Here, \(\mathbf{c}_{l}\) is the condition information after the Haar squeeze in block \(l\). For block \(l=1,\ldots,L-1\), the prior of \(\mathbf{z}_{l}\) is predicted from the retained part \(\mathbf{r}_{l}\) and the condition \(\mathbf{c}_{l}\). For the last block, there is no retained part. Thus, the prior of the top latent variable \(\mathbf{z}_{L}\) only depends on \(\mathbf{c}_{L}\).
+
+The conditional prior tells the model what latent code should look like under a healthy state and the current condition. If a new window gives a latent code with low probability under this prior, its code-length becomes larger. Therefore, this code-length can be used as an anomaly score.
+
+In each conditional affine coupling layer, the input is split into two parts, \(\mathbf{h}_{a}\) and \(\mathbf{h}_{b}\). The coupling network uses \(\mathbf{h}_{a}\) and the squeezed condition \(\mathbf{c}_{l}\) to generate a shift term and a scale term. The transformed part is
+\begin{equation}
+	\mathbf{h}'_{b}
+	=
+	\left(\mathbf{h}_{b}+\mathbf{t}\right)\odot \mathbf{s}.
+	\label{eq:coupling_forward}
+\end{equation}
+In the implementation, the scale is bounded by
+\begin{equation}
+	\mathbf{s}
+	=
+	\exp\left(m\tanh(\tilde{\mathbf{s}}/m)\right),
+\end{equation}
+and the shift is also bounded by a \(\tanh\) function. These bounds make the flow more stable during training.
+\subsection{Health Score and Time-scale Localization Based on Code Length}
+\label{sec:health_score}
+
+The negative conditional log-likelihood is used as the basic code length. 
+It is normalized by the input size \(C_xW\):
+\begin{equation}
+	\ell(\mathbf{x},\mathbf{c})
+	=
+	-\frac{1}{C_xW}\log p_{\theta,\phi}(\mathbf{x}\mid\mathbf{c}).
+	\label{eq:single_sample_codelength}
+\end{equation}
+The global code-length score is defined as
+\begin{equation}
+	S_{\mathrm{code}}(\mathbf{x},\mathbf{c})
+	=
+	\ell(\mathbf{x},\mathbf{c}).
+	\label{eq:global_score}
+\end{equation}
+Using the multi-scale likelihood in (\ref{eq:multiscale_factorization}), this score can be written as
+\begin{equation}
+	\begin{aligned}
+		S_{\mathrm{code}}(\mathbf{x},\mathbf{c})
+		&=
+		-\frac{1}{C_xW}\Bigg[
+		\log p_{\phi_{L}}(\mathbf{z}_{L}\mid\mathbf{c}_{L})\\
+		&+
+		\sum_{l=1}^{L-1}
+		\log p_{\phi_{l}}(\mathbf{z}_{l}\mid\mathbf{r}_{l},\mathbf{c}_{l})
+		+
+		\log
+		\left|
+		\det
+		\frac{\partial f_{\theta}(\mathbf{x};\mathbf{c})}{\partial \mathbf{x}}
+		\right|
+		\Bigg].
+	\end{aligned}
+	\label{eq:global_score_expanded}
+\end{equation}
+
+The score \(S_{\mathrm{code}}\) measures how difficult the whole window is to describe under the healthy conditional distribution. 
+A larger value means that the window is more likely to contain degradation or anomaly information.
+
+To locate the time scale of the anomaly, the model also computes block-level latent code lengths. 
+For the \(l\)-th split block, the block-level score is defined as
+\begin{equation}
+	S_{l}^{z}
+	=
+	-\frac{1}{|\mathbf{z}_{l}|}
+	\log p_{\phi_{l}}(\mathbf{z}_{l}\mid\mathbf{r}_{l},\mathbf{c}_{l}),
+	\qquad l=1,\ldots,L-1.
+	\label{eq:scale_score_lower}
+\end{equation}
+For the last block, the score is defined as
+\begin{equation}
+	S_{L}^{z}
+	=
+	-\frac{1}{|\mathbf{z}_{L}|}
+	\log p_{\phi_{L}}(\mathbf{z}_{L}\mid\mathbf{c}_{L}).
+	\label{eq:scale_score_top}
+\end{equation}
+
+In each conditional Gaussian prior, the mean and log standard deviation are denoted by \(\mu_i\) and \(\alpha_i\), respectively. 
+Here, \(\alpha_i=\log\sigma_i\), where \(\sigma_i\) is the standard deviation. 
+Thus, \(\exp(2\alpha_i)=\sigma_i^2\). 
+For each latent element, the code-length contribution is
+\begin{equation}
+	-\log p(z_i\mid\mu_i,\alpha_i)
+	=
+	\frac{1}{2}\log(2\pi)
+	+
+	\alpha_i
+	+
+	\frac{(z_i-\mu_i)^2}{2\exp(2\alpha_i)}.
+	\label{eq:scale_nll}
+\end{equation}
+This expression is used for both the split-block priors and the top prior.
+
+The final anomaly score is computed from the normalized global code length and the normalized block-level code lengths:
+\begin{equation}
+	S_{\mathrm{final}}
+	=
+	R(S_{\mathrm{code}})
+	+
+	\frac{1}{L}
+	\sum_{l=1}^{L}
+	R(S_l^z),
+	\label{eq:final_score_simple}
+\end{equation}
+where \(R(\cdot)\) denotes robust normalization fitted on validation-normal windows.
+
+The anomaly threshold is also estimated from validation-normal scores:
+\begin{equation}
+	\tau
+	=
+	\mathrm{median}(\mathcal{S}_{V})
+	+
+	\kappa
+	\left(
+	Q_{75}(\mathcal{S}_{V})-Q_{25}(\mathcal{S}_{V})
+	\right),
+	\label{eq:threshold}
+\end{equation}
+where \(\mathcal{S}_{V}\) is the set of validation-normal final scores. 
+Here, \(Q_{75}(\mathcal{S}_{V})\) and \(Q_{25}(\mathcal{S}_{V})\) are the 75th and 25th percentiles of \(\mathcal{S}_{V}\), respectively. 
+Their difference is the interquartile range. 
+The coefficient \(\kappa\) controls the threshold level. 
+A larger \(\kappa\) gives a higher threshold and fewer alarms. 
+In this paper, \(\kappa=1.5\) is used by default.
+
+A window is predicted as abnormal if
+\begin{equation}
+	S_{\mathrm{final}}(\mathbf{x},\mathbf{c})\geq\tau.
+	\label{eq:alarm_rule}
+\end{equation}
+
+The block-level scores \(S_l^z\) are further used for time-scale localization. 
+A large score in a shallow block means that the abnormal evidence mainly appears at a short time scale. 
+A large score in a deeper block means that the abnormal evidence is more related to a slow change or a long-term degradation trend.
+
+\subsection{Model Training and Online Deployment}
+\label{sec:training_deployment}
+
+Before training, all observation channels and condition channels are standardized using only the normal training set. 
+The same statistics are then used for validation and testing. 
+This avoids information leakage from degraded samples.
+
+The conditional multi-scale Flow model is trained only on healthy windows. 
+The training objective is to minimize the normalized negative conditional log-likelihood:
+\begin{equation}
+	\mathcal{J}(\theta,\phi)
+	=
+	\mathbb{E}_{(\mathbf{x},\mathbf{c})\sim\mathcal{D}_{H}}
+	\left[
+	-\frac{1}{C_xW}
+	\log p_{\theta,\phi}(\mathbf{x}\mid\mathbf{c})
+	\right],
+	\label{eq:training_objective}
+\end{equation}
+where \(\mathcal{D}_{H}\) denotes the healthy training set. 
+By minimizing this objective, the model learns the healthy conditional distribution under different operating conditions.
+
+During deployment, raw sensor signals are first divided into fixed-length windows. 
+Each window is paired with its condition information and standardized using the training statistics. 
+Then, the trained model computes the global code length and the block-level code lengths. 
+The global code length is used for anomaly detection, while the block-level code lengths are used for time-scale localization.
+
+The anomaly threshold is fitted only from validation-normal windows. 
+A test window is predicted as abnormal when its final anomaly score is larger than the threshold. 
+Labels from degraded windows are used only for performance evaluation, not for model training or threshold fitting.
+
+
+
+
+
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Public PHM Data Sets and Experimental Setup}
+\label{subsec:datasets}
+
+The proposed model is test on public PHM data sets from the NASA Prognostics Center of Excellence (PCoE) repository~\cite{nasa_pcoe_repo} and other open PHM collections.  These data describe different degradation processes, such as run-to-failure tests, accelerated aging tests, and simulated engine degradation.  In each task, early healthy windows are used for training, and later degraded windows are used for testing.
+
+The benchmark contains 24 tasks.  They cover aircraft engines, bearings, batteries, power electronics, capacitors, composite structures, satellite power systems, milling cutters, algae raceways, and fatigue lap joints.  Table~\ref{tab:dataset_protocols} gives the main data types and the normal--anomaly split rules.  These tasks are very different in signal type, channel number, operating condition, and health label.  This helps test whether the method can work across different industrial systems.
+
+\begin{table*}[t]
+	\centering
+	\caption{Summary of the public degradation tasks used in the experiments.}
+	\label{tab:dataset_protocols}
+	\small
+	\setlength{\tabcolsep}{4pt}
+	\renewcommand{\arraystretch}{1.25}
+	\begin{tabularx}{\textwidth}{
+		>{\raggedright\arraybackslash}p{0.13\textwidth}
+		>{\raggedright\arraybackslash}p{0.23\textwidth}
+		>{\raggedright\arraybackslash}X
+		>{\raggedright\arraybackslash}X}
+		\toprule
+		Category & Data sets & Monitored device/signals & Normal--anomaly protocol \\
+		\midrule
+		Turbofan engines &
+		C-MAPSS FD001--FD004; PHM08 FD001--FD004; N-CMAPSS &
+		Multivariate engine sensors and operating settings &
+		High relative RUL windows are normal; low relative RUL windows are anomalies. \\
+		Bearings and milling &
+		IMS Bearing; FEMTO Bearing; NASA Milling &
+		Vibration, acoustic emission, and force/current-like cutting signals &
+		Early run-to-failure windows or low-VB windows are normal; late-life or worn windows are anomalies. \\
+		Batteries and power systems &
+		NASA Battery; Randomized Battery; HIRF Battery; Satellite Power; Battery ALT &
+		Voltage, current, temperature, capacity, charge/impedance summaries, and mission-mode variables &
+		High-SOH windows or early mission stages are normal; low-SOH, recommissioned, or late-stage windows are anomalies. \\
+		Power electronics and capacitors &
+		IGBT; MOSFET; Capacitor; Capacitor-2 &
+		Transient waveforms and electrical stress trajectories &
+		Early stress/aging files are normal; late stress/aging files are anomalies. \\
+		Structures and process systems &
+		CFRP Composites; Aluminum Lap Joint; Algae Raceway &
+		PZT/Lamb-wave paths, fatigue-cycle waveforms, and environmental/biomass curves &
+		Early cycles or growth windows are normal; late damage or decline windows are anomalies. \\
+		\bottomrule
+	\end{tabularx}
+\end{table*}
+
+All experiments are implemented in PyTorch.  Each task uses a window length of 1024, batch size 32, four Flow blocks~\cite{kingma2018Flow}.  We use AdamW with learning rate $10^{-4}$ and weight decay $10^{-5}$.  Gradient clipping is set to 5.0, the random seed is 42, and each model is trained for 1000 epochs.
+
+%For an input window $x\in\mathbb{R}^{C\times T}$ and condition vector or condition curve $y$, the conditional Flow model estimates $p_\theta(x\mid y)$ through an invertible mapping.  Each block applies a one-dimensional Haar/wavelet squeeze, followed by ActNorm, LU-parameterized invertible $1\times1$ convolution, and conditional affine coupling.  The per-window code-length score is
+%\begin{equation}
+%	\begin{aligned}
+%	s_{\theta}(x,y)
+%	&=-\frac{1}{CT}\Big[
+%	\log p_{\theta}\!\left(z=f_\theta(x;y)\mid y\right)\\
+%	&\quad+\log\left|\det \frac{\partial f_\theta(x;y)}{\partial x}\right|
+%	\Big].
+%	\end{aligned}
+%\end{equation}
+%Higher code-length indicates that the window is less compressible under the learned healthy distribution and is therefore more likely to be anomalous.
+
+\subsection{Evaluated Functions and Metrics}
+\label{subsec:functions_metrics}
+
+We evaluate two main questions, which are?
+
+\noindent\textbf{1, Anomaly detection.}
+The model gives one anomaly score for each test window.  A larger score means that the window is less like the healthy training data.  The alarm threshold $\tau$ is set only from validation-normal scores:
+\begin{equation}
+	\tau=\mathrm{median}(s_{\mathrm{val}})+1.5\cdot
+	\left(Q_{75}(s_{\mathrm{val}})-Q_{25}(s_{\mathrm{val}})\right).
+\end{equation}
+We report ROC-AUC, PR-AUC, F1 and precision.  ROC-AUC and PR-AUC show whether abnormal windows get higher scores than normal windows.  F1 and precision show how well the fixed threshold works.
+
+\noindent\textbf{2, Anomaly time-scale localization.}
+After an anomaly is detected, we estimate whether it mainly looks like a short-time change, a middle-scale change, or a long-term trend.  Most public PHM data sets do not give this kind of label for real faults.  Therefore, we test this function with controlled injected anomalies.  The time-scale localization head uses simple statistics from Haar detail code-lengths, such as the mean, top-$k$ value, maximum value, and detail energy.  In the main protocol, 48 injected shapes are used for training and 12 unseen shapes are used for testing.  We report accuracy for each scale, overall accuracy, and Macro-F1.  We also test different numbers of training shapes: 12, 24, 36, 72, and 96.
+
+\subsection{Experimental Procedure}
+\label{subsec:procedure}
+
+The same workflow is used for all data sets.  First, numeric signals are converted into one-dimensional windows.  Non-numeric file information is not used.  Second, each window is labeled as normal or anomalous according to Table~\ref{tab:dataset_protocols}.  If a data set has an unclear middle health range, that range is not used when computing metrics.  Third, normal windows are split into training and validation sets, and normalization statistics are fitted only on the training set.  Fourth, the conditional Flow model is trained only with normal windows.  Fifth, the validation-normal scores set the alarm threshold, and all test windows are scored by the fixed model.  Finally, the time-scale localization head is trained and tested with controlled injected anomalies.
+
+%\subsection{Input Audit}
+%\label{subsec:input_audit}
+%
+%Table~\ref{tab:input_audit} reports the exact window counts used in the 1000-step full-input re-audit.  The benchmark is intentionally imbalanced and heterogeneous.  For example, Battery ALT contains more than 52k evaluation windows, while Aluminum Lap Joint and Capacitor-2 contain only tens of windows.  This motivates reporting both threshold-free metrics and thresholded metrics rather than relying on a single accuracy number.
+
+%\begin{table*}[t]
+%	\centering
+%	\caption{Input completeness audit for the 24 tasks. $C_x$ and $C_y$ are the input and conditioning-channel counts. The last column gives normal/anomaly evaluation-window counts.}
+%	\label{tab:input_audit}
+%	\resizebox{\textwidth}{!}{
+%		\begin{tabular}{lrrrrrr}
+%			\toprule
+%			Data set & $C_x$ & $C_y$ & Train & Val. & Eval. & Eval. normal/anomaly \\
+%			\midrule
+%			Algae Raceway & 10 & 2 & 130 & 32 & 783 & 162 / 206 \\
+%			Aluminum Lap Joint & 12 & 2 & 7 & 2 & 47 & 9 / 24 \\
+%			Battery ALT & 4 & 2 & 22162 & 5540 & 52289 & 27702 / 24587 \\
+%			NASA Battery & 53 & 2 & 1278 & 319 & 2765 & 1597 / 692 \\
+%			Randomized Battery & 63 & 2 & 77 & 19 & 950 & 96 / 597 \\
+%			Capacitor & 8 & 2 & 1098 & 275 & 6911 & 1373 / 1396 \\
+%			Capacitor-2 & 2 & 2 & 19 & 5 & 66 & 24 / 24 \\
+%			C-MAPSS FD001 & 21 & 3 & 217 & 54 & 20631 & 271 / 6230 \\
+%			C-MAPSS FD002 & 21 & 3 & 593 & 148 & 53759 & 741 / 16221 \\
+%			C-MAPSS FD003 & 21 & 3 & 637 & 159 & 24720 & 796 / 6844 \\
+%			C-MAPSS FD004 & 21 & 3 & 1552 & 388 & 61249 & 1940 / 16999 \\
+%			CFRP Composites & 504 & 2 & 617 & 154 & 1495 & 771 / 144 \\
+%			FEMTO Bearing & 2 & 2 & 1208 & 302 & 7534 & 1510 / 1510 \\
+%			HIRF Battery & 17 & 1 & 6219 & 1555 & 25931 & 7774 / 5210 \\
+%			IGBT & 4 & 1 & 338 & 85 & 694 & 423 / 153 \\
+%			IMS Bearing & 4 & 1 & 240 & 60 & 984 & 533 / 451 \\
+%			NASA Milling & 6 & 3 & 166 & 41 & 1305 & 684 / 621 \\
+%			MOSFET & 24 & 1 & 1050 & 262 & 2375 & 1312 / 654 \\
+%			N-CMAPSS & 28 & 6 & 2377 & 594 & 10687 & 1668 / 1624 \\
+%			PHM08 FD001 & 21 & 3 & 217 & 54 & 20631 & 271 / 6230 \\
+%			PHM08 FD002 & 21 & 3 & 593 & 148 & 53759 & 741 / 16221 \\
+%			PHM08 FD003 & 21 & 3 & 637 & 159 & 24720 & 796 / 6844 \\
+%			PHM08 FD004 & 21 & 3 & 1552 & 388 & 61249 & 1940 / 16999 \\
+%			Satellite Power & 7 & 3 & 328 & 82 & 1640 & 410 / 410 \\
+%			\bottomrule
+%	\end{tabular}}
+%\end{table*}
+
+%\begin{table}[t]
+%	\centering
+%	\caption{Input completeness audit for the 24 tasks. $C_x$ and $C_y$ are the input and conditioning-channel counts. The last column gives normal/anomaly evaluation-window counts.}
+%	\label{tab:input_audit}
+%	
+%	\small
+%	\renewcommand{\arraystretch}{1.0}
+%	\setlength{\tabcolsep}{7pt}
+%	
+%	\begin{tabular}{lrrrrr}
+%		\toprule
+%		Data set & $C_x$ & $C_y$ & Train & Val. & Eval.  \\
+%		\midrule
+%		Algae Raceway & 10 & 2 & 130 & 32 & 783  \\
+%		Aluminum Lap Joint & 12 & 2 & 7 & 2 & 47 \\
+%		Battery ALT & 4 & 2 & 22162 & 5540 & 52289  \\
+%		NASA Battery & 53 & 2 & 1278 & 319 & 2765  \\
+%		Randomized Battery & 63 & 2 & 77 & 19 & 950 \\
+%		Capacitor & 8 & 2 & 1098 & 275 & 6911 \\
+%		Capacitor-2 & 2 & 2 & 19 & 5 & 66  \\
+%		C-MAPSS FD001 & 21 & 3 & 217 & 54 & 20631 \\
+%		C-MAPSS FD002 & 21 & 3 & 593 & 148 & 53759  \\
+%		C-MAPSS FD003 & 21 & 3 & 637 & 159 & 24720  \\
+%		C-MAPSS FD004 & 21 & 3 & 1552 & 388 & 61249  \\
+%		CFRP Composites & 504 & 2 & 617 & 154 & 1495  \\
+%		FEMTO Bearing & 2 & 2 & 1208 & 302 & 7534  \\
+%		HIRF Battery & 17 & 1 & 6219 & 1555 & 25931 \\
+%		IGBT & 4 & 1 & 338 & 85 & 694  \\
+%		IMS Bearing & 4 & 1 & 240 & 60 & 984  \\
+%		NASA Milling & 6 & 3 & 166 & 41 & 1305  \\
+%		MOSFET & 24 & 1 & 1050 & 262 & 2375  \\
+%		N-CMAPSS & 28 & 6 & 2377 & 594 & 10687  \\
+%		PHM08 FD001 & 21 & 3 & 217 & 54 & 20631 \\
+%		PHM08 FD002 & 21 & 3 & 593 & 148 & 53759  \\
+%		PHM08 FD003 & 21 & 3 & 637 & 159 & 24720  \\
+%		PHM08 FD004 & 21 & 3 & 1552 & 388 & 61249  \\
+%		Satellite Power & 7 & 3 & 328 & 82 & 1640  \\
+%		\bottomrule
+%	\end{tabular}
+%\end{table}
+
+\subsection{Anomaly Detection Results}
+\label{subsec:detection_results}
+
+Table~\ref{tab:detection_results} gives the anomaly detection results.  The average ROC-AUC is 0.969, the average PR-AUC is 0.941, and the average F1 is 0.905.  Among the 24 tasks, 21 tasks have ROC-AUC above 0.95, and 18 tasks have F1 above 0.90.  This shows that the code-length score can separate healthy and degraded windows in most data sets.
+
+\begin{table}[t]
+	\centering
+	\caption{Window-level anomaly detection results.}
+	\label{tab:detection_results}
+	 \small
+	\renewcommand{\arraystretch}{1.0}
+	\setlength{\tabcolsep}{5pt}
+		\begin{tabular}{lrrrr}
+			\toprule
+			Data set & ROC-AUC & PR-AUC & F1 & Prec.  \\
+			\midrule
+			Algae Raceway & 1.000 & 1.000 & 0.988 & 0.976  \\
+			Aluminum Lap Joint & 1.000 & 1.000 & 1.000 & 1.000 \\
+			Battery ALT & 0.957 & 0.913 & 0.883 & 0.871  \\
+			NASA Battery & 0.816 & 0.597 & 0.523 & 0.575 \\
+			Randomized Battery & 0.986 & 0.989 & 0.995 & 0.990  \\
+			Capacitor & 1.000 & 1.000 & 0.970 & 0.943 \\
+			Capacitor-2 & 1.000 & 1.000 & 0.960 & 0.923  \\
+			C-MAPSS FD001 & 1.000 & 1.000 & 1.000 & 1.000  \\
+			C-MAPSS FD002 & 0.997 & 1.000 & 0.995 & 0.997  \\
+			C-MAPSS FD003 & 1.000 & 1.000 & 0.992 & 0.985  \\
+			C-MAPSS FD004 & 0.995 & 0.999 & 0.992 & 0.990  \\
+			CFRP Composites & 0.715 & 0.345 & 0.243 & 0.403  \\
+			FEMTO Bearing & 0.998 & 0.998 & 0.956 & 0.916 \\
+			HIRF Battery & 1.000 & 1.000 & 0.881 & 0.788\\
+			IGBT & 1.000 & 1.000 & 0.900 & 0.818 \\
+			IMS Bearing & 0.995 & 0.995 & 0.970 & 0.971 \\
+			NASA Milling & 0.865 & 0.841 & 0.767 & 0.667 \\
+			MOSFET & 1.000 & 1.000 & 0.846 & 0.733 \\
+			N-CMAPSS & 0.951 & 0.901 & 0.929 & 0.878 \\
+			PHM08 FD001 & 1.000 & 1.000 & 1.000 & 1.000  \\
+			PHM08 FD002 & 0.996 & 1.000 & 0.993 & 0.997 \\
+			PHM08 FD003 & 1.000 & 1.000 & 0.994 & 0.989 \\
+			PHM08 FD004 & 0.995 & 0.999 & 0.991 & 0.992  \\
+			Satellite Power & 1.000 & 1.000 & 0.955 & 0.913 \\
+			\midrule
+			Mean & 0.969 & 0.941 & 0.905 & 0.888 \\
+			\bottomrule
+	\end{tabular}
+\end{table}
+
+The best results appear on the C-MAPSS/PHM08, capacitor, bearing, randomized battery, satellite power, algae, and lap-joint tasks.  In these data sets, the healthy windows and late degraded windows are clearly different.  Figure~\ref{fig:det_examples} shows several examples.  In these plots, normal and abnormal windows are well separated by the score threshold.
+\begin{figure*}[htb]
+	\centering
+	\subfloat[]
+	{\includegraphics[width=0.48\textwidth]{figure/algae_raceway_anomaly_scatter_final1.png}
+		\label{fig:det_algae}}	
+	\hfil
+	\subfloat[]
+	{\includegraphics[width=0.48\textwidth]{figure/c_mapss_fd001_anomaly_scatter_final1.png}
+		\label{fig:det_cmapss_fd001}}
+	\\[0.4em]
+	\subfloat[]
+	{\includegraphics[width=0.48\textwidth]{figure/ims_bearings_anomaly_scatter_final1.png}
+		\label{fig:det_ims}}
+	\hfil
+	\subfloat[]
+	{\includegraphics[width=0.48\textwidth]{figure/n_cmapss_anomaly_scatter_final1.png}
+		\label{fig:det_ncmapss}}	
+	\caption{Examples of anomaly-score scatter plots.  The threshold separates normal and degraded windows in representative tasks.}
+\label{fig:det_examples}
+\end{figure*}
+
+%\begin{figure}[t]
+%	\centering
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/algae_raceway_anomaly_scatter_final.png}
+%		\caption{Algae Raceway}
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/c_mapss_fd001_anomaly_scatter_final.png}
+%		\caption{C-MAPSS FD001}
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/ims_bearings_anomaly_scatter_final.png}
+%		\caption{IMS Bearing}
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/n_cmapss_anomaly_scatter_final.png}
+%		\caption{N-CMAPSS}
+%	
+%	\caption{Representative anomaly-score scatter plots.  Normal windows, abnormal windows, predicted alarms, and thresholds are plotted together to show how code-length separates nominal and degraded regimes.}
+%	\label{fig:det_examples}
+%\end{figure}
+
+The weaker cases are NASA Battery, CFRP Composites, and NASA Milling.  NASA Battery has ROC-AUC 0.816 but F1 0.523.  One reason is that discharge, charge, and impedance information are not perfectly aligned by cycle.  CFRP Composites has many input channels ($C_x=504$), but its F1 is only 0.243.  This suggests that simply joining all PZT paths into one signal is not enough; a model that uses path or graph information may be better.  NASA Milling has high recall but many false alarms.  The cutting signal has many local impacts, and some high-disturbance windows are scored as abnormal even before clear tool wear.
+
+Some tasks, such as HIRF Battery, MOSFET, IGBT, and Satellite Power, have very high recall but lower precision.  This means the model rarely misses late degradation, but it may alarm early.  In practice, this can be improved by tuning the threshold or by requiring several consecutive alarms.
+
+\subsection{Time-Scale Localization Results}
+\label{subsec:scale_results}
+
+Table~\ref{tab:scale_results} reports the time-scale localization results.  When the test shapes are similar to the training shapes, the overall accuracy is 91.30\%.  When the test shapes are unseen during training, the overall accuracy is 84.19\%.  Short-time anomalies are the easiest to identify, with 98.96\% accuracy on unseen shapes.  Middle-scale anomalies are harder because they can look partly like short changes and partly like long trends.
+
+\begin{table}[t]
+	\centering
+	\caption{Average time-scale localization results for the 48/12 protocol.}
+	\label{tab:scale_results}
+	\begin{tabular}{lccccc}
+		\toprule
+		Protocol & Short & Middle & Long & Overall & Macro-F1 \\
+		\midrule
+		Seen 48 variants & 98.39 & 86.34 & 89.17 & 91.30 & 0.9131 \\
+		Unseen 12 variants & 98.96 & 68.47 & 85.14 & 84.19 & 0.8394 \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+\begin{table}[t]
+	\centering
+	\caption{Confusion matrix for time-scale localization.  Values are row-normalized percentages.}
+	\label{tab:scale_confusion}
+	\begin{tabular}{llrrr}
+		\toprule
+		Protocol & True scale & Pred. short & Pred. middle & Pred. long \\
+		\midrule
+		\multirow{3}{*}{Seen 48}
+		& Short & 98.3 & 1.4 & 0.3 \\
+		& Middle & 0.5 & 86.2 & 13.4 \\
+		& Long & 0.0 & 11.3 & 88.7 \\
+		\midrule
+		\multirow{3}{*}{Unseen 12}
+		& Short & 98.9 & 0.7 & 0.5 \\
+		& Middle & 0.0 & 68.7 & 31.3 \\
+		& Long & 0.0 & 13.9 & 86.1 \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+Table~\ref{tab:scale_confusion} shows where the errors come from.  Short-time anomalies are rarely confused with slower changes.  Most errors happen between the middle and long scales.  For example, in the unseen test, 31.3\% of middle-scale samples are predicted as long-scale samples.  This is reasonable because a smooth middle-scale drift can also look like the beginning of a long trend.  Therefore, the time-scale localization result should be read as the dominant time scale, not as an exact physical fault type.
+
+\begin{table}[t]
+	\centering
+	\caption{Time-scale localization results on the 48 seen injection variants.  Accuracies are reported in percent.}
+	\label{tab:scale_seen_dataset}
+	\small
+	\renewcommand{\arraystretch}{1.0}
+	\setlength{\tabcolsep}{5pt}
+		\begin{tabular}{lrrrr}
+			\toprule
+			Data set & Short & Middle & Long & Overall \\
+			\midrule
+			Algae Raceway & 99.4 & 83.9 & 92.1 & 91.8  \\
+			Composite Laminate Fatigue & 99.7 & 89.3 & 94.9 & 94.6  \\
+			NASA Milling & 99.6 & 85.5 & 89.4 & 91.5  \\
+			IMS Bearings & 99.6 & 71.6 & 83.1 & 84.8  \\
+			NASA Battery & 99.8 & 100.0 & 100.0 & 99.9  \\
+			C-MAPSS FD001 & 99.6 & 84.6 & 84.1 & 89.5  \\
+			C-MAPSS FD002 & 94.4 & 75.3 & 85.8 & 85.2  \\
+			C-MAPSS FD003 & 98.4 & 99.1 & 81.2 & 92.9  \\
+			C-MAPSS FD004 & 94.6 & 75.8 & 85.9 & 85.5 \\
+			IGBT Accelerated Aging & 97.9 & 84.8 & 91.2 & 91.3 \\
+			Randomized Battery & 99.6 & 99.9 & 99.2 & 99.6 \\
+			Capacitor Electrical Stress & 97.8 & 81.6 & 87.7 & 89.0  \\
+			MOSFET Thermal Aging & 99.2 & 81.7 & 91.8 & 90.9  \\
+			HIRF Battery & 99.5 & 86.5 & 88.7 & 91.6 \\
+			N-CMAPSS & 98.8 & 94.1 & 93.9 & 95.6  \\
+			PHM08 FD001 & 99.6 & 84.6 & 84.1 & 89.5 \\
+			PHM08 FD002 & 94.4 & 75.3 & 85.8 & 85.2 \\
+			PHM08 FD003 & 98.4 & 99.1 & 81.2 & 92.9 \\
+			PHM08 FD004 & 94.6 & 75.8 & 85.9 & 85.5 \\
+			FEMTO Bearing & 99.9 & 72.2 & 83.5 & 85.2 \\
+			Capacitor Electrical Stress-2 & 99.2 & 80.5 & 94.5 & 91.4  \\
+			Small Satellite Power & 99.9 & 99.1 & 88.8 & 95.9  \\
+			Aluminum Lap Joint & 98.6 & 93.1 & 93.8 & 95.1  \\
+			Battery ALT & 98.9 & 99.0 & 93.3 & 97.1 \\
+			\bottomrule
+	\end{tabular}
+\end{table}
+
+\begin{table}[t]
+	\centering
+	\caption{Time-scale localization results on 12 unseen injection variants.  Accuracies are reported in percent.}
+	\label{tab:scale_unseen_dataset}
+	\small
+	\renewcommand{\arraystretch}{1.0}
+	\setlength{\tabcolsep}{5pt}
+		\begin{tabular}{lrrrr}
+			\toprule
+			Data set & Short & Middle & Long & Overall  \\
+			\midrule
+			Algae Raceway & 100.0 & 61.7 & 98.8 & 86.8 \\
+			Composite Laminate Fatigue & 100.0 & 87.3 & 97.9 & 95.1  \\
+			NASA Milling & 99.0 & 68.3 & 100.0 & 89.1  \\
+			IMS Bearings & 99.6 & 34.6 & 78.1 & 70.8 \\
+			NASA Battery & 100.0 & 75.0 & 75.0 & 83.3 \\
+			C-MAPSS FD001 & 100.0 & 62.9 & 100.0 & 87.6  \\
+			C-MAPSS FD002 & 95.8 & 55.8 & 81.0 & 77.6 \\
+			C-MAPSS FD003 & 100.0 & 99.2 & 72.3 & 90.5 \\
+			C-MAPSS FD004 & 96.0 & 54.6 & 77.7 & 76.1  \\
+			IGBT Accelerated Aging & 96.0 & 77.7 & 68.1 & 80.6 \\
+			Randomized Battery & 100.0 & 75.0 & 75.0 & 83.3 \\
+			Capacitor Electrical Stress & 97.5 & 84.0 & 100.0 & 93.8  \\
+			MOSFET Thermal Aging & 100.0 & 75.0 & 98.8 & 91.2 \\
+			HIRF Battery & 100.0 & 74.6 & 100.0 & 91.5  \\
+			N-CMAPSS & 99.4 & 75.6 & 99.6 & 91.5  \\
+			PHM08 FD001 & 100.0 & 62.9 & 100.0 & 87.6 \\
+			PHM08 FD002 & 95.8 & 55.8 & 81.0 & 77.6  \\
+			PHM08 FD003 & 100.0 & 99.2 & 72.3 & 90.5 \\
+			PHM08 FD004 & 96.0 & 54.6 & 77.7 & 76.1 \\
+			FEMTO Bearing & 99.8 & 31.7 & 73.8 & 68.4 \\
+			Capacitor Electrical Stress-2 & 100.0 & 54.2 & 72.9 & 75.7  \\
+			Small Satellite Power & 100.0 & 73.8 & 93.3 & 89.0  \\
+			Aluminum Lap Joint & 100.0 & 75.0 & 75.0 & 83.3  \\
+			Battery ALT & 100.0 & 75.0 & 75.0 & 83.3  \\
+			\bottomrule
+	\end{tabular}
+\end{table}
+
+Tables~\ref{tab:scale_seen_dataset} and~\ref{tab:scale_unseen_dataset} show the results for each data set.  For seen injection shapes, 15 out of 24 tasks have overall accuracy above 90\%.  The best results appear on NASA Battery, Randomized Battery, Battery ALT, Small Satellite Power, N-CMAPSS, Aluminum Lap Joint, and Composite Laminate Fatigue.  Lower results appear on IMS Bearings, FEMTO Bearing, and the more complex C-MAPSS/PHM08 tasks.
+
+The unseen test is harder and more useful for checking generalization.  Composite Laminate Fatigue reaches 95.1\% accuracy.  Capacitor Electrical Stress, HIRF Battery, N-CMAPSS, MOSFET Thermal Aging, and C-MAPSS/PHM08 FD003 are also above 90\%.  FEMTO Bearing and IMS Bearings are lower, mainly because their middle-scale accuracy is low.  This suggests that the method is more reliable when the normal signal is stable, and less certain when the signal already contains many mixed-scale changes.
+
+\begin{table}[t]
+	\centering
+	\small
+	\caption{Unseen injection-shape analysis averaged across all data sets.}
+	\label{tab:unseen_variant}
+	\begin{tabular}{llrr}
+		\toprule
+		Scale & Unseen shape & Accuracy(\%) & Samples \\
+		\midrule
+		Short & chirp burst & 100.0 & 2649 \\
+		Short & double impulse & 99.9 & 2649 \\
+		Short & square burst & 100.0 & 2649 \\
+		Short & triangular spike & 95.5 & 2649 \\
+		Middle & asymmetric plateau & 75.5 & 2649 \\
+		Middle & cosine bump & 80.0 & 2649 \\
+		Middle & triangle drift & 74.7 & 2649 \\
+		Middle & two-stage ramp & 94.4 & 2649 \\
+		Long & half cycle & 96.5 & 2649 \\
+		Long & logarithmic degradation & 84.0 & 2649 \\
+		Long & piecewise trend & 100.0 & 2649 \\
+		Long & saturation & 84.0 & 2649 \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+Table~\ref{tab:unseen_variant} shows the effect of different unseen shapes.  All four short-time shapes are above 95\%, so short local changes are easy to locate.  Long piecewise trend and long half cycle are also easy.  Logarithmic degradation and long saturation both reach 84.0\%.  The lowest unseen shape is middle triangular drift, with 74.7\% accuracy.  This again shows that smooth middle-scale changes are the hardest to separate from long trends.
+
+Figure~\ref{fig:unseen_responses} shows three unseen examples.  The plots show the injected shape and the code-length response at different scales.  The final decision is not made by only choosing the largest single block.  Instead, the time-scale localization head uses the full multi-scale response pattern.
+
+\begin{figure}[htb]
+	\centering
+	\subfloat[]
+		{\includegraphics[width=1\columnwidth]{figure/unseen_12_separate_figures/unseen_short_chirp_burst_code_length_response2.png}
+		\label{fig:unseen_short_chirp}}	
+	\hfil
+	\subfloat[]
+		{\includegraphics[width=1\columnwidth]{figure/unseen_12_separate_figures/unseen_mid_two_stage_ramp_code_length_response1.png}
+		\label{fig:unseen_mid_ramp}}
+	\hfil	
+	\subfloat[]
+		{\includegraphics[width=1\columnwidth]{figure/unseen_12_separate_figures/unseen_long_logarithmic_degradation_code_length_response1.png}
+		\label{fig:unseen_long_log}}	
+	\caption{Examples of unseen injected anomalies and their multi-scale code-length responses.}
+	\label{fig:unseen_responses}
+\end{figure}
+
+%\begin{figure}[htb]
+%	\centering
+%	\subfloat[]
+%	{\includegraphics[width=\columnwidth]{figure/unseen_12_separate_figures/unseen_short_chirp_burst_code_length_response.png}
+%		\label{a}}	
+%	\hfil
+%	\subfloat[]
+%	{\includegraphics[width=\columnwidth]{figure/unseen_12_separate_figures/unseen_mid_two_stage_ramp_code_length_response.png}
+%		\label{b}}
+%	\hfil	
+%	\subfloat[]
+%	{\includegraphics[width=\columnwidth]{figure/unseen_12_separate_figures/unseen_long_logarithmic_degradation_code_length_response.png}
+%		\label{c}}
+%		\hfil	
+%	\subfloat[]
+%	{\includegraphics[width=\columnwidth]{figure/unseen_12_separate_figures/unseen_long_logarithmic_degradation_code_length_response.png}
+%		\label{d}}	
+%	\caption{Representative unseen injected anomalies and their multi-scale code-length responses.  These figures support the time-scale localization analysis in Table~\ref{tab:scale_results}.}
+%	\label{fig:unseen_responses}
+%\end{figure}
+%\begin{figure*}[htb]
+%	\centering
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_short_double_impulse_code_length_response.png}
+%		\caption{Short double impulse}
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_short_chirp_burst_code_length_response.png}
+%		\caption{Short chirp burst}
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_short_triangular_spike_code_length_response.png}
+%		\caption{Short triangular spike}
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_short_square_burst_code_length_response.png}
+%		\caption{Short square burst}
+%	
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_mid_triangle_drift_code_length_response.png}
+%		\caption{Middle triangle drift}
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_mid_cosine_bump_code_length_response.png}
+%		\caption{Middle cosine bump}
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_mid_two_stage_ramp_code_length_response.png}
+%		\caption{Middle two-stage ramp}
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_mid_asymmetric_plateau_code_length_response.png}
+%		\caption{Middle asymmetric plateau}
+%	
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_long_logarithmic_degradation_code_length_response.png}
+%		\caption{Long logarithmic}
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_long_piecewise_trend_code_length_response.png}
+%		\caption{Long piecewise trend}
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_long_half_cycle_code_length_response.png}
+%		\caption{Long half cycle}
+%	
+%	\subfloat[t]
+%		\centering
+%		\includegraphics[width=.5\columnwidth]{figure/unseen_12_separate_figures/unseen_long_saturation_code_length_response.png}
+%		\caption{Long saturation}
+%	
+%	\caption{Complete gallery of the 12 unseen injection morphologies used for localization generalization.  Each panel reports injected signal shape, multi-block code-length response, and the most frequent maximum-response block.}
+%	\label{fig:unseen_gallery}
+%\end{figure*}
+
+\subsection{Ablation on the Number of Training Injections}
+\label{subsec:ablation}
+
+Table~\ref{tab:ablation} shows the effect of using more injected shapes for training.  When the number of training variants increases from 12 to 96, unseen accuracy improves from 70.37\% to 91.61\%, and Macro-F1 improves from 0.6482 to 0.9159.  The largest gain appears between 12 and 36 variants.  After 72 variants, the improvement becomes small.  This means that diverse training shapes help the time-scale localization head generalize to new anomaly shapes.
+
+\begin{table}[t]
+	\centering
+	\caption{Effect of the number of training injection variants.}
+	\label{tab:ablation}
+	\begin{tabular}{rrrrrr}
+		\toprule
+		\#Train variants & Short & Middle & Long & Overall & Macro-F1 \\
+		\midrule
+		12 & 96.52 & 42.59 & 72.00 & 70.37 & 0.6482 \\
+		24 & 96.98 & 58.19 & 90.91 & 82.03 & 0.8107 \\
+		36 & 97.94 & 88.82 & 80.71 & 89.16 & 0.8912 \\
+		72 & 98.15 & 83.67 & 91.72 & 91.18 & 0.9116 \\
+		96 & 97.91 & 83.86 & 93.06 & 91.61 & 0.9159 \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+\subsection{Discussion and Scope}
+\label{subsec:discussion}
+
+The experiments give three main messages.  First, the code-length score works well for unsupervised degradation anomaly detection when early healthy data are available.  Second, the multi-scale code-length features can give useful information about whether an anomaly is short, middle, or long scale.  Third, time-scale localization needs enough training shapes.  A small injection library is not enough, while 72--96 balanced variants give more stable results.
+
+There are also limitations.  Most public data sets provide health labels such as RUL, SOH, wear width, or aging cycle, but they do not provide true time-scale labels for each real fault window.  Therefore, the time-scale experiment should be viewed as a controlled test of interpretability.  It should not be read as a full physical labeling of every real fault.  Another limitation is the signal structure.  Some data, such as composite PZT paths or battery charge/discharge/impedance records, may need models that better use path information, cycle alignment, or graph structure.
+
+
+
+
+
+
+
+%\section{Experiment}
+%In this experiment, we use optimization methods to continuously reduce the input data, thereby to compress the data as much as possible. To achieve this, we introduce matrix entropy  as the optimization objective, denoted as
+%\begin{equation}
+%	\begin{aligned}
+%		\operatorname{ME}(\mathbf{Z}) & =-\operatorname{tr}(\mathbf{A} \log \mathbf{A})+\operatorname{tr}(\mathbf{A}) \\
+%		& =-\sum_{i=1}^d \lambda_i \log \lambda_i+\sum_{i=1}^d \lambda_i 
+%	\end{aligned}
+%\end{equation}
+%The reason for choosing matrix entropy over classical differential entropy is that matrix entropy can be optimized using gradient descent, whereas differential entropy cannot. Then, we use gradient descent to minimum the matrix entropy of  input data. ???
+%%More specifically, we achieve the maximum compression of $X$ by continuously reducing the matrix entropy of the output data $Z$.
+%Where:
+%\begin{equation}
+%	\mathbf{A}=\frac{1}{T-1}\mathbf{Z}\mathbf{Z}^{\top}
+%\end{equation}
+%To accelerate convergence, we add a regularization term to the matrix entropy to suppress fluctuations in the output data, denoted as:
+%\begin{equation}
+%	\mathcal{L}_{\text {diff}}(\mathbf{Z})=\frac{1}{d\left(T-1\right)}\|\mathbf{Z}-\overline{\mathbf{Z}}
+%	\|_2
+%\end{equation}
+%where $\overline{Z}_{i,j}=\frac{1}{T} \sum_{j=1}^T Z_{i, j}$.
+%
+%According to Equation ?, the final loss function is
+%%Since $\operatorname{tr}((\mathbf{Z}\mathbf{Z}^{\top}))=\|\mathbf{Z}\|_2$, we have:
+%%\begin{equation}
+%%\begin{aligned}
+%%	\mathcal{L}(\mathbf{X})&=\mathcal{L}_{\text {recon}}+\alpha\operatorname{ME}(\mathbf{Z})+\beta\mathcal{L}_{\text {diff}}\\
+%%	&= \|\mathbf{X}-\hat{\mathbf{X}}\|_2-\lambda_1\operatorname{tr}[(\mathbf{Z}\mathbf{Z}^{\top})\log (\mathbf{Z}\mathbf{Z}^{\top})]\\
+%%	&+\lambda_2\|\mathbf{Z}\|_2+\lambda_3\|\mathbf{Z}-\overline{\mathbf{Z}}\|_2
+%%	\end{aligned}
+%%\end{equation}
+%
+%\begin{equation}
+%\mathcal{L}(\mathbf{X})=\|\mathbf{X}-\hat{\mathbf{X}}\|_2+\alpha\operatorname{ME}(\mathbf{Z})+\beta\mathcal{L}_{\text {diff}}
+%\end{equation}
+%
+%To maximize mutual information, we design an elastic regularized neural network to establish the simplest relationship between the output data and torque, denoted as:
+%\begin{equation}
+%	\hat{T_e}=\mathrm{FCNN}_\theta\left(\mathbf{Z}\right)
+%\end{equation}
+%FCNN is a fully connected neural network, with the loss function of:
+%\begin{equation}
+%	\mathcal{L}_{\text {FCNN }}(\theta)=\|T_e-\hat{T_e}\|_2^2+\lambda_1\|\theta\|_1+\lambda_2\|\theta\|_2
+%\end{equation}
+%where $\|\theta\|_1=\sum_{p \in \theta}|p|$ is the L1-norm of $\theta$, and $\|\theta\|_2^2=\sum_{p \in \theta} p^2$ is the L2-norm of $\theta$.
+%
+%Following the method in Reference [16], we use the following dictionary of $
+%Z$ as the input to the FCNN, aiming to obtain the simplest expression of $Z$ and torque: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+\bibliographystyle{IEEEtran}
+\vspace{-0.3cm}
+\bibliography{document4}
+\vspace{-1cm}
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.2in,clip,keepaspectratio]{Qixing}}]{Xing Qi}
+	(Member, IEEE) received the B.S. degree and M.S. degree in mechanical and electrical engineering from  Hefei University of Technology  in 2007 and 2010, respectively. He received Ph.D degree in electrical engineering from Anhui University in 2020. His research focuses on the Engineering Application of Artificial Intelligence in EVs.
+\end{IEEEbiography}
+%\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{Caowenping}}]{Wenping Cao}
+%	(Senior Member, IEEE) received the B.Eng. degree in electrical engineering from Beijing Jiaotong University, Beijing, China, in 1991, and Ph.D. degree in electrical machines and drives from the University of Nottingham, Nottingham, in 2004. 
+%	Prof. Cao is Chair Professor of Electrical Engineering with Anhui University, Hefei City, China. He received a Royal Society Wolfson Research Merit Award in 2016, the Dragon's Den Competition Award from Queen's University Belfast in 2014, the Innovator of the Year Award from Newcastle University, UK, in 2013. He is IET Fellow, Royal Society Wolfson Fellow and Marie Curie Fellow. He has been Associate Editor for IEEE Transactions on Power Electronics, IEEE Transactions on Industry Application, IET Power Electronics, and editor for several international journals. His research interests include fault analysis and condition monitoring of electrical machines and power electronics.
+%\end{IEEEbiography}
+
+%\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{lassi}}]{Lassi Aarniovuori}
+%	(Senior Member, IEEE) was born in Jyv鋝kyl? Finland, in 1979. He received M.Sc. degree in electrical engineering and the D.Sc. degree in electric motors and drives from the Lappeenranta University of Technology (LUT), Lappeenranta, Finland, in 2005 and 2010, respectively. During 2017-2019 he was a Marie Curie Fellow with the School of Engineering and Applied Science, Aston University, Birmingham, U.K.
+%\end{IEEEbiography}
+%\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{Zhangqian}}]{Qian Zhang} (Member, IEEE) received the B.S. degree in Electrical Engineering from Anhui University in 2004, followed by the master's degree from the University of Science and Technology of China in 2007. After a few years working in Anhui University, she received the Ph.D. degree in Electrical Engineering in 2014. Her research interests include nonlinear control and system identification.
+%\end{IEEEbiography}
+\vspace{-1cm}
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{jiazixu}}]{Jiazi Xu} (Member, IEEE) received the B.S. degree in Electrical Engineering from Anhui University in 2005, followed by the master's degree from the Anhui University in 2010. He is currently working toward the Ph.D. degree in circuits and systems engineering with Anhui University, Hefei, China. His research interests include robotics and motor control.
+\end{IEEEbiography}
+\vspace{-1cm}
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{Caowenping}}]{Wenping Cao}
+	(Senior Member, IEEE) received the B.Eng. degree in electrical engineering from Beijing Jiaotong University, Beijing, China, in 1991, and Ph.D. degree in electrical machines and drives from the University of Nottingham, Nottingham, in 2004. 
+	Prof. Cao is Chair Professor of Electrical Engineering with Anhui University, Hefei City, China.
+\end{IEEEbiography}
+
+
+
+%\begin{thebibliography}{1}
+%
+%\bibitem{IEEEhowto:kopka}
+%H.~Kopka and P.~W. Daly, \emph{A Guide to \LaTeX}, 3rd~ed.\hskip 1em plus
+%  0.5em minus 0.4em\relax Harlow, England: Addison-Wesley, 1999.
+%
+%\end{thebibliography}
+
+%\begin{IEEEbiography}{Rui Zhou}
+%	Biography text here.
+%\end{IEEEbiography}
+
+% if you will not have a photo at all:
+
+% that's all folks
+\end{document}
+
+

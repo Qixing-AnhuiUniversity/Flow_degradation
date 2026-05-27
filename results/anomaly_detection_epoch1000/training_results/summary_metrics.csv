@@ -1,0 +1,2 @@
+dataset,roc_auc,pr_auc,f1,precision,recall,accuracy,false_alarm_rate,missed_alarm_rate,threshold,eval_normal_windows,eval_anomaly_windows,mean_first_alarm_delay
+battery_alt,0.9565065323149696,0.9132809261917898,0.8833667334669338,0.8706988503930787,0.896408671249034,0.8886955191340435,0.11815031405674681,0.10359132875096595,1.3315529972314835,27702,24587,0.0

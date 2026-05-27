@@ -1,0 +1,1585 @@
+dataset,display_name,protocol,variant,scale,description,accuracy,n_samples
+algae,Algae Raceway,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.9938271604938271,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.9691358024691358,162
+algae,Algae Raceway,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.8888888888888888,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.9938271604938271,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.9938271604938271,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.9876543209876543,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.7037037037037037,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.5246913580246914,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.8209876543209876,162
+algae,Algae Raceway,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.2037037037037037,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.9444444444444444,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.7716049382716049,162
+algae,Algae Raceway,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.09876543209876543,162
+algae,Algae Raceway,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.2716049382716049,162
+algae,Algae Raceway,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.9753086419753086,162
+algae,Algae Raceway,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.8950617283950617,162
+algae,Algae Raceway,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.9629629629629629,162
+algae,Algae Raceway,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.8950617283950617,162
+algae,Algae Raceway,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,162
+algae,Algae Raceway,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,162
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,0.9883268482490273,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,0.9922178988326849,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,0.9961089494163424,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.9948119325551232,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,0.993514915693904,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,0.9987029831387808,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,0.9844357976653697,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,0.9831387808041504,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,0.9766536964980544,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,0.9987029831387808,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,0.9987029831387808,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.9987029831387808,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.9987029831387808,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.9948119325551232,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.9987029831387808,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.9987029831387808,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.9948119325551232,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.9857328145265889,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.9053177691309987,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.993514915693904,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.8767833981841764,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.808041504539559,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.980544747081712,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.9234760051880675,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.7821011673151751,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,1.0,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.9442282749675746,771
+composites,Composite Laminate Fatigue,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.1245136186770428,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,0.9909208819714657,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,0.9948119325551232,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.9974059662775616,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,0.8923476005188068,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,0.9974059662775616,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.4980544747081712,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.8819714656290532,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.9779507133592736,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.959792477302205,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.940337224383917,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,1.0,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.9987029831387808,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,771
+composites,Composite Laminate Fatigue,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,771
+milling,NASA Milling,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.9802631578947368,608
+milling,NASA Milling,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.9967105263157895,608
+milling,NASA Milling,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.9917763157894737,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.9967105263157895,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.9819078947368421,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.9950657894736842,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.9884868421052632,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,0.9983552631578947,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,0.9967105263157895,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.9851973684210527,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.7779605263157895,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,0.9901315789473685,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.9851973684210527,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.9851973684210527,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.7680921052631579,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,0.993421052631579,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.9884868421052632,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.9638157894736842,608
+milling,NASA Milling,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.3815789473684211,608
+milling,NASA Milling,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,1.0,608
+milling,NASA Milling,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.9769736842105263,608
+milling,NASA Milling,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.0625,608
+milling,NASA Milling,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,608
+milling,NASA Milling,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,608
+milling,NASA Milling,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,1.0,608
+milling,NASA Milling,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,608
+milling,NASA Milling,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,608
+milling,NASA Milling,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,608
+milling,NASA Milling,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.1513157894736842,608
+milling,NASA Milling,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.9342105263157895,608
+milling,NASA Milling,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.9983552631578947,608
+milling,NASA Milling,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.9769736842105263,608
+milling,NASA Milling,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,0.9967105263157895,608
+milling,NASA Milling,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.9819078947368421,608
+milling,NASA Milling,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.993421052631579,608
+milling,NASA Milling,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,608
+milling,NASA Milling,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.9983552631578947,608
+milling,NASA Milling,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,608
+milling,NASA Milling,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,0.9983552631578947,608
+milling,NASA Milling,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,608
+ims,IMS Bearings,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,0.9643527204502814,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,0.9737335834896811,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,0.9474671669793621,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.9193245778611632,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,0.9962476547842402,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,0.9887429643527205,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,0.949343339587242,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,0.9061913696060038,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,0.99812382739212,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,0.9924953095684803,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.9887429643527205,533
+ims,IMS Bearings,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.9849906191369606,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.9080675422138836,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.8724202626641651,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.7954971857410882,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.7898686679174484,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,0.9924953095684803,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,0.9962476547842402,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.9849906191369606,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.8818011257035647,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,0.8461538461538461,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.7542213883677298,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.6285178236397748,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.3076923076923077,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,0.7354596622889306,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.600375234521576,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.30956848030018763,533
+ims,IMS Bearings,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.15947467166979362,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,0.9174484052532833,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,0.9718574108818011,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,0.9906191369606003,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,0.9962476547842402,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,0.9849906191369606,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,0.8911819887429644,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,0.975609756097561,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,0.9699812382739212,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.12570356472795496,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.15384615384615385,533
+ims,IMS Bearings,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.2045028142589118,533
+ims,IMS Bearings,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,0.9568480300187617,533
+ims,IMS Bearings,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,533
+ims,IMS Bearings,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.900562851782364,533
+ims,IMS Bearings,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,533
+ims,IMS Bearings,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,0.9512195121951219,533
+ims,IMS Bearings,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,0.9924953095684803,533
+ims,IMS Bearings,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.2589118198874296,533
+ims,IMS Bearings,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.5947467166979362,533
+ims,IMS Bearings,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.49530956848030017,533
+ims,IMS Bearings,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.40337711069418386,533
+ims,IMS Bearings,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,0.9681050656660413,533
+ims,IMS Bearings,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.6604127579737336,533
+ims,IMS Bearings,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.3133208255159475,533
+ims,IMS Bearings,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,0.9324577861163227,533
+ims,IMS Bearings,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.8667917448405253,533
+ims,IMS Bearings,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,0.4202626641651032,533
+ims,IMS Bearings,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,0.99812382739212,533
+ims,IMS Bearings,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,0.9924953095684803,533
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,0.9975,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,0.99875,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.99,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.98,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.90375,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.995,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.995,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,0.99625,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,0.99375,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.92625,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.88375,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,0.995,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.9875,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.9575,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.94375,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,0.99625,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.985,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.88875,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.315,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,0.9975,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,0.99625,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.91125,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.88625,800
+battery_nasa,NASA Battery,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.2925,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.99125,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.78375,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.98125,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.99375,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.9775,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,1.0,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.99625,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.99,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,0.99625,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,800
+battery_nasa,NASA Battery,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,800
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.9107142857142857,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.9107142857142857,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.8928571428571429,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.5357142857142857,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.9464285714285714,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.6785714285714286,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.125,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.8392857142857143,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.4107142857142857,56
+cmapss_fd001,C-MAPSS FD001,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,1.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.3392857142857143,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.8214285714285714,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.9464285714285714,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.75,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.9464285714285714,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.9821428571428571,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,1.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,56
+cmapss_fd001,C-MAPSS FD001,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,56
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,0.9659863945578231,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,0.8843537414965986,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.7006802721088435,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,0.9795918367346939,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,0.9183673469387755,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,0.8095238095238095,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,0.9863945578231292,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,0.9523809523809523,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.9047619047619048,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.8163265306122449,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.8299319727891157,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.7074829931972789,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.7414965986394558,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.8367346938775511,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,0.9727891156462585,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,0.9251700680272109,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.8163265306122449,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.7551020408163265,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,0.8639455782312925,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.8027210884353742,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.7414965986394558,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.43537414965986393,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,0.7687074829931972,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.6122448979591837,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.5374149659863946,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.19727891156462585,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,0.9931972789115646,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,0.9931972789115646,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.5374149659863946,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.40816326530612246,147
+cmapss_fd002,C-MAPSS FD002,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.2925170068027211,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,0.9659863945578231,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.6938775510204082,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,0.8503401360544217,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.5170068027210885,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.6530612244897959,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.8707482993197279,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.5238095238095238,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,0.9727891156462585,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.782312925170068,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.7414965986394558,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.9319727891156463,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,0.8571428571428571,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,0.9795918367346939,147
+cmapss_fd002,C-MAPSS FD002,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,0.9931972789115646,147
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.84251968503937,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,0.9921259842519685,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.984251968503937,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.9921259842519685,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.9921259842519685,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.9921259842519685,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.8267716535433071,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,0.984251968503937,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.9763779527559056,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.937007874015748,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.5511811023622047,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.952755905511811,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.7637795275590551,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.1732283464566929,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.9606299212598425,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.5511811023622047,127
+cmapss_fd003,C-MAPSS FD003,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.015748031496062992,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,1.0,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.3700787401574803,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.9133858267716536,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.984251968503937,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.8110236220472441,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.8976377952755905,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.9921259842519685,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,1.0,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,127
+cmapss_fd003,C-MAPSS FD003,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,127
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,0.9968152866242038,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,0.9681528662420382,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,0.8662420382165605,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.6624203821656051,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,0.9936305732484076,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,0.945859872611465,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,0.8471337579617835,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,0.9904458598726115,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,0.9554140127388535,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.856687898089172,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.8057324840764332,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.89171974522293,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.7452229299363057,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.7356687898089171,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.8312101910828026,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,0.9363057324840764,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,0.9331210191082803,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.8184713375796179,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.697452229299363,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,0.8248407643312102,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.7929936305732485,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.7197452229299363,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.49363057324840764,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,0.7707006369426752,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.6878980891719745,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.5636942675159236,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.2898089171974522,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,0.9968152866242038,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.5477707006369427,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.4171974522292994,314
+cmapss_fd004,C-MAPSS FD004,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.3184713375796178,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,0.9840764331210191,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.767515923566879,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,0.8980891719745223,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,0.9936305732484076,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.5222929936305732,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.7006369426751592,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.9267515923566879,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.6178343949044586,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,0.9745222929936306,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.7579617834394905,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.7834394904458599,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.9267515923566879,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,0.8535031847133758,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,0.9840764331210191,314
+cmapss_fd004,C-MAPSS FD004,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,0.9968152866242038,314
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.8,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.8,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.95,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.75,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.65,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.5,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.85,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.75,20
+igbt,IGBT Accelerated Aging,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.65,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.05,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.95,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.95,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.8,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,20
+igbt,IGBT Accelerated Aging,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,20
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.96875,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.9895833333333334,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.9895833333333334,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.8125,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.96875,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.22916666666666666,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,0.9895833333333334,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.9895833333333334,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,1.0,96
+battery_randomized,Randomized Battery,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.40625,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.9895833333333334,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.5729166666666666,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.9895833333333334,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.96875,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.90625,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,96
+battery_randomized,Randomized Battery,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,96
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,0.9751552795031055,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,0.9627329192546584,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,0.9254658385093167,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.7329192546583851,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,0.9937888198757764,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,0.9875776397515528,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,0.9875776397515528,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,0.9751552795031055,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,0.9875776397515528,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,0.9937888198757764,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.9316770186335404,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.8757763975155279,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.906832298136646,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.9440993788819876,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.8633540372670807,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.9503105590062112,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,0.9565217391304348,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.7453416149068323,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.7763975155279503,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.9937888198757764,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.9937888198757764,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.546583850931677,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,0.968944099378882,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.9813664596273292,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,1.0,161
+capacitor,Capacitor Electrical Stress,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.3416149068322981,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,0.9813664596273292,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.7391304347826086,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,1.0,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,1.0,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.9006211180124224,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,1.0,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,0.9627329192546584,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,1.0,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.84472049689441,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.8012422360248447,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,0.906832298136646,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,0.9875776397515528,161
+capacitor,Capacitor Electrical Stress,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,161
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,0.9948979591836735,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,0.9897959183673469,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.7704081632653061,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,0.9948979591836735,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,0.9744897959183674,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,0.9948979591836735,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,0.9948979591836735,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.9693877551020408,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.9285714285714286,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.9795918367346939,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.9591836734693877,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.9642857142857143,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,0.9948979591836735,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.9795918367346939,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.7959183673469388,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.9897959183673469,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.9948979591836735,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.9897959183673469,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.22959183673469388,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,1.0,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.9948979591836735,196
+mosfet,MOSFET Thermal Aging,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.0,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,0.9897959183673469,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.7551020408163265,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,0.9948979591836735,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.9387755102040817,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,1.0,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,1.0,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.9897959183673469,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.9744897959183674,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.8469387755102041,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.9897959183673469,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,196
+mosfet,MOSFET Thermal Aging,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,196
+hirf,HIRF Battery,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.9732142857142857,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.9732142857142857,112
+hirf,HIRF Battery,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.9732142857142857,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.9910714285714286,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.9553571428571429,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.20535714285714285,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.9910714285714286,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.9464285714285714,112
+hirf,HIRF Battery,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.017857142857142856,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.9910714285714286,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.044642857142857144,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,112
+hirf,HIRF Battery,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,112
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.9811320754716981,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.9528301886792453,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.9150943396226415,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.9905660377358491,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.9811320754716981,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.9905660377358491,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.8867924528301887,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.32075471698113206,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,1.0,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.9905660377358491,106
+ncmapss,N-CMAPSS,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.09433962264150944,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.018867924528301886,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.9905660377358491,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,106
+ncmapss,N-CMAPSS,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,106
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.9107142857142857,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.9107142857142857,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.8928571428571429,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.5357142857142857,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.9464285714285714,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.6785714285714286,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.125,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.8392857142857143,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.4107142857142857,56
+phm08_fd001,PHM08 FD001,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,1.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.3392857142857143,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.8214285714285714,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.9464285714285714,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.75,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.9464285714285714,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.9821428571428571,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,1.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,56
+phm08_fd001,PHM08 FD001,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,56
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,0.9659863945578231,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,0.8843537414965986,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.7006802721088435,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,0.9795918367346939,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,0.9183673469387755,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,0.8095238095238095,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,0.9863945578231292,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,0.9523809523809523,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.9047619047619048,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.8163265306122449,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.8299319727891157,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.7074829931972789,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.7414965986394558,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.8367346938775511,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,0.9727891156462585,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,0.9251700680272109,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.8163265306122449,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.7551020408163265,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,0.8639455782312925,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.8027210884353742,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.7414965986394558,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.43537414965986393,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,0.7687074829931972,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.6122448979591837,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.5374149659863946,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.19727891156462585,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,0.9931972789115646,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,0.9931972789115646,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.5374149659863946,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.40816326530612246,147
+phm08_fd002,PHM08 FD002,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.2925170068027211,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,0.9659863945578231,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.6938775510204082,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,0.8503401360544217,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.5170068027210885,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.6530612244897959,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.8707482993197279,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.5238095238095238,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,0.9727891156462585,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.782312925170068,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.7414965986394558,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.9319727891156463,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,0.8571428571428571,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,0.9795918367346939,147
+phm08_fd002,PHM08 FD002,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,0.9931972789115646,147
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.84251968503937,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,0.9921259842519685,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.984251968503937,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.9921259842519685,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.9921259842519685,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.9921259842519685,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.8267716535433071,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,0.984251968503937,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.9763779527559056,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.937007874015748,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.5511811023622047,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.952755905511811,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.7637795275590551,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.1732283464566929,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.9606299212598425,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.5511811023622047,127
+phm08_fd003,PHM08 FD003,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.015748031496062992,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,1.0,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.3700787401574803,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.9133858267716536,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.984251968503937,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.8110236220472441,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.8976377952755905,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.9921259842519685,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,1.0,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,127
+phm08_fd003,PHM08 FD003,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,127
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,0.9968152866242038,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,0.9681528662420382,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,0.8662420382165605,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.6624203821656051,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,0.9936305732484076,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,0.945859872611465,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,0.8471337579617835,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,0.9904458598726115,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,0.9554140127388535,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.856687898089172,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.8057324840764332,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.89171974522293,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.7452229299363057,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.7356687898089171,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.8312101910828026,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,0.9363057324840764,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,0.9331210191082803,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.8184713375796179,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.697452229299363,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,0.8248407643312102,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.7929936305732485,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.7197452229299363,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.49363057324840764,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,0.7707006369426752,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.6878980891719745,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.5636942675159236,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.2898089171974522,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,0.9968152866242038,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.5477707006369427,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.4171974522292994,314
+phm08_fd004,PHM08 FD004,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.3184713375796178,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,0.9840764331210191,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.767515923566879,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,0.8980891719745223,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,0.9936305732484076,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.5222929936305732,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.7006369426751592,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.9267515923566879,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.6178343949044586,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,0.9745222929936306,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.7579617834394905,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.7834394904458599,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.9267515923566879,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,0.8535031847133758,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,0.9840764331210191,314
+phm08_fd004,PHM08 FD004,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,0.9968152866242038,314
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,0.9953703703703703,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,0.9953703703703703,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.9814814814814815,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,0.9722222222222222,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,0.9953703703703703,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.9953703703703703,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,0.9768518518518519,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.9722222222222222,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,0.9305555555555556,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.9814814814814815,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,0.9907407407407407,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,0.9722222222222222,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.8333333333333334,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,0.8981481481481481,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.75,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.6527777777777778,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.39351851851851855,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,0.9027777777777778,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.7083333333333334,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.41203703703703703,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.25,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,0.9861111111111112,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.4583333333333333,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.26851851851851855,216
+femto_bearing,FEMTO Bearing,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.2222222222222222,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.9953703703703703,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.3287037037037037,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.6111111111111112,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.6851851851851852,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.5416666666666666,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,0.9953703703703703,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.9120370370370371,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.6481481481481481,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.9259259259259259,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,0.8055555555555556,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,216
+femto_bearing,FEMTO Bearing,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,216
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.9583333333333334,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.75,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.5,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.2916666666666667,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,1.0,24
+capacitor2,Capacitor Electrical Stress-2,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.4166666666666667,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,0.9166666666666666,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.3333333333333333,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.5416666666666666,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.75,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,0.7083333333333334,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,24
+capacitor2,Capacitor Electrical Stress-2,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,24
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.978021978021978,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.978021978021978,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.967032967032967,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,0.967032967032967,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.7912087912087912,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.978021978021978,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.13186813186813187,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.9560439560439561,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.8901098901098901,91
+satellite_power,Small Satellite Power,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.06593406593406594,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.15384615384615385,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.978021978021978,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.978021978021978,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,91
+satellite_power,Small Satellite Power,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,91
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,0.7777777777777778,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,0.8888888888888888,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,0.8888888888888888,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,0.8888888888888888,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,0.7777777777777778,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,0.8888888888888888,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.8888888888888888,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.8888888888888888,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,0.8888888888888888,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,0.7777777777777778,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.4444444444444444,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,0.7777777777777778,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.5555555555555556,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.3333333333333333,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,0.0,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,0.5555555555555556,9
+aluminum_lap_joint,Aluminum Lap Joint,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.5555555555555556,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,0.8888888888888888,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.4444444444444444,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.7777777777777778,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,0.8888888888888888,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.4444444444444444,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.5555555555555556,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,0.3333333333333333,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,0.6666666666666666,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,0.6666666666666666,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,9
+aluminum_lap_joint,Aluminum Lap Joint,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,9
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_gauss_w004,short,Gaussian impulse width=0.004,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_gauss_w007,short,Gaussian impulse width=0.007,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_gauss_w011,short,Gaussian impulse width=0.011,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_gauss_w016,short,Gaussian impulse width=0.016,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_biphasic_w006,short,biphasic impulse width=0.006,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_biphasic_w010,short,biphasic impulse width=0.010,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_biphasic_w015,short,biphasic impulse width=0.015,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_biphasic_w020,short,biphasic impulse width=0.020,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_osc_s020_p020,short,oscillatory burst sigma=0.020,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_osc_s030_p028,short,oscillatory burst sigma=0.030,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_osc_s040_p036,short,oscillatory burst sigma=0.040,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_osc_s055_p050,short,oscillatory burst sigma=0.055,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_dropout_w010,short,short dropout half_width=0.010,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_dropout_w018,short,short dropout half_width=0.018,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_dropout_w026,short,short dropout half_width=0.026,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_short_dropout_w036,short,short dropout half_width=0.036,0.9375,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_ramp_18_58,middle,medium ramp 0.18-0.58,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_ramp_24_70,middle,medium ramp 0.24-0.70,0.96875,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_ramp_30_82,middle,medium ramp 0.30-0.82,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_ramp_12_74,middle,medium ramp 0.12-0.74,0.96875,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_sigmoid_c42_s070,middle,S-shaped drift sharpness=0.070,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_sigmoid_c50_s095,middle,S-shaped drift sharpness=0.095,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_sigmoid_c58_s120,middle,S-shaped drift sharpness=0.120,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_sigmoid_c50_s160,middle,S-shaped drift sharpness=0.160,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_half_sine_16_56,middle,half-sine drift 0.16-0.56,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_half_sine_22_70,middle,half-sine drift 0.22-0.70,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_half_sine_30_84,middle,half-sine drift 0.30-0.84,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_half_sine_12_82,middle,half-sine drift 0.12-0.82,0.71875,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_plateau_22_52,middle,medium plateau 0.22-0.52,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_plateau_28_66,middle,medium plateau 0.28-0.66,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_plateau_34_78,middle,medium plateau 0.34-0.78,0.96875,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_mid_plateau_16_74,middle,medium plateau 0.16-0.74,0.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_level_055,long,full-window level shift amp=0.55,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_level_075,long,full-window level shift amp=0.75,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_level_095,long,full-window level shift amp=0.95,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_level_115,long,full-window level shift amp=1.15,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_linear_s120,long,full-window trend slope=1.20,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_linear_s160,long,full-window trend slope=1.60,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_linear_s200,long,full-window trend slope=2.00,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_linear_s240,long,full-window trend slope=2.40,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_curved_pos,long,full-window trend slope=1.45,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_curved_neg,long,full-window trend slope=1.45,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_exp_tau018,long,exponential degradation tau=0.18,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_exp_tau035,long,exponential degradation tau=0.35,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_lowfreq_c040,long,low-frequency drift cycles=0.40,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_lowfreq_c060,long,low-frequency drift cycles=0.60,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_lowfreq_c080,long,low-frequency drift cycles=0.80,1.0,32
+battery_alt,Battery ALT,seen_48_eval_windows,train_long_lowfreq_c100,long,low-frequency drift cycles=1.00,0.03125,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_short_double_impulse,short,two separated narrow impulses,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_short_chirp_burst,short,localized chirp burst,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_short_triangular_spike,short,triangular local spike,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_short_square_burst,short,local square-wave burst,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_short_edge_glitch,short,narrow edge glitch,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_short_spike_drop,short,spike followed by local dropout,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_mid_triangle_drift,middle,medium triangular drift,0.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_mid_cosine_bump,middle,raised-cosine medium bump,0.96875,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_mid_two_stage_ramp,middle,two-stage medium ramp,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_mid_asymmetric_plateau,middle,asymmetric medium plateau,0.96875,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_mid_windowed_lowfreq,middle,windowed low-frequency medium drift,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_mid_smooth_decay,middle,medium smooth decay,0.96875,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_long_logarithmic_degradation,long,full-window logarithmic degradation,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_long_piecewise_trend,long,piecewise long trend,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_long_half_cycle,long,long half-cycle wave,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_long_saturation,long,slow saturation trend,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_long_linear_plus_ripple,long,long trend with weak low-frequency ripple,1.0,32
+battery_alt,Battery ALT,unseen_18_generalization,unseen_long_delayed_degradation,long,delayed full-window degradation,1.0,32

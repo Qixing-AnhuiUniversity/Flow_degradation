@@ -1,0 +1,74 @@
+{
+  "dataset": "algae",
+  "path": "/home/user/\u4e0b\u8f7d/PHM\uff08\u590d\u4ef6\uff09/1.+Algae+Raceway/CSV_Output",
+  "protocol": "Raw daily environmental/biomass curves; train on early growth windows, anomaly is post-peak decline.",
+  "signal_names": [
+    "chlorophyll_a",
+    "density",
+    "DIC",
+    "nitrate",
+    "oxygen",
+    "pH",
+    "phosphate",
+    "salinity",
+    "temperature",
+    "irradiance"
+  ],
+  "chlorophyll_peak_days": {
+    "Raceway_1": 155,
+    "Raceway_2": 189,
+    "Raceway_3": 191
+  },
+  "x_channels": 10,
+  "y_channels": 2,
+  "window": 1024,
+  "train_windows": 130,
+  "val_windows": 32,
+  "eval_windows": 783,
+  "eval_normal_windows": 162,
+  "eval_anomaly_windows": 206,
+  "x_mean": [
+    0.48328253626823425,
+    0.11337333172559738,
+    77.02237701416016,
+    35.603214263916016,
+    381.4056396484375,
+    9.596964836120605,
+    1.6625595092773438,
+    11.781946182250977,
+    19.295963287353516,
+    130.38925170898438
+  ],
+  "x_std": [
+    0.773841381072998,
+    0.18122808635234833,
+    7.270018100738525,
+    2.060375690460205,
+    108.91826629638672,
+    0.21842187643051147,
+    0.2293972373008728,
+    1.3731788396835327,
+    1.6304848194122314,
+    51.92521286010742
+  ],
+  "y_mean": [
+    0.14793384075164795,
+    2.084615468978882
+  ],
+  "y_std": [
+    0.08633208274841309,
+    0.79454505443573
+  ],
+  "n_flow": 3,
+  "n_block": 4,
+  "score_mode": "block_mean",
+  "final_score_mode": "multiscale_mean",
+  "hybrid_feature_weight": 1.0,
+  "wavelet_feature_weight": 1.0,
+  "scale_supervision_weight": 0.0,
+  "scale_supervision_temperature": 0.35,
+  "threshold_method": "median_iqr",
+  "threshold_quantile": 0.95,
+  "threshold_iqr_k": 1.5,
+  "seed": 42
+}

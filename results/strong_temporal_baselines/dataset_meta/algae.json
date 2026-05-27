@@ -1,0 +1,68 @@
+{
+  "dataset": "algae",
+  "path": "/home/user/\u684c\u9762/glow-test-condition-test4-canbe-backup-PHM/PHM/1.+Algae+Raceway/CSV_Output",
+  "protocol": "Raw daily environmental/biomass curves; train on early growth windows, anomaly is post-peak decline.",
+  "signal_names": [
+    "chlorophyll_a",
+    "density",
+    "DIC",
+    "nitrate",
+    "oxygen",
+    "pH",
+    "phosphate",
+    "salinity",
+    "temperature",
+    "irradiance"
+  ],
+  "chlorophyll_peak_days": {
+    "Raceway_1": 155,
+    "Raceway_2": 189,
+    "Raceway_3": 191
+  },
+  "x_channels": 10,
+  "y_channels": 2,
+  "window": 1024,
+  "train_windows": 130,
+  "val_windows": 32,
+  "eval_windows": 783,
+  "eval_normal_windows": 162,
+  "eval_anomaly_windows": 206,
+  "x_mean": [
+    0.48328253626823425,
+    0.11337333172559738,
+    77.02237701416016,
+    35.603214263916016,
+    381.4056396484375,
+    9.596964836120605,
+    1.6625595092773438,
+    11.781946182250977,
+    19.295963287353516,
+    130.38925170898438
+  ],
+  "x_std": [
+    0.773841381072998,
+    0.18122808635234833,
+    7.270018100738525,
+    2.060375690460205,
+    108.91826629638672,
+    0.21842187643051147,
+    0.2293972373008728,
+    1.3731788396835327,
+    1.6304848194122314,
+    51.92521286010742
+  ],
+  "y_mean": [
+    0.14793384075164795,
+    2.084615468978882
+  ],
+  "y_std": [
+    0.08633208274841309,
+    0.79454505443573
+  ],
+  "baseline_train_windows": 130,
+  "baseline_val_windows": 32,
+  "baseline_eval_windows": 368,
+  "baseline_channels": 10,
+  "baseline_seq_len": 128,
+  "baseline_pca_components": 64
+}
